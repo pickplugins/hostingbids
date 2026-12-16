@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <header className="sticky top-0 z-30 border-b border-line/70 bg-bg/75 backdrop-blur-xl supports-[backdrop-filter]:bg-bg/60">
           <nav className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6">
             <Link href="/" className="flex shrink-0 items-center" aria-label="HostingBids home">
-              <Logo />
+              <Logo height={40} />
             </Link>
             <div className="hidden sm:block"><NavLinks /></div>
             <span className="ml-auto hidden items-center gap-1.5 text-xs text-muted lg:flex">
