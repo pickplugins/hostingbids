@@ -1,0 +1,433 @@
+[
+  {
+    "id": "hostinger",
+    "name": "Hostinger",
+    "website": "https://www.hostinger.com",
+    "collector": "hostinger",
+    "country": "LT",
+    "locations": [
+      "US",
+      "GB",
+      "FR",
+      "NL",
+      "LT",
+      "DE",
+      "SG",
+      "IN",
+      "ID",
+      "BR"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Budget shared and VPS hosting with long prepaid terms; low intro prices, higher renewals.",
+    "favicon": "https://www.hostinger.com/favicon-96x96.png"
+  },
+  {
+    "id": "inmotion",
+    "name": "InMotion Hosting",
+    "website": "https://www.inmotionhosting.com",
+    "collector": "inmotion",
+    "country": "US",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": 90,
+    "summary": "cPanel shared hosting with NVMe storage and a long money-back window.",
+    "favicon": "https://www.inmotionhosting.com/wp-content/themes/imh-responsive/favicon.png"
+  },
+  {
+    "id": "namecheap",
+    "name": "Namecheap",
+    "website": "https://www.namecheap.com",
+    "collector": null,
+    "country": "US",
+    "locations": [
+      "US",
+      "GB",
+      "EU",
+      "SG"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Cheap shared hosting and VPS from the domain registrar; pick a US, UK, EU or Singapore data center.",
+    "favicon": "https://www.namecheap.com/assets/img/nc-icon/favicon.ico"
+  },
+  {
+    "id": "bluehost",
+    "name": "Bluehost",
+    "website": "https://www.bluehost.com",
+    "collector": null,
+    "country": "US",
+    "locations": null,
+    "moneyBackDays": 30,
+    "summary": "WordPress.org-recommended shared hosting; 12-month intro price, then a much higher renewal.",
+    "favicon": "https://www.bluehost.com/content/dam/bluehost/favicons/favicon.ico"
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean",
+    "website": "https://www.digitalocean.com",
+    "collector": "digitalocean",
+    "country": "US",
+    "locations": [
+      "US",
+      "CA",
+      "GB",
+      "NL",
+      "DE",
+      "SG",
+      "IN",
+      "AU"
+    ],
+    "moneyBackDays": null,
+    "summary": "Unmanaged cloud servers (Droplets), billed by usage with flat monthly caps.",
+    "favicon": "https://www.digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
+  },
+  {
+    "id": "cloudways",
+    "name": "Cloudways",
+    "website": "https://www.cloudways.com",
+    "collector": "cloudways",
+    "country": "MT",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Managed hosting on top of DigitalOcean, Vultr, Linode, AWS and Google Cloud servers.",
+    "favicon": "https://www.cloudways.com/wp-content/themes/cw_multilingual/template/assets/img/favicon.png"
+  },
+  {
+    "id": "exonhost",
+    "name": "ExonHost",
+    "website": "https://www.exonhost.com",
+    "collector": "exonhost",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host with NVMe shared, Turbo, BDIX and reseller hosting; prices shown with a coupon.",
+    "favicon": "https://static.exonhost.com//img/favicon.png"
+  },
+  {
+    "id": "xeonbd",
+    "name": "XeonBD",
+    "website": "https://www.xeonbd.com",
+    "collector": "xeonbd",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "SG",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host since 2005 with Enterprise and PCI-ready Corporate cPanel hosting."
+  },
+  {
+    "id": "webhostbd",
+    "name": "Web Host BD",
+    "website": "https://www.webhostbd.com",
+    "collector": "webhostbd",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Low-cost Bangladeshi shared and BDIX hosting with yearly billing and published renewal prices.",
+    "favicon": null
+  },
+  {
+    "id": "dianahost",
+    "name": "DianaHost",
+    "website": "https://www.dianahost.com",
+    "collector": "dianahost",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host with very small entry plans, BDIX hosting and monthly to 3-year billing.",
+    "favicon": "https://www.dianahost.com/wp-content/uploads/2023/03/cropped-dianahost-icon-png-32x32.png"
+  },
+  {
+    "id": "serverbd",
+    "name": "ServerBD",
+    "website": "https://serverbd.net",
+    "collector": "serverbd",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Bangladeshi cPanel and BDIX hosting that renews at the intro price on long terms.",
+    "favicon": "https://serverbd.net/favicon-96x96.png"
+  },
+  {
+    "id": "vernalweb",
+    "name": "VernalWeb",
+    "website": "https://www.vernalweb.com",
+    "collector": "vernalweb",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host offering BDIX hosting since 2014, with plans priced in USD, BDT and GBP.",
+    "favicon": "https://www.vernalweb.com/images/icons/favicons/favicon-160.png"
+  },
+  {
+    "id": "alphanet",
+    "name": "Alpha Net",
+    "website": "https://www.alpha.net.bd",
+    "collector": "alphanet",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Bangladeshi ISP-grade host with yearly cPanel and BDIX plans and daily backups.",
+    "favicon": "https://www.alpha.net.bd/Content/img/favicon.png?"
+  },
+  {
+    "id": "hostever",
+    "name": "Hostever",
+    "website": "https://www.hostever.com",
+    "collector": "hostever",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US",
+      "SG"
+    ],
+    "moneyBackDays": null,
+    "summary": "Dhaka host with budget and NVMe shared hosting on BDIX, USA and Singapore servers, priced per year.",
+    "favicon": "https://www.hostever.com/wp-content/uploads/2022/07/cropped-favicon-1-32x32.png"
+  },
+  {
+    "id": "hostseba",
+    "name": "HostSeba",
+    "website": "https://hostseba.com",
+    "collector": "hostseba",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Cheap first-year cPanel hosting in Bangladesh and the USA, with a large jump at renewal.",
+    "favicon": "https://hostseba.com/templates/lagom2/assets/img/favicons/favicon-160.png"
+  },
+  {
+    "id": "limda",
+    "name": "Limda",
+    "website": "https://limda.net",
+    "collector": "limda",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US",
+      "SG"
+    ],
+    "moneyBackDays": null,
+    "summary": "NVMe and turbo shared hosting with a choice of Bangladesh (BDIX), USA or Singapore servers.",
+    "favicon": "https://limda.net/favicon.ico"
+  },
+  {
+    "id": "intelwebhost",
+    "name": "Intel Web Host",
+    "website": "https://intelwebhost.com",
+    "collector": "intelwebhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Low-cost yearly cPanel and BDIX hosting from Bangladesh.",
+    "favicon": null
+  },
+  {
+    "id": "greenweb",
+    "name": "GreenWeb",
+    "website": "https://greenweb.com.bd",
+    "collector": "greenweb",
+    "country": "BD",
+    "locations": [
+      "SG"
+    ],
+    "moneyBackDays": null,
+    "summary": "Very small, very cheap yearly hosting plans on Singapore servers, sold from Bangladesh.",
+    "favicon": "https://greenweb.com.bd/images/favicon.png"
+  },
+  {
+    "id": "dreamhost",
+    "name": "DreamHost",
+    "website": "https://www.dreamhost.com",
+    "collector": "dreamhost",
+    "country": "US",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Independent US host: shared, managed WordPress (DreamPress) and VPS, billed yearly with first-year discounts.",
+    "favicon": "https://www.dreamhost.com/icon.svg?icon.003t-algmmvru.svg"
+  },
+  {
+    "id": "ionos",
+    "name": "IONOS",
+    "website": "https://www.ionos.com",
+    "collector": "ionos",
+    "country": "DE",
+    "locations": [
+      "US",
+      "EU"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Large German host with cheap first-year web hosting; data centres in the US and Europe.",
+    "favicon": "https://www.ionos.com/favicon-32x32.png"
+  },
+  {
+    "id": "scalahosting",
+    "name": "ScalaHosting",
+    "website": "https://www.scalahosting.com",
+    "collector": "scalahosting",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "NVMe shared hosting with its own SPanel or cPanel, plus managed cloud VPS; best prices on 36-month terms.",
+    "favicon": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png"
+  },
+  {
+    "id": "interserver",
+    "name": "InterServer",
+    "website": "https://www.interserver.net",
+    "collector": "interserver",
+    "country": "US",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "One simple unlimited shared plan with DirectAdmin, from US data centres in New York, Los Angeles and Dallas.",
+    "favicon": "https://www.interserver.net/common/images/favicon.ico"
+  },
+  {
+    "id": "chemicloud",
+    "name": "ChemiCloud",
+    "website": "https://chemicloud.com",
+    "collector": "chemicloud",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 45,
+    "summary": "LiteSpeed shared hosting with NVMe storage and free migrations; deepest discounts on 36-month plans.",
+    "favicon": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-160.png"
+  },
+  {
+    "id": "krystal",
+    "name": "Krystal",
+    "website": "https://www.krystal.io",
+    "collector": "krystal",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 60,
+    "summary": "UK host on renewable power; monthly plans priced in pounds with no intro-price jump.",
+    "favicon": "https://www.krystal.io/favicon.svg"
+  },
+  {
+    "id": "contabo",
+    "name": "Contabo",
+    "website": "https://contabo.com",
+    "collector": "contabo",
+    "country": "DE",
+    "locations": [
+      "EU",
+      "GB",
+      "US",
+      "SG",
+      "JP",
+      "IN",
+      "AU"
+    ],
+    "moneyBackDays": null,
+    "summary": "German budget VPS provider: lots of cores, RAM and disk for the money, priced in euros.",
+    "favicon": "https://cdn.contabo.com/favicon-32x32.png"
+  },
+  {
+    "id": "dhakawebhost",
+    "name": "Dhaka Web Host",
+    "website": "https://www.dhakawebhost.com",
+    "collector": "dhakawebhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS.",
+    "favicon": "https://www.dhakawebhost.com/wp-content/uploads/2023/11/favicon.ico"
+  },
+  {
+    "id": "cloudwavebd",
+    "name": "CloudWave BD",
+    "website": "https://cloudwavebd.com",
+    "collector": "cloudwavebd",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Yearly BDIX hosting that renews at the same price, and BDIX NVMe VPS in Dhaka billed monthly.",
+    "favicon": "https://cloudwavebd.com/assets/img/favicon-32.png?v=2026-12-11-3-1796297422-1566"
+  },
+  {
+    "id": "cyberdeveloperbd",
+    "name": "Cyber Developer BD",
+    "website": "https://www.cyberdeveloperbd.com",
+    "collector": "cyberdeveloperbd",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host priced in US dollars: BDIX hosting in Dhaka, USA cPanel hosting and BDIX KVM VPS.",
+    "favicon": "https://www.cyberdeveloperbd.com/wp-content/uploads/2018/06/favicon.png"
+  },
+  {
+    "id": "bdixhost",
+    "name": "BDIX Host",
+    "website": "https://www.bdixhost.com",
+    "collector": "bdixhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 7,
+    "summary": "NVMe cPanel hosting and high-resource BDIX business hosting, with discounts on 1–3 year terms.",
+    "favicon": "https://www.bdixhost.com/wp-content/uploads/2023/11/cropped-Icon-2-32x32.png"
+  },
+  {
+    "id": "hostingbangladesh",
+    "name": "Hosting Bangladesh",
+    "website": "https://hostingbangladesh.com",
+    "collector": "hostingbangladesh",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Three BDIX NVMe plans from a Dhaka data centre, with hourly database backups and a free .com on larger plans.",
+    "favicon": "https://hostingbangladesh.com/images/favicon.ico?v=1775890390"
+  },
+  {
+    "id": "satisfyhost",
+    "name": "SatisfyHost",
+    "website": "https://satisfyhost.com",
+    "collector": "satisfyhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 14,
+    "summary": "Khulna-based host priced in US dollars: BDIX hosting on 3-year terms, web hosting and BDIX NVMe VPS.",
+    "favicon": "https://satisfyhost.b-cdn.net/wp-content/uploads/2025/08/Favicon-SatisfyHost.svg"
+  },
+  {
+    "id": "datahostbd",
+    "name": "DataHost BD",
+    "website": "https://datahostbd.com",
+    "collector": "datahostbd",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "SG",
+      "NL"
+    ],
+    "moneyBackDays": 30,
+    "summary": "LiteSpeed shared hosting billed yearly and KVM VPS; Dhaka data centre with Singapore and Amsterdam options.",
+    "favicon": "https://datahostbd.com/brand/favicon?v=49d2c2572f47"
+  }
+]

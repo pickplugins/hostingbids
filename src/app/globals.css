@@ -1,26 +1,247 @@
 @import "tailwindcss";
 
+/* Modern indigo theme: cool neutrals, one accent, soft depth. Dark mode has its own steps. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #f1f3f9;
+  --line: #e4e7f0;
+  --line-strong: #d3d8e6;
+  --text: #0f172a;
+  --muted: #5b6478;
+  --accent: #4f46e5;
+  --accent-2: #7c3aed;
+  --accent-ink: #4338ca;
+  --accent-soft: #eef0ff;
+  --good: #047857;
+  --good-soft: #e3f6ee;
+  --warn: #b45309;
+  --warn-soft: #fdf1e1;
+  --btn: #4f46e5;
+  --btn-hover: #4338ca;
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.04), 0 1px 3px rgb(15 23 42 / 0.04);
+  --shadow-md: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -6px rgb(15 23 42 / 0.10);
+  --glow: rgb(99 102 241 / 0.14);
+  --glow-2: rgb(168 85 247 / 0.10);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --bg: #0a0c13;
+    --surface: #11141d;
+    --surface-2: #181c28;
+    --line: #232838;
+    --line-strong: #31384c;
+    --text: #e8eaf2;
+    --muted: #98a1b6;
+    --accent: #818cf8;
+    --accent-2: #c084fc;
+    --accent-ink: #a5b4fc;
+    --accent-soft: #1b1e3a;
+    --good: #34d399;
+    --good-soft: #0f2a22;
+    --warn: #fbbf24;
+    --warn-soft: #2b2112;
+    --btn: #6366f1;
+    --btn-hover: #4f46e5;
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
+    --shadow-md: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -8px rgb(0 0 0 / 0.55);
+    --glow: rgb(99 102 241 / 0.20);
+    --glow-2: rgb(168 85 247 / 0.12);
   }
 }
 
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-btn: var(--btn);
+  --color-btn-hover: var(--btn-hover);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(1200px 520px at 12% -120px, var(--glow), transparent 70%),
+    radial-gradient(900px 420px at 92% -80px, var(--glow-2), transparent 70%),
+    var(--bg);
+  background-repeat: no-repeat;
+  color: var(--text);
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Surfaces */
+@utility card {
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+@utility card-hover {
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* Buttons */
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+@utility btn-primary {
+  background: var(--btn);
+  color: #fff;
+  box-shadow: 0 6px 20px -6px rgb(79 70 229 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.15);
+  &:hover {
+    background: var(--btn-hover);
+  }
+}
+@utility btn-ghost {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  &:hover {
+    border-color: var(--line-strong);
+    background: var(--surface-2);
+  }
+}
+
+/* Form controls */
+@utility input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  &:hover {
+    border-color: var(--line-strong);
+  }
+  &:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 15%, transparent);
+  }
+}
+@utility select {
+  cursor: pointer;
+  appearance: none;
+  padding-right: 2rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2398a1b6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+}
+
+/* Pills: a toggle chip is pressed when aria-pressed="true". */
+@utility chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+  &:hover {
+    border-color: var(--line-strong);
+    color: var(--text);
+  }
+  &[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #fff;
+  }
+}
+@utility badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  background: var(--accent-soft);
+  padding: 0.125rem 0.5rem;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--accent-ink);
+}
+
+/* Segmented control: children are buttons with aria-pressed. */
+@utility segmented {
+  display: inline-flex;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  padding: 2px;
+  & > button {
+    border-radius: 10px;
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+    color: var(--muted);
+    transition: color 0.15s, background-color 0.15s;
+  }
+  & > button:hover {
+    color: var(--text);
+  }
+  & > button[aria-pressed="true"] {
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 500;
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+@utility gradient-text {
+  background-image: linear-gradient(90deg, var(--accent), var(--accent-2));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: var(--accent);
 }

@@ -1,69 +1,139 @@
-import Image from "next/image";
+import Link from "next/link";
+import { getPlans, getProviders } from "@/lib/data";
+import { CATEGORIES, effectiveMonthly, renewal, renewalJump, termLabel } from "@/lib/pricing";
+import { Money } from "@/components/currency";
+import { countryLabel } from "@/lib/countries";
+import { CountryTag } from "@/components/CountryTag";
+import { ProviderLogo } from "@/components/ProviderLogo";
 
 export default function Home() {
+  const plans = getPlans();
+  const providers = getProviders();
+  const providerName = (id: string) => providers.find((p) => p.id === id)?.name ?? id;
+
+  const picks = CATEGORIES.map((c) => {
+    const inCat = plans.filter((p) => p.category === c.id);
+    if (!inCat.length) return null;
+    const best = [...inCat].sort((a, b) => effectiveMonthly(a, 36) - effectiveMonthly(b, 36))[0];
+    return { category: c, best, count: inCat.length };
+  }).filter((x) => x !== null);
+
+  const countries = [...new Set(providers.map((p) => p.country))]
+    .map((code) => ({
+      code,
+      providerCount: providers.filter((p) => p.country === code).length,
+      planCount: plans.filter((p) => p.country === code).length,
+    }))
+    .sort((a, b) => b.planCount - a.planCount);
+
+  const jumps = plans.map(renewalJump).filter((j): j is number => j != null && j > 0);
+  const avgJump = jumps.length ? Math.round(jumps.reduce((a, b) => a + b, 0) / jumps.length) : null;
+
+  const stats = [
+    { label: "Plans tracked", value: String(plans.length), note: `${picks.length} hosting types` },
+    { label: "Providers", value: String(providers.length), note: `based in ${countries.length} countries` },
+    { label: "Average price rise at renewal", value: avgJump != null ? `+${avgJump}%` : "—", note: `across the ${jumps.length} plans with an intro discount`, warn: true },
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <section className="relative pb-6 pt-14 sm:pt-20">
+        <div className="max-w-3xl">
+          <Link href="/about" className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 py-1 pl-1 pr-3 text-xs text-muted backdrop-blur hover:text-text">
+            <span className="badge">New</span>
+            Dedicated servers and VPS from Bangladeshi hosts →
+          </Link>
+          <h1 className="mt-5 text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
+            Find hosting that stays cheap <span className="gradient-text">after year one.</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-5 max-w-2xl text-lg text-pretty text-muted">
+            Intro prices hide the renewal. HostingBids compares {plans.length} plans from {providers.length} providers on what you actually pay over
+            1 to 5 years, with prices read from each provider&apos;s own pricing page.
           </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/hosting" className="btn btn-primary">Browse all plans <span aria-hidden>→</span></Link>
+            <Link href="/compare" className="btn btn-ghost">Compare side by side</Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="mt-12 grid gap-4 sm:grid-cols-3">
+          {stats.map((s) => (
+            <div key={s.label} className="card p-5">
+              <div className="text-sm text-muted">{s.label}</div>
+              <div className={`mt-1 text-4xl font-semibold tracking-tight tabular ${s.warn ? "text-warn" : ""}`}>{s.value}</div>
+              <div className="mt-1 text-xs text-muted">{s.note}</div>
+            </div>
+          ))}
         </div>
-      </main>
+      </section>
+
+      <section className="mt-12">
+        <div className="eyebrow">Best value</div>
+        <h2 className="mt-1 text-2xl font-semibold tracking-tight">Lowest 3-year cost by hosting type</h2>
+        <p className="mb-5 mt-1 text-sm text-muted">Average monthly cost over 36 months, intro term plus renewals.</p>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {picks.map(({ category, best, count }) => (
+            <div key={category.id} className="card card-hover group flex flex-col p-5">
+              <div className="flex items-center justify-between">
+                <span className="badge">{category.label}</span>
+                <span className="text-xs text-muted tabular">{count} plans</span>
+              </div>
+              <p className="mt-3 text-sm text-muted">{category.blurb}</p>
+              <div className="mt-4 rounded-xl bg-surface-2 p-3">
+                <Link href={`/plans/${best.id}`} className="flex items-center gap-2 text-sm font-medium hover:text-accent-ink">
+                  <ProviderLogo name={providerName(best.providerId)} src={providers.find((x) => x.id === best.providerId)?.favicon} size="xs" />
+                  <span>{providerName(best.providerId)} {best.name}</span>
+                </Link>
+                <div className="mt-1 text-2xl font-semibold tracking-tight tabular">
+                  <Money usd={effectiveMonthly(best, 36)} />
+                  <span className="text-sm font-normal text-muted">/mo avg</span>
+                </div>
+                <div className="text-xs text-muted">
+                  <Money usd={best.price.introMonthly} /> intro ({termLabel(best.price.termMonths).toLowerCase()}), then <Money usd={renewal(best)} />
+                </div>
+              </div>
+              <Link href={`/hosting?type=${category.id}`} className="mt-auto pt-4 text-sm font-medium text-accent-ink">
+                See all {/^[A-Z]+$/.test(category.label) ? category.label : category.label.toLowerCase()} plans <span aria-hidden className="inline-block transition group-hover:translate-x-0.5">→</span>
+              </Link>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16">
+        <div className="eyebrow">Local hosts</div>
+        <h2 className="mt-1 text-2xl font-semibold tracking-tight">Browse by country</h2>
+        <p className="mb-5 mt-1 text-sm text-muted">Where the hosting company is based. Local hosts bill in local currency and often offer in-country servers.</p>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {countries.map(({ code, providerCount, planCount }) => (
+            <Link key={code} href={`/hosting?country=${code}`} className="card card-hover flex items-center gap-3 p-4">
+              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-accent-soft font-mono text-sm font-semibold text-accent-ink">{code}</span>
+              <span>
+                <span className="block font-medium">{countryLabel(code)}</span>
+                <span className="block text-xs text-muted">{providerCount} {providerCount === 1 ? "provider" : "providers"} · {planCount} plans</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16">
+        <div className="eyebrow">Directory</div>
+        <h2 className="mb-5 mt-1 text-2xl font-semibold tracking-tight">Providers</h2>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {providers.map((p) => (
+            <Link key={p.id} href={`/providers/${p.id}`} className="card card-hover flex flex-col p-4">
+              <div className="flex items-center gap-2.5">
+                <ProviderLogo name={p.name} src={p.favicon} />
+                <span className="font-medium">{p.name}</span>
+                <CountryTag code={p.country} />
+              </div>
+              <div className="mt-3 text-sm text-muted">{p.summary}</div>
+              <div className="mt-auto pt-3 text-xs font-medium text-muted">{plans.filter((x) => x.providerId === p.id).length} plans</div>
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

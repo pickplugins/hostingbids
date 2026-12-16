@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HostingBids
 
-## Getting Started
-
-First, run the development server:
+Compare web hosting plans on intro price, renewal price and real multi-year cost.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run collect   # fetch prices → data/hosting.json + data/history.json
+npm run dev       # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Route | What it shows |
+|---|---|
+| `/` | Lowest 3-year cost per hosting type, providers |
+| `/hosting` | The archive: every plan, with filters (type, company country, server location, provider, price, storage, RAM, websites, features), sorting, a 1–5 year cost period, table or card view. `?type=bdix&country=BD` preselects a type and a company country. Results are paged (25, 50 or 100 per page); `?page=2&per=50` opens a page directly, and the URL follows as you page. |
+| `/compare?plans=a,b` | Up to 4 plans side by side: cost bars and every spec, with the best value in each row marked. The pick is kept in localStorage. |
+| `/plans/[id]` | One plan: specs, cost over time, price history, similar plans |
+| `/providers/[id]` | One provider's plans and collection status |
+| `/about` | How prices are collected and costs worked out |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Data
 
-## Learn More
+- `data/providers.json`: providers you maintain. `collector` names a file in `scripts/collectors/`, or `null` for manual-only.
+- `data/manual-plans.json`: plans entered by hand. They're used for manual providers, and for automatic ones only while their collector fails.
+- `data/hosting.json`: **generated** by `npm run collect`. The app reads this.
+- `data/history.json`: **generated**. A point is added only when a plan's intro or renewal price changes.
 
-To learn more about Next.js, take a look at the following resources:
+Prices are stored per month in the provider's own currency (`currency`: USD, BDT, EUR or GBP; any code works as long as open.er-api.com has a rate). The collector saves the day's exchange rates (`rates`, from open.er-api.com) and the app converts everything to USD for comparing; the header switch shows prices in USD or BDT. Hosting types: shared, BDIX, WordPress, reseller, VPS, cloud, managed cloud, dedicated. `providers.json` gives each provider's `country` (where the company is based) and `locations` (server countries, if known); a plan's `locations` overrides it, and `[]` means the page doesn't say. `price.termMonths` is the term the intro price needs; the cost over a period is the intro price for the whole term (paid upfront), then the renewal price for each month after.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Collectors
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Each collector exports an async function that returns plans (see `scripts/collectors/hostinger.mjs`). They read the page's JSON-LD offers where it has them (`ldOffers`), otherwise the plan cards' text (`toText` + regex).
 
-## Deploy on Vercel
+| Provider | Status |
+|---|---|
+| Hostinger (shared + VPS), DigitalOcean | Automatic |
+| ExonHost, XeonBD, Web Host BD, DianaHost, ServerBD, VernalWeb, Alpha Net, Hostever, HostSeba, Limda, Intel Web Host, GreenWeb (Bangladesh: shared, BDIX, VPS (all but ServerBD), dedicated servers (all but Intel Web Host and GreenWeb), ExonHost reseller) | Automatic, prices in BDT |
+| DreamHost (shared, DreamPress, VPS), IONOS (shared; prices from the page's `__prices__` JSON), ScalaHosting (shared + managed cloud, 36-month prices), InterServer (shared, 12-month price), ChemiCloud (shared, 36-month prices) | Automatic, USD |
+| Dhaka Web Host (BDIX + shared, BDIX VPS), CloudWave BD (BDIX, BDIX VPS), BDIX Host (shared, BDIX business), Hosting Bangladesh (BDIX), DataHost BD (shared, VPS) | Automatic, prices in BDT |
+| Cyber Developer BD (BDIX, USA shared, BDIX VPS), SatisfyHost (BDIX on 3-year terms, shared, BDIX VPS) | Automatic: Bangladeshi companies that price in USD |
+| Krystal (UK, shared, monthly) | Automatic, GBP |
+| Contabo (Germany, Cloud VPS, 24-month term price) | Automatic, EUR |
+| InMotion Hosting, Cloudways | Collector written; the sites return 403 to Node's fetch (they serve curl), so `manual-plans.json` holds plans parsed from their pages on 2026-12-16 |
+| Namecheap (shared + VPS), Bluehost (shared) | Block scripted requests: entered by hand from their pages on 2026-12-16 |
+| SiteGround, HostGator, Vultr, Linode | Block scripted requests: add by hand |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Notes: ChemiCloud and Contabo don't show what their long terms renew at, so renewal is blank; Contabo also sets prices by visitor region and doesn't say whether VAT is included (both in each plan's note). Refund windows are filled in only where the fetched page states one. Dhaka Web Host and BDIX Host renew at the crossed-out yearly price shown beside the first-year price; Dhaka Web Host's self-managed VPS shows a lower monthly price against a crossed-out one without saying how long it lasts. Hosting Bangladesh and DataHost BD don't state renewal prices. Unlimited storage is left blank (storage is a number). BDIX Host's VPS prices load by script, so they aren't collected.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ExonHost's intro price uses the coupon shown on its page, Limda's the discount its page applies automatically to the first term. VernalWeb, Hostever, Intel Web Host and GreenWeb show one yearly price and no separate renewal price. VPS prices are the regular price: Hostever's coupon discounts are named in each plan's note, not applied. VernalWeb's BDIX VPS plans come in Intel and AMD versions.
+
+International reseller plans: InterServer (DirectAdmin with unlimited accounts, and cPanel, monthly), ScalaHosting (cPanel reseller; its SPanel cloud reseller plans are the managed cloud plans already listed), ChemiCloud (12-month price, renewal not stated) and Krystal (GBP, monthly) are collected automatically. Namecheap and InMotion reseller plans were read in a browser and entered in `manual-plans.json` on 2026-12-16. InMotion's plan cards and comparison table disagree on 3-year prices; the card prices are used and the note gives the table's. No reseller page is linked from the DreamHost, IONOS, Hostinger or Contabo homepages; Bluehost, DigitalOcean and Cloudways weren't checked.
+
+Reseller hosting is collected from every Bangladeshi provider that sells it (all but GreenWeb; 109 plans). Reseller plans store `specs.accounts`, the client accounts (cPanel, DirectAdmin...) you can create, read by `resellerSpecs()` in `scripts/lib/html.mjs`; the app shows it as "Client accounts" and the Sites column reads "20 accounts". RAM and CPU on reseller plans are the per-account limits. Alpha Net's Windows reseller plans are limited by websites, not accounts. Intel Web Host also sells Netherlands reseller plans in USD; its 40% first-month code isn't applied. DataHost BD's cards give two different account counts; the headline one is used and the note says so.
+
+Dedicated servers are recorded at their monthly price (DianaHost: its yearly price, as for its other plans). `specs.cpu` keeps the processor model with cores and threads as the page gives them, and `specs.vcpu` holds threads when known, else cores. XeonBD's page calls each CPU's thread count "cores", so those are stored as threads. HostSeba's "Mysterious CPU" plans (no named CPU, RAM given as a range) are left out. Limda's Phoenix servers have disks chosen at order time, so their storage is blank. ExonHost doesn't say where its dedicated servers are; ServerBD lists the same servers at the same prices as servers in Bangladesh.
+
+Provider favicons: `npm run favicons` reads each provider's homepage, picks its icon (`<link rel="icon">`, else `/favicon.ico`) and saves the URL as `favicon` in `data/providers.json`; the app loads the image from the provider's own site. Icons whose site forbids showing them elsewhere (`Cross-Origin-Resource-Policy: same-site`, e.g. XeonBD) are skipped and a letter is shown. InMotion, Namecheap, Bluehost and Cloudways block scripted requests, so their URLs were read in a browser and are kept when the script can't reach them. Intel Web Host and Web Host BD are set to `"favicon": null` (their declared icons are a banner and a nav image), which always shows the letter; the script skips them.
+
+If a collector fails or finds no plans, the last good plans stay and are marked **Stale**, so a layout change never empties the archive. Pages change: when a collector starts failing, check the page and adjust its regex.
+
+## Running it automatically
+
+- **GitHub Actions**: `.github/workflows/collect-prices.yml` runs the collector daily and commits changed JSON; a host that builds from the repo redeploys with the new prices.
+- **Windows Task Scheduler**: run `npm run collect` from this folder on a schedule, then rebuild (`npm run build`).
+
+The JSON is imported at build time, so new prices need a rebuild or redeploy (in dev they're picked up live).

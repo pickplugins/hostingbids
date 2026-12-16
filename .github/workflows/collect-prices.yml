@@ -1,0 +1,33 @@
+# Collects hosting prices every day and commits the JSON when anything changed.
+# A host that builds from this repository (Vercel, Cloudflare, ...) then
+# redeploys with the new prices.
+name: Collect hosting prices
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily, 05:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/collect.mjs
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No price changes."
+            exit 0
+          fi
+          git config user.name "hostingbids-bot"
+          git config user.email "hostingbids-bot@users.noreply.github.com"
+          git add data/hosting.json data/history.json
+          git commit -m "Update hosting prices $(date -u +%Y-%m-%d)"
+          git push
