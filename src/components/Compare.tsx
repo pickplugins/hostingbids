@@ -209,7 +209,7 @@ export function Compare({ plans, providers, initialIds }: { plans: Plan[]; provi
                         {picked.map((p) => (
                           <td key={p.id} className={`p-3 tabular ${win.has(p.id) ? "bg-good-soft/70 font-medium" : ""}`}>
                             {row.value(p)}
-                            {win.has(p.id) && <span className="ml-1.5 rounded-full bg-good px-1.5 py-0.5 text-[10px] font-semibold text-white dark:text-black">Best</span>}
+                            {win.has(p.id) && <span className="ml-1.5 rounded-full bg-good px-1.5 py-0.5 text-[10px] font-semibold text-black">Best</span>}
                           </td>
                         ))}
                       </tr>

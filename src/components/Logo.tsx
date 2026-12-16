@@ -1,13 +1,9 @@
 import Image from "next/image";
 
-// The HostingBids logo: public/brand/hostingbids-logo.svg, traced from the logo PNG
-// (viewBox 1603×370, transparent background). The navy lettering needs a light
-// background, so in dark mode it sits on a white tile.
+// The HostingBids logo, traced from the logo PNG into public/brand/hostingbids-logo.svg
+// (viewBox 1603×370). The site is dark only, so it uses hostingbids-logo-dark.svg: the same
+// drawing with the navy "hosting" lettering and gavel made light.
 export function Logo({ height = 32 }: { height?: number }) {
   const width = Math.round((1603 / 370) * height);
-  return (
-    <span className="inline-flex rounded-md dark:bg-white dark:px-1.5 dark:py-0.5">
-      <Image src="/brand/hostingbids-logo.svg" alt="HostingBids" width={width} height={height} priority unoptimized />
-    </span>
-  );
+  return <Image src="/brand/hostingbids-logo-dark.svg" alt="HostingBids" width={width} height={height} priority unoptimized />;
 }

@@ -1,54 +1,29 @@
 @import "tailwindcss";
 
-/* Modern indigo theme: cool neutrals, one accent, soft depth. Dark mode has its own steps. */
+/* Modern indigo theme, dark only: cool neutrals, one accent, soft depth. */
 :root {
-  --bg: #f6f7fb;
-  --surface: #ffffff;
-  --surface-2: #f1f3f9;
-  --line: #e4e7f0;
-  --line-strong: #d3d8e6;
-  --text: #0f172a;
-  --muted: #5b6478;
-  --accent: #4f46e5;
-  --accent-2: #7c3aed;
-  --accent-ink: #4338ca;
-  --accent-soft: #eef0ff;
-  --good: #047857;
-  --good-soft: #e3f6ee;
-  --warn: #b45309;
-  --warn-soft: #fdf1e1;
-  --btn: #4f46e5;
-  --btn-hover: #4338ca;
-  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.04), 0 1px 3px rgb(15 23 42 / 0.04);
-  --shadow-md: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -6px rgb(15 23 42 / 0.10);
-  --glow: rgb(99 102 241 / 0.14);
-  --glow-2: rgb(168 85 247 / 0.10);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0a0c13;
-    --surface: #11141d;
-    --surface-2: #181c28;
-    --line: #232838;
-    --line-strong: #31384c;
-    --text: #e8eaf2;
-    --muted: #98a1b6;
-    --accent: #818cf8;
-    --accent-2: #c084fc;
-    --accent-ink: #a5b4fc;
-    --accent-soft: #1b1e3a;
-    --good: #34d399;
-    --good-soft: #0f2a22;
-    --warn: #fbbf24;
-    --warn-soft: #2b2112;
-    --btn: #6366f1;
-    --btn-hover: #4f46e5;
-    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
-    --shadow-md: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -8px rgb(0 0 0 / 0.55);
-    --glow: rgb(99 102 241 / 0.20);
-    --glow-2: rgb(168 85 247 / 0.12);
-  }
+  color-scheme: dark;
+  --bg: #0a0c13;
+  --surface: #11141d;
+  --surface-2: #181c28;
+  --line: #232838;
+  --line-strong: #31384c;
+  --text: #e8eaf2;
+  --muted: #98a1b6;
+  --accent: #818cf8;
+  --accent-2: #c084fc;
+  --accent-ink: #a5b4fc;
+  --accent-soft: #1b1e3a;
+  --good: #34d399;
+  --good-soft: #0f2a22;
+  --warn: #fbbf24;
+  --warn-soft: #2b2112;
+  --btn: #6366f1;
+  --btn-hover: #4f46e5;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-md: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -8px rgb(0 0 0 / 0.55);
+  --glow: rgb(99 102 241 / 0.20);
+  --glow-2: rgb(168 85 247 / 0.12);
 }
 
 @theme inline {
