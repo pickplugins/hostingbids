@@ -65,3 +65,9 @@ If a collector fails or finds no plans, the last good plans stay and are marked 
 - **Windows Task Scheduler**: run `npm run collect` from this folder on a schedule, then rebuild (`npm run build`).
 
 The JSON is imported at build time, so new prices need a rebuild or redeploy (in dev they're picked up live).
+
+## Sitemap and robots.txt
+
+`/sitemap.xml` (`src/app/sitemap.ts`) lists the home, plans list, compare and about pages, every provider page and every plan page, with each plan's last-checked date. `/robots.txt` allows everything and points to the sitemap. Both are built at build time from the data files.
+
+Absolute URLs use https://hostingbids.com (`src/lib/site.ts`); set `SITE_URL` to build for another address, such as a staging site.

@@ -5,12 +5,14 @@ import { CurrencyProvider, CurrencySwitch } from "@/components/currency";
 import { Logo } from "@/components/Logo";
 import { NavLinks } from "@/components/NavLinks";
 import { generatedAt, rates } from "@/lib/data";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: { default: "HostingBids: compare web hosting prices", template: "%s · HostingBids" },
   description:
     "Compare hosting plans on intro price, renewal price and real multi-year cost, with prices collected from each provider's own pricing page.",
