@@ -1,12 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { PricePoint } from "@/lib/types";
 import { useMoney } from "./currency";
 
 const W = 640;
 const H = 200;
 const PAD = { top: 16, right: 64, bottom: 28, left: 48 };
+
+/* Today's date, read only in the browser: the prerender sees null and ends the
+   line at the last recorded change; hydration then extends it to today. */
+const noSubscribe = () => () => {};
+const todayIso = () => new Date().toISOString().slice(0, 10);
+const noToday = () => null;
 
 const fmtDate = (d: string) => new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
@@ -20,6 +26,7 @@ export function PriceHistory({ points, currency }: { points: PricePoint[]; curre
   const usd = (n: number | null) => native(n, currency);
   const [hover, setHover] = useState<number | null>(null);
   const [showTable, setShowTable] = useState(false);
+  const today = useSyncExternalStore(noSubscribe, todayIso, noToday);
 
   if (points.length === 0) return <p className="text-sm text-muted">No price recorded yet.</p>;
 
@@ -56,8 +63,7 @@ export function PriceHistory({ points, currency }: { points: PricePoint[]; curre
   }
 
   /* Extend the last price to today so the step reads as "still current". */
-  const today = new Date().toISOString().slice(0, 10);
-  const series = [...points, { ...points.at(-1)!, date: today > points.at(-1)!.date ? today : points.at(-1)!.date }];
+  const series = [...points, { ...points.at(-1)!, date: today && today > points.at(-1)!.date ? today : points.at(-1)!.date }];
   const t = series.map((p) => Date.parse(p.date));
   const t0 = t[0];
   /* Room after the last change, so a change made today still shows as a step. */
