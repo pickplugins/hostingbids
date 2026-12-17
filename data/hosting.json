@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:44:01.483Z",
+  "generatedAt": "2026-12-17T06:58:54.094Z",
   "rates": {
     "date": "2026-12-17",
     "source": "open.er-api.com",
@@ -645,6 +645,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Bangladeshi host with 3-year shared and BDIX plans priced to renew at the same rate, plus reseller hosting.",
+      "favicon": "https://hostnin.com/favicon.ico?favicon.2iex04q7sjue3.ico?dpl=2b753bdc3ff0601fcb4186aefddcf6d171d3c9eb",
       "status": {
         "method": "auto",
         "ok": true,
@@ -663,6 +664,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Bangladeshi cPanel and BDIX hosting on yearly terms with stated renewal prices, plus reseller plans.",
+      "favicon": "https://itnuthosting.com/wp-content/uploads/2025/12/it-nut-favicon-150x150.webp",
       "status": {
         "method": "auto",
         "ok": true,
@@ -683,6 +685,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Budget cPanel and BDIX hosting in Bangladesh, monthly reseller plans and VPS.",
+      "favicon": "https://bestwebhostbd.com/wp-content/uploads/2022/08/cropped-BestWebHost-3-e1717235802468-32x32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -703,6 +706,7 @@
       ],
       "moneyBackDays": 45,
       "summary": "Bangladeshi host pricing in US dollars: small shared plans in the USA, Singapore and Bangladesh (BDIX).",
+      "favicon": "https://gotmyhost.com/assets/img/favicon-gmh.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -721,6 +725,7 @@
       ],
       "moneyBackDays": null,
       "summary": "BDIX web hosting, reseller hosting and Ryzen BDIX VPS, priced monthly in US dollars.",
+      "favicon": "https://hexazn.com/assets/img/favicon.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -758,6 +763,7 @@
       ],
       "moneyBackDays": 7,
       "summary": "Bangla-language host: budget BDIX cPanel or Webuzo plans, premium hosting and reseller plans with stated renewals.",
+      "favicon": "https://www.amarhoster.com/storage/2022/01/Favicon-150x150.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -776,6 +782,7 @@
       ],
       "moneyBackDays": null,
       "summary": "BDIX hosting, reseller hosting and BDIX VPS in Bangladesh, billed monthly to 3-yearly.",
+      "favicon": "https://ummahhostbd.com/assets/front/img/fav_icon_17757495092041558410.jpg",
       "status": {
         "method": "auto",
         "ok": true,
@@ -795,6 +802,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Bangladeshi host with discounted yearly cPanel plans, Singapore budget hosting, BDIX VPS and reseller plans.",
+      "favicon": "https://hostnil.com/wp-content/uploads/2026/08/hostnil-logo.svg",
       "status": {
         "method": "auto",
         "ok": true,
@@ -814,6 +822,7 @@
       ],
       "moneyBackDays": null,
       "summary": "BDIX cPanel hosting and Ryzen or Xeon KVM VPS, with two months free on yearly billing.",
+      "favicon": "https://hostomega.com/public/img/brand/favicon.svg",
       "status": {
         "method": "auto",
         "ok": true,
@@ -833,6 +842,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Bangladeshi host priced in US dollars: USA and BDIX hosting and reseller plans billed yearly.",
+      "favicon": "https://hostorient.com/favicon.svg",
       "status": {
         "method": "auto",
         "ok": true,
@@ -851,6 +861,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Yearly-billed BDIX cPanel hosting, KVM VPS and reseller hosting in Bangladesh.",
+      "favicon": "https://www.tetrahostbd.com/assets/favicon-32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -871,6 +882,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Bangladeshi domain and hosting company with yearly BDIX cPanel plans.",
+      "favicon": "https://host.bd/Content/img/logo/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -887,6 +899,7 @@
       "locations": null,
       "moneyBackDays": null,
       "summary": "Shared cPanel hosting, OpenStack SSD VPS and German reseller plans, priced monthly in US dollars.",
+      "favicon": "https://mylighthost.com/assets/img/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -903,6 +916,7 @@
       "locations": null,
       "moneyBackDays": null,
       "summary": "Natore-based web firm selling cheap yearly shared hosting, cPanel VPS and reseller plans in US dollars.",
+      "favicon": "https://natoreit.com/public/images/1598354670.5f44f4eece9e6.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -923,6 +937,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Monthly-billed hosting in US dollars with servers in Bangladesh, the USA or Germany, plus BDIX VPS and reseller plans.",
+      "favicon": "https://sitechai.com/brand/icon-48.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -958,6 +973,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Dhaka host with yearly web hosting and monthly KVM VPS on Singapore or BDIX servers.",
+      "favicon": "https://www.wehostdhaka.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -974,6 +990,7 @@
       "locations": null,
       "moneyBackDays": 30,
       "summary": "Bangladeshi host priced in US dollars, with a large first-year coupon on yearly shared and reseller plans, and NVMe VPS.",
+      "favicon": "https://hostyap.com/assets/images/logo/hostyap-symbol-32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -992,6 +1009,7 @@
       ],
       "moneyBackDays": 7,
       "summary": "Bangladeshi host whose 3-year shared, BDIX and reseller prices renew at the same rate, plus BDIX VPS.",
+      "favicon": "https://flexohost.com/favicon.ico?favicon.db92c8ee.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -1014,6 +1032,218 @@
         "method": "auto",
         "ok": true,
         "fetchedAt": "2026-12-17T06:44:01.483Z",
+        "error": null
+      }
+    },
+    {
+      "id": "binduhost",
+      "name": "Bindu Host",
+      "website": "https://binduhost.com",
+      "collector": "binduhost",
+      "country": "BD",
+      "locations": [
+        "BD"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Bangladeshi host with yearly shared, BDIX and reseller plans that renew at the same price, plus BDIX VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostserverbd",
+      "name": "HostServerBD",
+      "website": "https://hostserverbd.com",
+      "collector": "hostserverbd",
+      "country": "BD",
+      "locations": [
+        "BD",
+        "US",
+        "SG"
+      ],
+      "moneyBackDays": null,
+      "summary": "Bangladeshi host with monthly BDIX, USA and Singapore shared hosting, VPS and BDIX reseller plans.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "bdswebhosting",
+      "name": "BDS Web Hosting",
+      "website": "https://bdswebhosting.com",
+      "collector": "bdswebhosting",
+      "country": "BD",
+      "locations": [
+        "BD"
+      ],
+      "moneyBackDays": null,
+      "summary": "Bangladeshi BDIX specialist: yearly BDIX hosting plus monthly BDIX VPS and reseller plans.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "bdixwebhost",
+      "name": "BDIX Web Host",
+      "website": "https://bdixwebhost.com",
+      "collector": "bdixwebhost",
+      "country": "BD",
+      "locations": [
+        "BD"
+      ],
+      "moneyBackDays": null,
+      "summary": "Bangladeshi host on its own BDIX network, with yearly BDIX cPanel hosting.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "bdwebtech",
+      "name": "BDwebTech",
+      "website": "https://bdwebtech.com",
+      "collector": "bdwebtech",
+      "country": "BD",
+      "locations": [
+        "BD"
+      ],
+      "moneyBackDays": null,
+      "summary": "Bangladeshi host with monthly shared, BDIX NVMe, KVM VPS and reseller plans.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "bdwebhost",
+      "name": "BD Web Host",
+      "website": "https://bdwebhost.com",
+      "collector": "bdwebhost",
+      "country": "BD",
+      "locations": [],
+      "moneyBackDays": null,
+      "summary": "Long-running Bangladeshi host with low monthly shared hosting and SSD KVM VPS prices.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "cloudhostcafe",
+      "name": "Cloud Host Cafe",
+      "website": "https://cloudhostcafe.com",
+      "collector": "cloudhostcafe",
+      "country": "BD",
+      "locations": [],
+      "moneyBackDays": 30,
+      "summary": "Bangladeshi host with shared, VPS and reseller plans quoted as starting monthly prices.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "arhost",
+      "name": "ARHOST",
+      "website": "https://arhostbd.com",
+      "collector": "arhost",
+      "country": "BD",
+      "locations": [
+        "BD",
+        "DE"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Bangladeshi web agency and host with annual shared and BDIX plans and managed VPS in Frankfurt.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostbari",
+      "name": "HostBari",
+      "website": "https://hostbari.com",
+      "collector": "hostbari",
+      "country": "BD",
+      "locations": [
+        "US",
+        "IN"
+      ],
+      "moneyBackDays": null,
+      "summary": "Bengali-language host selling shared hosting from US and Indian data centres.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostcmt",
+      "name": "HostCMT",
+      "website": "https://hostcmt.com",
+      "collector": "hostcmt",
+      "country": "BD",
+      "locations": [],
+      "moneyBackDays": 30,
+      "summary": "Bangladeshi host since 2013 with DirectAdmin budget, cPanel premium, KVM VPS and reseller plans.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostpico",
+      "name": "HostPico",
+      "website": "https://hostpico.com",
+      "collector": "hostpico",
+      "country": "BD",
+      "locations": [],
+      "moneyBackDays": null,
+      "summary": "Bangladeshi host with low-cost cPanel shared hosting and an NVMe VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostlagbe",
+      "name": "HostLagbe",
+      "website": "https://hostlagbe.com",
+      "collector": "hostlagbe",
+      "country": "BD",
+      "locations": [
+        "BD"
+      ],
+      "moneyBackDays": null,
+      "summary": "Bangladeshi host with cheap monthly shared and reseller hosting and a wide range of BDIX VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-17T06:58:54.094Z",
         "error": null
       }
     }
@@ -33446,6 +33676,5872 @@
         "method": "auto",
         "collector": "servermart",
         "checkedAt": "2026-12-17T06:44:01.483Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-shared-starter",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Starter",
+      "category": "shared",
+      "url": "https://binduhost.com/shared-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": 100,
+        "termMonths": 12,
+        "upfront": 1200,
+        "listMonthly": 200,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 25
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-shared-basic",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Basic",
+      "category": "shared",
+      "url": "https://binduhost.com/shared-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 150,
+        "renewalMonthly": 150,
+        "termMonths": 12,
+        "upfront": 1800,
+        "listMonthly": 300,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 50
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-shared-business",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Business",
+      "category": "shared",
+      "url": "https://binduhost.com/shared-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": 200,
+        "termMonths": 12,
+        "upfront": 2400,
+        "listMonthly": 400,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 100
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-shared-unlimited",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Unlimited",
+      "category": "shared",
+      "url": "https://binduhost.com/shared-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 250,
+        "renewalMonthly": 250,
+        "termMonths": 12,
+        "upfront": 3000,
+        "listMonthly": 500,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 100,
+        "storageGB": null,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 500
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-bdix-bdix-starter",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX Starter",
+      "category": "bdix",
+      "url": "https://binduhost.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": 100,
+        "termMonths": 12,
+        "upfront": 1200,
+        "listMonthly": null,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": null,
+        "bandwidthGB": 70,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-bdix-bdix-basic",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX Basic",
+      "category": "bdix",
+      "url": "https://binduhost.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 150,
+        "renewalMonthly": 150,
+        "termMonths": 12,
+        "upfront": 1800,
+        "listMonthly": null,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": 1.5,
+        "vcpu": null,
+        "bandwidthGB": 120,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-bdix-bdix-standard",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX Standard",
+      "category": "bdix",
+      "url": "https://binduhost.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": 200,
+        "termMonths": 12,
+        "upfront": 2400,
+        "listMonthly": null,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": 170,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-reseller-reseller-50gb",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Reseller 50GB",
+      "category": "reseller",
+      "url": "https://binduhost.com/reseller-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 2000,
+        "renewalMonthly": 2000,
+        "termMonths": 12,
+        "upfront": 24000,
+        "listMonthly": 4000,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-reseller-reseller-100gb",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Reseller 100GB",
+      "category": "reseller",
+      "url": "https://binduhost.com/reseller-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 3500,
+        "renewalMonthly": 3500,
+        "termMonths": 12,
+        "upfront": 42000,
+        "listMonthly": 7000,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 60
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-reseller-reseller-170gb",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Reseller 170GB",
+      "category": "reseller",
+      "url": "https://binduhost.com/reseller-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 6500,
+        "renewalMonthly": 6500,
+        "termMonths": 12,
+        "upfront": 78000,
+        "listMonthly": 13000,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 170,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 80
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-reseller-reseller-300gb",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "Reseller 300GB",
+      "category": "reseller",
+      "url": "https://binduhost.com/reseller-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 8500,
+        "renewalMonthly": 8500,
+        "termMonths": 12,
+        "upfront": 102000,
+        "listMonthly": 17000,
+        "note": "Yearly price; the page says it renews at the same price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 300,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 100
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-2",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 2",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 1204,
+        "renewalMonthly": 1204,
+        "termMonths": 1,
+        "upfront": 1204,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-4",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 4",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 2676,
+        "renewalMonthly": 2676,
+        "termMonths": 1,
+        "upfront": 2676,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-8",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 8",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 5756,
+        "renewalMonthly": 5756,
+        "termMonths": 1,
+        "upfront": 5756,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-12",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 12",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 8702,
+        "renewalMonthly": 8702,
+        "termMonths": 1,
+        "upfront": 8702,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 300,
+        "storageType": "NVMe",
+        "ramGB": 12,
+        "vcpu": 4,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-12-plus",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 12+",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 10309,
+        "renewalMonthly": 10309,
+        "termMonths": 1,
+        "upfront": 10309,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 350,
+        "storageType": "NVMe",
+        "ramGB": 12,
+        "vcpu": 6,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-16",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 16",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 11783,
+        "renewalMonthly": 11783,
+        "termMonths": 1,
+        "upfront": 11783,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 400,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 6,
+        "bandwidthGB": 6000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-16-plus",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 16+",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 12988,
+        "renewalMonthly": 12988,
+        "termMonths": 1,
+        "upfront": 12988,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 450,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": 8000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "binduhost-vps-bdix-vps-nvme-32",
+      "providerId": "binduhost",
+      "currency": "BDT",
+      "name": "BDIX VPS NVMe 32",
+      "category": "vps",
+      "url": "https://binduhost.com/vps-hosting-price-in-bangladesh/",
+      "price": {
+        "introMonthly": 14461,
+        "renewalMonthly": 14461,
+        "termMonths": 1,
+        "upfront": 14461,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": 16000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel",
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "binduhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-bdix-bdix-starter",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "BDIX Starter",
+      "category": "bdix",
+      "url": "https://hostserverbd.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 160,
+        "renewalMonthly": 160,
+        "termMonths": 1,
+        "upfront": 160,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 250,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-bdix-bdix-standard",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "BDIX Standard",
+      "category": "bdix",
+      "url": "https://hostserverbd.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 190,
+        "renewalMonthly": 190,
+        "termMonths": 1,
+        "upfront": 190,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-bdix-bdix-exclusive",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "BDIX Exclusive",
+      "category": "bdix",
+      "url": "https://hostserverbd.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 300,
+        "renewalMonthly": 300,
+        "termMonths": 1,
+        "upfront": 300,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 650,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-bdix-bdix-advance",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "BDIX Advance",
+      "category": "bdix",
+      "url": "https://hostserverbd.com/bdix-hosting/",
+      "price": {
+        "introMonthly": 450,
+        "renewalMonthly": 450,
+        "termMonths": 1,
+        "upfront": 450,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 30,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-usa-starter",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "USA Starter",
+      "category": "shared",
+      "url": "https://hostserverbd.com/usa-shared-hosting/",
+      "price": {
+        "introMonthly": 299,
+        "renewalMonthly": 299,
+        "termMonths": 1,
+        "upfront": 299,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 250,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-usa-standard",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "USA Standard",
+      "category": "shared",
+      "url": "https://hostserverbd.com/usa-shared-hosting/",
+      "price": {
+        "introMonthly": 399,
+        "renewalMonthly": 399,
+        "termMonths": 1,
+        "upfront": 399,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-usa-exclusive",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "USA Exclusive",
+      "category": "shared",
+      "url": "https://hostserverbd.com/usa-shared-hosting/",
+      "price": {
+        "introMonthly": 599,
+        "renewalMonthly": 599,
+        "termMonths": 1,
+        "upfront": 599,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 650,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-usa-advance",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "USA Advance",
+      "category": "shared",
+      "url": "https://hostserverbd.com/usa-shared-hosting/",
+      "price": {
+        "introMonthly": 849,
+        "renewalMonthly": 849,
+        "termMonths": 1,
+        "upfront": 849,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 30,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-singapore-starter",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "Singapore Starter",
+      "category": "shared",
+      "url": "https://hostserverbd.com/sg-shared-hosting/",
+      "price": {
+        "introMonthly": 199,
+        "renewalMonthly": 199,
+        "termMonths": 1,
+        "upfront": 199,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 250,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-singapore-standard",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "Singapore Standard",
+      "category": "shared",
+      "url": "https://hostserverbd.com/sg-shared-hosting/",
+      "price": {
+        "introMonthly": 249,
+        "renewalMonthly": 249,
+        "termMonths": 1,
+        "upfront": 249,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-singapore-exclusive",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "Singapore Exclusive",
+      "category": "shared",
+      "url": "https://hostserverbd.com/sg-shared-hosting/",
+      "price": {
+        "introMonthly": 399,
+        "renewalMonthly": 399,
+        "termMonths": 1,
+        "upfront": 399,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 650,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-shared-singapore-advance",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "Singapore Advance",
+      "category": "shared",
+      "url": "https://hostserverbd.com/sg-shared-hosting/",
+      "price": {
+        "introMonthly": 549,
+        "renewalMonthly": 549,
+        "termMonths": 1,
+        "upfront": 549,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 30,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-vps-vps-starter",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "VPS Starter",
+      "category": "vps",
+      "url": "https://hostserverbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 1200,
+        "renewalMonthly": 1200,
+        "termMonths": 1,
+        "upfront": 1200,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-vps-vps-standard",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "VPS Standard",
+      "category": "vps",
+      "url": "https://hostserverbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 2200,
+        "renewalMonthly": 2200,
+        "termMonths": 1,
+        "upfront": 2200,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-vps-vps-professional",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "VPS Professional",
+      "category": "vps",
+      "url": "https://hostserverbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 3800,
+        "renewalMonthly": 3800,
+        "termMonths": 1,
+        "upfront": 3800,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 80,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 4,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-vps-vps-business",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "VPS Business",
+      "category": "vps",
+      "url": "https://hostserverbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 6500,
+        "renewalMonthly": 6500,
+        "termMonths": 1,
+        "upfront": 6500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 160,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 6,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-vps-vps-enterprise",
+      "providerId": "hostserverbd",
+      "currency": "BDT",
+      "name": "VPS Enterprise",
+      "category": "vps",
+      "url": "https://hostserverbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 11500,
+        "renewalMonthly": 11500,
+        "termMonths": 1,
+        "upfront": 11500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 320,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": 6000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-reseller-bdix-reseller-12",
+      "providerId": "hostserverbd",
+      "currency": "USD",
+      "name": "BDIX Reseller 12",
+      "category": "reseller",
+      "url": "https://hostserverbd.com/bdix-reseller-hosting/",
+      "price": {
+        "introMonthly": 5.99,
+        "renewalMonthly": 5.99,
+        "termMonths": 1,
+        "upfront": 5.99,
+        "listMonthly": null,
+        "note": "Monthly price, in US dollars on the page."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 10,
+        "storageGB": 12,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 240,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-reseller-bdix-reseller-25",
+      "providerId": "hostserverbd",
+      "currency": "USD",
+      "name": "BDIX Reseller 25",
+      "category": "reseller",
+      "url": "https://hostserverbd.com/bdix-reseller-hosting/",
+      "price": {
+        "introMonthly": 11.99,
+        "renewalMonthly": 11.99,
+        "termMonths": 1,
+        "upfront": 11.99,
+        "listMonthly": null,
+        "note": "Monthly price, in US dollars on the page."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 12,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-reseller-bdix-reseller-50",
+      "providerId": "hostserverbd",
+      "currency": "USD",
+      "name": "BDIX Reseller 50",
+      "category": "reseller",
+      "url": "https://hostserverbd.com/bdix-reseller-hosting/",
+      "price": {
+        "introMonthly": 18.99,
+        "renewalMonthly": 18.99,
+        "termMonths": 1,
+        "upfront": 18.99,
+        "listMonthly": null,
+        "note": "Monthly price, in US dollars on the page."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 40,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostserverbd-reseller-bdix-reseller-100",
+      "providerId": "hostserverbd",
+      "currency": "USD",
+      "name": "BDIX Reseller 100",
+      "category": "reseller",
+      "url": "https://hostserverbd.com/bdix-reseller-hosting/",
+      "price": {
+        "introMonthly": 28.99,
+        "renewalMonthly": 28.99,
+        "termMonths": 1,
+        "upfront": 28.99,
+        "listMonthly": null,
+        "note": "Monthly price, in US dollars on the page."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 80,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostserverbd",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-bdix-bdix-starter",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX Starter",
+      "category": "bdix",
+      "url": "https://bdswebhosting.com/bdix-web-hosting",
+      "price": {
+        "introMonthly": 166.58,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1999,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-bdix-bdix-grower",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX Grower",
+      "category": "bdix",
+      "url": "https://bdswebhosting.com/bdix-web-hosting",
+      "price": {
+        "introMonthly": 291.58,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3499,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 4,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-bdix-bdix-economy",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX Economy",
+      "category": "bdix",
+      "url": "https://bdswebhosting.com/bdix-web-hosting",
+      "price": {
+        "introMonthly": 416.58,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4999,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 6,
+        "storageGB": 15,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-bdix-bdix-plus",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX Plus",
+      "category": "bdix",
+      "url": "https://bdswebhosting.com/bdix-web-hosting",
+      "price": {
+        "introMonthly": 499.92,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 5999,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 8,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": 3,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-vps-bdix-vps-starter",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX VPS Starter",
+      "category": "vps",
+      "url": "https://bdswebhosting.com/bdix-vps",
+      "price": {
+        "introMonthly": 999,
+        "renewalMonthly": 999,
+        "termMonths": 1,
+        "upfront": 999,
+        "listMonthly": 1800
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-vps-bdix-vps-standard",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX VPS Standard",
+      "category": "vps",
+      "url": "https://bdswebhosting.com/bdix-vps",
+      "price": {
+        "introMonthly": 1799,
+        "renewalMonthly": 1799,
+        "termMonths": 1,
+        "upfront": 1799,
+        "listMonthly": 3000
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-vps-bdix-vps-premium",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX VPS Premium",
+      "category": "vps",
+      "url": "https://bdswebhosting.com/bdix-vps",
+      "price": {
+        "introMonthly": 2499,
+        "renewalMonthly": 2499,
+        "termMonths": 1,
+        "upfront": 2499,
+        "listMonthly": 4000
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 150,
+        "storageType": "NVMe",
+        "ramGB": 12,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-vps-bdix-vps-ultimate",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "BDIX VPS Ultimate",
+      "category": "vps",
+      "url": "https://bdswebhosting.com/bdix-vps",
+      "price": {
+        "introMonthly": 2999,
+        "renewalMonthly": 2999,
+        "termMonths": 1,
+        "upfront": 2999,
+        "listMonthly": 5000
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 250,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-reseller-reseller-entry",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "Reseller Entry",
+      "category": "reseller",
+      "url": "https://bdswebhosting.com/bdix-reseller-hosting",
+      "price": {
+        "introMonthly": 999,
+        "renewalMonthly": 999,
+        "termMonths": 1,
+        "upfront": 999,
+        "listMonthly": 1800
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "accounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-reseller-reseller-growth",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "Reseller Growth",
+      "category": "reseller",
+      "url": "https://bdswebhosting.com/bdix-reseller-hosting",
+      "price": {
+        "introMonthly": 1499,
+        "renewalMonthly": 1499,
+        "termMonths": 1,
+        "upfront": 1499,
+        "listMonthly": 3000
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "accounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-reseller-reseller-plus",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "Reseller Plus",
+      "category": "reseller",
+      "url": "https://bdswebhosting.com/bdix-reseller-hosting",
+      "price": {
+        "introMonthly": 1999,
+        "renewalMonthly": 1999,
+        "termMonths": 1,
+        "upfront": 1999,
+        "listMonthly": 4000
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 150,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "accounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdswebhosting-reseller-reseller-expert",
+      "providerId": "bdswebhosting",
+      "currency": "BDT",
+      "name": "Reseller Expert",
+      "category": "reseller",
+      "url": "https://bdswebhosting.com/bdix-reseller-hosting",
+      "price": {
+        "introMonthly": 2499,
+        "renewalMonthly": 2499,
+        "termMonths": 1,
+        "upfront": 2499,
+        "listMonthly": 5000
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "accounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdswebhosting",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdixwebhost-bdix-bdix-basic",
+      "providerId": "bdixwebhost",
+      "currency": "BDT",
+      "name": "BDIX Basic",
+      "category": "bdix",
+      "url": "https://bdixwebhost.com/bdix-hosting",
+      "price": {
+        "introMonthly": 166.58,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1999,
+        "listMonthly": 299,
+        "note": "Yearly price (৳299/mo billed monthly); the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 300,
+        "emailAccounts": 10
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel",
+        "daily-backups"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdixwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdixwebhost-bdix-bdix-plus",
+      "providerId": "bdixwebhost",
+      "currency": "BDT",
+      "name": "BDIX Plus",
+      "category": "bdix",
+      "url": "https://bdixwebhost.com/bdix-hosting",
+      "price": {
+        "introMonthly": 299.92,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3599,
+        "listMonthly": 499,
+        "note": "Yearly price (৳499/mo billed monthly); the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 500,
+        "emailAccounts": 50
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel",
+        "daily-backups"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdixwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdixwebhost-bdix-bdix-pro",
+      "providerId": "bdixwebhost",
+      "currency": "BDT",
+      "name": "BDIX Pro",
+      "category": "bdix",
+      "url": "https://bdixwebhost.com/bdix-hosting",
+      "price": {
+        "introMonthly": 466.58,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 5599,
+        "listMonthly": 999,
+        "note": "Yearly price (৳999/mo billed monthly); the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel",
+        "daily-backups"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdixwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-shared-starter",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Starter",
+      "category": "shared",
+      "url": "https://bdwebtech.com/shared-hosting/",
+      "price": {
+        "introMonthly": 80,
+        "renewalMonthly": 80,
+        "termMonths": 1,
+        "upfront": 80,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 1,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 20,
+        "emailAccounts": 100
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-shared-advanced",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Advanced",
+      "category": "shared",
+      "url": "https://bdwebtech.com/shared-hosting/",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": 200,
+        "termMonths": 1,
+        "upfront": 200,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-shared-professional",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Professional",
+      "category": "shared",
+      "url": "https://bdwebtech.com/shared-hosting/",
+      "price": {
+        "introMonthly": 350,
+        "renewalMonthly": 350,
+        "termMonths": 1,
+        "upfront": 350,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-shared-sky",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Sky",
+      "category": "shared",
+      "url": "https://bdwebtech.com/shared-hosting/",
+      "price": {
+        "introMonthly": 1000,
+        "renewalMonthly": 1000,
+        "termMonths": 1,
+        "upfront": 1000,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 4,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-bdix-bdix-starter",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "BDIX Starter",
+      "category": "bdix",
+      "url": "https://bdwebtech.com/bdix-ssd-nvme-hosting/",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": 100,
+        "termMonths": 1,
+        "upfront": 100,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 1,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 20,
+        "emailAccounts": 100
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-bdix-bdix-advanced",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "BDIX Advanced",
+      "category": "bdix",
+      "url": "https://bdwebtech.com/bdix-ssd-nvme-hosting/",
+      "price": {
+        "introMonthly": 400,
+        "renewalMonthly": 400,
+        "termMonths": 1,
+        "upfront": 400,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-bdix-bdix-professional",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "BDIX Professional",
+      "category": "bdix",
+      "url": "https://bdwebtech.com/bdix-ssd-nvme-hosting/",
+      "price": {
+        "introMonthly": 800,
+        "renewalMonthly": 800,
+        "termMonths": 1,
+        "upfront": 800,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-bdix-bdix-ssd-max",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "BDIX SSD Max",
+      "category": "bdix",
+      "url": "https://bdwebtech.com/bdix-ssd-nvme-hosting/",
+      "price": {
+        "introMonthly": 1500,
+        "renewalMonthly": 1500,
+        "termMonths": 1,
+        "upfront": 1500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 4,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "litespeed",
+        "cpanel"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-vps-kvm-ssd-1",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "KVM SSD 1",
+      "category": "vps",
+      "url": "https://bdwebtech.com/kvm-ssd-vps/",
+      "price": {
+        "introMonthly": 1500,
+        "renewalMonthly": 1500,
+        "termMonths": 1,
+        "upfront": 1500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-vps-kvm-ssd-2",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "KVM SSD 2",
+      "category": "vps",
+      "url": "https://bdwebtech.com/kvm-ssd-vps/",
+      "price": {
+        "introMonthly": 2500,
+        "renewalMonthly": 2500,
+        "termMonths": 1,
+        "upfront": 2500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 80,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-vps-kvm-ssd-3",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "KVM SSD 3",
+      "category": "vps",
+      "url": "https://bdwebtech.com/kvm-ssd-vps/",
+      "price": {
+        "introMonthly": 4500,
+        "renewalMonthly": 4500,
+        "termMonths": 1,
+        "upfront": 4500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 160,
+        "storageType": "NVMe",
+        "ramGB": 6,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-vps-kvm-ssd-4",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "KVM SSD 4",
+      "category": "vps",
+      "url": "https://bdwebtech.com/kvm-ssd-vps/",
+      "price": {
+        "introMonthly": 8000,
+        "renewalMonthly": 8000,
+        "termMonths": 1,
+        "upfront": 8000,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 320,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-reseller-reseller-1",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Reseller 1",
+      "category": "reseller",
+      "url": "https://bdwebtech.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 1000,
+        "renewalMonthly": 1000,
+        "termMonths": 1,
+        "upfront": 1000,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": null,
+        "accounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-reseller-reseller-2",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Reseller 2",
+      "category": "reseller",
+      "url": "https://bdwebtech.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 1800,
+        "renewalMonthly": 1800,
+        "termMonths": 1,
+        "upfront": 1800,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": null,
+        "accounts": 40
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-reseller-reseller-3",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Reseller 3",
+      "category": "reseller",
+      "url": "https://bdwebtech.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 2500,
+        "renewalMonthly": 2500,
+        "termMonths": 1,
+        "upfront": 2500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null,
+        "accounts": 60
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebtech-reseller-reseller-4",
+      "providerId": "bdwebtech",
+      "currency": "BDT",
+      "name": "Reseller 4",
+      "category": "reseller",
+      "url": "https://bdwebtech.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 4000,
+        "renewalMonthly": 4000,
+        "termMonths": 1,
+        "upfront": 4000,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 80
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebtech",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-1",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 1",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 150,
+        "renewalMonthly": 150,
+        "termMonths": 1,
+        "upfront": 150,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 2,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-2",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 2",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": 200,
+        "termMonths": 1,
+        "upfront": 200,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-3",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 3",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 300,
+        "renewalMonthly": 300,
+        "termMonths": 1,
+        "upfront": 300,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-4",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 4",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 500,
+        "renewalMonthly": 500,
+        "termMonths": 1,
+        "upfront": 500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 4,
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 2500,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-10",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 10",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 500,
+        "renewalMonthly": 500,
+        "termMonths": 1,
+        "upfront": 500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-20",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 20",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 750,
+        "renewalMonthly": 750,
+        "termMonths": 1,
+        "upfront": 750,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-50",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 50",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 1000,
+        "renewalMonthly": 1000,
+        "termMonths": 1,
+        "upfront": 1000,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-shared-shared-100",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "Shared 100",
+      "category": "shared",
+      "url": "https://bdwebhost.com/shared-hosting",
+      "price": {
+        "introMonthly": 1500,
+        "renewalMonthly": 1500,
+        "termMonths": 1,
+        "upfront": 1500,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-vps-vps-1",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "VPS 1",
+      "category": "vps",
+      "url": "https://bdwebhost.com/vps-hosting",
+      "price": {
+        "introMonthly": 450,
+        "renewalMonthly": 450,
+        "termMonths": 1,
+        "upfront": 450,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-vps-vps-2",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "VPS 2",
+      "category": "vps",
+      "url": "https://bdwebhost.com/vps-hosting",
+      "price": {
+        "introMonthly": 800,
+        "renewalMonthly": 800,
+        "termMonths": 1,
+        "upfront": 800,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-vps-vps-3",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "VPS 3",
+      "category": "vps",
+      "url": "https://bdwebhost.com/vps-hosting",
+      "price": {
+        "introMonthly": 950,
+        "renewalMonthly": 950,
+        "termMonths": 1,
+        "upfront": 950,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": 3,
+        "vcpu": 1,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-vps-vps-4",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "VPS 4",
+      "category": "vps",
+      "url": "https://bdwebhost.com/vps-hosting",
+      "price": {
+        "introMonthly": 1600,
+        "renewalMonthly": 1600,
+        "termMonths": 1,
+        "upfront": 1600,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-vps-vps-5",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "VPS 5",
+      "category": "vps",
+      "url": "https://bdwebhost.com/vps-hosting",
+      "price": {
+        "introMonthly": 2400,
+        "renewalMonthly": 2400,
+        "termMonths": 1,
+        "upfront": 2400,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 400,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "bdwebhost-vps-vps-6",
+      "providerId": "bdwebhost",
+      "currency": "BDT",
+      "name": "VPS 6",
+      "category": "vps",
+      "url": "https://bdwebhost.com/vps-hosting",
+      "price": {
+        "introMonthly": 3200,
+        "renewalMonthly": 3200,
+        "termMonths": 1,
+        "upfront": 3200,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 800,
+        "storageType": "SSD",
+        "ramGB": 30,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "bdwebhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-shared-starter",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Starter",
+      "category": "shared",
+      "url": "https://cloudhostcafe.com/web-hosing/shared-hosting-pricing-plans/all-shared-hosting/",
+      "price": {
+        "introMonthly": 25,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 25,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 1,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-shared-cheap-hosting",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Cheap Hosting",
+      "category": "shared",
+      "url": "https://cloudhostcafe.com/web-hosing/shared-hosting-pricing-plans/all-shared-hosting/",
+      "price": {
+        "introMonthly": 160,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 160,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-shared-unlimited-low-budget",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Unlimited Low Budget",
+      "category": "shared",
+      "url": "https://cloudhostcafe.com/web-hosing/shared-hosting-pricing-plans/all-shared-hosting/",
+      "price": {
+        "introMonthly": 375,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 375,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-shared-unlimited-heavy-duty",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Unlimited Heavy Duty",
+      "category": "shared",
+      "url": "https://cloudhostcafe.com/web-hosing/shared-hosting-pricing-plans/all-shared-hosting/",
+      "price": {
+        "introMonthly": 583.25,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 583.25,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-1",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 1",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 1076.88,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1076.88,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 0.88 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": null,
+        "ramGB": 0.5,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-2",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 2",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 1341.13,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1341.13,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 1.17 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 30,
+        "storageType": null,
+        "ramGB": 0.75,
+        "vcpu": null,
+        "bandwidthGB": 600,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-3",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 3",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 1738.75,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1738.75,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 1.17 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": null,
+        "ramGB": 1,
+        "vcpu": null,
+        "bandwidthGB": 800,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-4",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 4",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 2186.07,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 2186.07,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 1.96 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": null,
+        "ramGB": 1.5,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-5",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 5",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 2881.9,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 2881.9,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 2.43 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 80,
+        "storageType": null,
+        "ramGB": 2,
+        "vcpu": null,
+        "bandwidthGB": 1500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-6",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 6",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 3677.13,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 3677.13,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 3.20 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": null,
+        "ramGB": 2.5,
+        "vcpu": null,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-vps-vps-7",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "VPS 7",
+      "category": "vps",
+      "url": "https://cloudhostcafe.com/server/vps-server/",
+      "price": {
+        "introMonthly": 5565.82,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 5565.82,
+        "listMonthly": null,
+        "note": "\"Starting at\" monthly price; 6.40 GHz of CPU. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": null,
+        "ramGB": 5,
+        "vcpu": null,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-reseller-reseller-r1",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Reseller R1",
+      "category": "reseller",
+      "url": "https://cloudhostcafe.com/web-hosing/reseller-hosting/",
+      "price": {
+        "introMonthly": 1148.17,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1148.17,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": null,
+        "storageGB": 40,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 800,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-reseller-reseller-r2",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Reseller R2",
+      "category": "reseller",
+      "url": "https://cloudhostcafe.com/web-hosing/reseller-hosting/",
+      "price": {
+        "introMonthly": 1298.05,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1298.05,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": null,
+        "storageGB": 50,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-reseller-reseller-r3",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Reseller R3",
+      "category": "reseller",
+      "url": "https://cloudhostcafe.com/web-hosing/reseller-hosting/",
+      "price": {
+        "introMonthly": 1697.7,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1697.7,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": null,
+        "storageGB": 100,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "cloudhostcafe-reseller-reseller-r4",
+      "providerId": "cloudhostcafe",
+      "currency": "BDT",
+      "name": "Reseller R4",
+      "category": "reseller",
+      "url": "https://cloudhostcafe.com/web-hosing/reseller-hosting/",
+      "price": {
+        "introMonthly": 2546.97,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 2546.97,
+        "listMonthly": null,
+        "note": "\"From\" monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": null,
+        "storageGB": 200,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "cloudhostcafe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-shared-basic",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Basic",
+      "category": "shared",
+      "url": "https://arhostbd.com/shared-hosting/",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1200,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 1,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 20,
+        "emailAccounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-shared-standard",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Standard",
+      "category": "shared",
+      "url": "https://arhostbd.com/shared-hosting/",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2400,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 3,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 60,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-shared-premium",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Premium",
+      "category": "shared",
+      "url": "https://arhostbd.com/shared-hosting/",
+      "price": {
+        "introMonthly": 333.33,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4000,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-shared-enterprise",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Enterprise",
+      "category": "shared",
+      "url": "https://arhostbd.com/shared-hosting/",
+      "price": {
+        "introMonthly": 600,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 7200,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-bdix-bdix-basic",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "BDIX Basic",
+      "category": "bdix",
+      "url": "https://arhostbd.com/bdix-hosting-in-bangladesh/",
+      "price": {
+        "introMonthly": 350,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4200,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 250,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-bdix-bdix-pro",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "BDIX Pro",
+      "category": "bdix",
+      "url": "https://arhostbd.com/bdix-hosting-in-bangladesh/",
+      "price": {
+        "introMonthly": 625,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 7500,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-bdix-bdix-advanced",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "BDIX Advanced",
+      "category": "bdix",
+      "url": "https://arhostbd.com/bdix-hosting-in-bangladesh/",
+      "price": {
+        "introMonthly": 1137.5,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 13650,
+        "listMonthly": null,
+        "note": "Yearly price. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-vps-managed-vps-1",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Managed VPS 1",
+      "category": "vps",
+      "url": "https://arhostbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 4000,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 48000,
+        "listMonthly": 4500,
+        "note": "Yearly price (৳4500/mo billed monthly); managed, with cPanel. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 80,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [
+        "DE"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-vps-managed-vps-2",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Managed VPS 2",
+      "category": "vps",
+      "url": "https://arhostbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 7000,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 84000,
+        "listMonthly": 7500,
+        "note": "Yearly price (৳7500/mo billed monthly); managed, with cPanel. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 160,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [
+        "DE"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-vps-managed-vps-3",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Managed VPS 3",
+      "category": "vps",
+      "url": "https://arhostbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 8333.33,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 100000,
+        "listMonthly": 10500,
+        "note": "Yearly price (৳10500/mo billed monthly); managed, with cPanel. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 240,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 6,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [
+        "DE"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "arhost-vps-managed-vps-4",
+      "providerId": "arhost",
+      "currency": "BDT",
+      "name": "Managed VPS 4",
+      "category": "vps",
+      "url": "https://arhostbd.com/vps-hosting/",
+      "price": {
+        "introMonthly": 14000,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 168000,
+        "listMonthly": 14500,
+        "note": "Yearly price (৳14500/mo billed monthly); managed, with cPanel. The page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 360,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": 15000,
+        "emailAccounts": null
+      },
+      "features": [
+        "cpanel"
+      ],
+      "locations": [
+        "DE"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "arhost",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostbari-shared-standard-us",
+      "providerId": "hostbari",
+      "currency": "BDT",
+      "name": "Standard (US)",
+      "category": "shared",
+      "url": "https://hostbari.com/hosting/shared",
+      "price": {
+        "introMonthly": 204.67,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2456,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostbari",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostbari-shared-standard-india",
+      "providerId": "hostbari",
+      "currency": "BDT",
+      "name": "Standard (India)",
+      "category": "shared",
+      "url": "https://hostbari.com/hosting/shared",
+      "price": {
+        "introMonthly": 293.08,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3517,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "IN"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostbari",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostbari-shared-business-us",
+      "providerId": "hostbari",
+      "currency": "BDT",
+      "name": "Business (US)",
+      "category": "shared",
+      "url": "https://hostbari.com/hosting/shared",
+      "price": {
+        "introMonthly": 514.42,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 6173,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 25
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostbari",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostbari-shared-pro-us",
+      "providerId": "hostbari",
+      "currency": "BDT",
+      "name": "Pro (US)",
+      "category": "shared",
+      "url": "https://hostbari.com/hosting/shared",
+      "price": {
+        "introMonthly": 735.67,
+        "renewalMonthly": null,
+        "termMonths": 3,
+        "upfront": 2207,
+        "listMonthly": null,
+        "note": "Quarterly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 50
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostbari",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostbari-shared-business-india",
+      "providerId": "hostbari",
+      "currency": "BDT",
+      "name": "Business (India)",
+      "category": "shared",
+      "url": "https://hostbari.com/hosting/shared",
+      "price": {
+        "introMonthly": 735.5,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 8826,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 25
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "IN"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostbari",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostbari-shared-pro-india",
+      "providerId": "hostbari",
+      "currency": "BDT",
+      "name": "Pro (India)",
+      "category": "shared",
+      "url": "https://hostbari.com/hosting/shared",
+      "price": {
+        "introMonthly": 956.58,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 11479,
+        "listMonthly": null,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 50
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed"
+      ],
+      "locations": [
+        "IN"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostbari",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-cloudlite",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "CloudLite",
+      "category": "shared",
+      "url": "https://hostcmt.com/budget-web-hosting",
+      "price": {
+        "introMonthly": 246,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 246,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "directadmin"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-cloudstart",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "CloudStart",
+      "category": "shared",
+      "url": "https://hostcmt.com/budget-web-hosting",
+      "price": {
+        "introMonthly": 492,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 492,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "directadmin"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-cloudpro",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "CloudPro",
+      "category": "shared",
+      "url": "https://hostcmt.com/budget-web-hosting",
+      "price": {
+        "introMonthly": 738,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 738,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 15,
+        "storageGB": 15,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 150,
+        "emailAccounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "directadmin"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-cloudmax",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "CloudMax",
+      "category": "shared",
+      "url": "https://hostcmt.com/budget-web-hosting",
+      "price": {
+        "introMonthly": 984,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 984,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "directadmin"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-startx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "StartX",
+      "category": "shared",
+      "url": "https://hostcmt.com/premium-web-hosting",
+      "price": {
+        "introMonthly": 313.74,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 313.74,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 2,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 40,
+        "emailAccounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "weekly-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-launchx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "LaunchX",
+      "category": "shared",
+      "url": "https://hostcmt.com/premium-web-hosting",
+      "price": {
+        "introMonthly": 502.74,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 502.74,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "weekly-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-powerx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "PowerX",
+      "category": "shared",
+      "url": "https://hostcmt.com/premium-web-hosting",
+      "price": {
+        "introMonthly": 754.74,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 754.74,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 15,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "weekly-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-shared-elitex",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "EliteX",
+      "category": "shared",
+      "url": "https://hostcmt.com/premium-web-hosting",
+      "price": {
+        "introMonthly": 1132.74,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1132.74,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "weekly-backups",
+        "email",
+        "cpanel",
+        "litespeed",
+        "cdn"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-vps-corex",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "CoreX",
+      "category": "vps",
+      "url": "https://hostcmt.com/kvm-vps",
+      "price": {
+        "introMonthly": 796,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 796,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-vps-boostx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "BoostX",
+      "category": "vps",
+      "url": "https://hostcmt.com/kvm-vps",
+      "price": {
+        "introMonthly": 1769,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1769,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-vps-turbox",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "TurboX",
+      "category": "vps",
+      "url": "https://hostcmt.com/kvm-vps",
+      "price": {
+        "introMonthly": 3800,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 3800,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-vps-ultrax",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "UltraX",
+      "category": "vps",
+      "url": "https://hostcmt.com/kvm-vps",
+      "price": {
+        "introMonthly": 5747,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 5747,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 300,
+        "storageType": "NVMe",
+        "ramGB": 12,
+        "vcpu": 4,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-reseller-reseller-starterx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "Reseller StarterX",
+      "category": "reseller",
+      "url": "https://hostcmt.com/reseller-hosting",
+      "price": {
+        "introMonthly": 2950.77,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 2950.77,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 800,
+        "emailAccounts": null,
+        "accounts": 25
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-reseller-reseller-launchx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "Reseller LaunchX",
+      "category": "reseller",
+      "url": "https://hostcmt.com/reseller-hosting",
+      "price": {
+        "introMonthly": 3541.17,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 3541.17,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": null,
+        "accounts": 35
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-reseller-reseller-powerx",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "Reseller PowerX",
+      "category": "reseller",
+      "url": "https://hostcmt.com/reseller-hosting",
+      "price": {
+        "introMonthly": 4574.37,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 4574.37,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 2000,
+        "emailAccounts": null,
+        "accounts": 45
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostcmt-reseller-reseller-elitex",
+      "providerId": "hostcmt",
+      "currency": "BDT",
+      "name": "Reseller EliteX",
+      "category": "reseller",
+      "url": "https://hostcmt.com/reseller-hosting",
+      "price": {
+        "introMonthly": 6788.37,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 6788.37,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 4000,
+        "emailAccounts": null,
+        "accounts": 60
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostcmt",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostpico-shared-starter",
+      "providerId": "hostpico",
+      "currency": "BDT",
+      "name": "Starter",
+      "category": "shared",
+      "url": "https://hostpico.com/shared-hosting/",
+      "price": {
+        "introMonthly": 90,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1080,
+        "listMonthly": 90,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 4,
+        "storageGB": 1,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 5
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostpico",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostpico-shared-economy",
+      "providerId": "hostpico",
+      "currency": "BDT",
+      "name": "Economy",
+      "category": "shared",
+      "url": "https://hostpico.com/shared-hosting/",
+      "price": {
+        "introMonthly": 133.33,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1600,
+        "listMonthly": 133,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 6,
+        "storageGB": 2,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 50
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostpico",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostpico-shared-standard",
+      "providerId": "hostpico",
+      "currency": "BDT",
+      "name": "Standard",
+      "category": "shared",
+      "url": "https://hostpico.com/shared-hosting/",
+      "price": {
+        "introMonthly": 241.67,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2900,
+        "listMonthly": 241,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 11,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 100
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostpico",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostpico-shared-advanced",
+      "providerId": "hostpico",
+      "currency": "BDT",
+      "name": "Advanced",
+      "category": "shared",
+      "url": "https://hostpico.com/shared-hosting/",
+      "price": {
+        "introMonthly": 400,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4800,
+        "listMonthly": 400,
+        "note": "Yearly price; the page doesn't say what it renews at."
+      },
+      "specs": {
+        "websites": 16,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostpico",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostpico-vps-nm-vps-1",
+      "providerId": "hostpico",
+      "currency": "BDT",
+      "name": "NM-VPS-1",
+      "category": "vps",
+      "url": "https://hostpico.com/vps-hosting/",
+      "price": {
+        "introMonthly": 1120,
+        "renewalMonthly": 1120,
+        "termMonths": 1,
+        "upfront": 1120,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostpico",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-shared-starter",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Starter",
+      "category": "shared",
+      "url": "https://hostlagbe.com/shared-hosting",
+      "price": {
+        "introMonthly": 49,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 49,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "weekly-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-shared-personal",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Personal",
+      "category": "shared",
+      "url": "https://hostlagbe.com/shared-hosting",
+      "price": {
+        "introMonthly": 99,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 99,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 50
+      },
+      "features": [
+        "free-ssl",
+        "weekly-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-shared-business",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Business",
+      "category": "shared",
+      "url": "https://hostlagbe.com/shared-hosting",
+      "price": {
+        "introMonthly": 199,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 199,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-shared-pro",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Pro",
+      "category": "shared",
+      "url": "https://hostlagbe.com/shared-hosting",
+      "price": {
+        "introMonthly": 299,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 299,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "daily-backups",
+        "email",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-1-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 1 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 449,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 449,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 15,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 200,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-2-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 2 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 549,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 549,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-3-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 3 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 649,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 649,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": 3,
+        "vcpu": 1,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-4-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 4 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 799,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 799,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 30,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-6-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 6 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 999,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 999,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "NVMe",
+        "ramGB": 6,
+        "vcpu": 3,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-8-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 8 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 1349,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1349,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 1500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-12-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 12 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 1999,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1999,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 80,
+        "storageType": "NVMe",
+        "ramGB": 12,
+        "vcpu": 6,
+        "bandwidthGB": 1500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-16-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 16 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 2649,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 2649,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 120,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-24-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 24 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 3299,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 3299,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 150,
+        "storageType": "NVMe",
+        "ramGB": 24,
+        "vcpu": 8,
+        "bandwidthGB": 2500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-vps-bdix-vps-32-gb",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "BDIX VPS 32 GB",
+      "category": "vps",
+      "url": "https://hostlagbe.com/vps-hosting",
+      "price": {
+        "introMonthly": 4299,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 4299,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 12,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "BD"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-reseller-reseller-25",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Reseller 25",
+      "category": "reseller",
+      "url": "https://hostlagbe.com/reseller-hosting",
+      "price": {
+        "introMonthly": 299,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 299,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-reseller-reseller-50",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Reseller 50",
+      "category": "reseller",
+      "url": "https://hostlagbe.com/reseller-hosting",
+      "price": {
+        "introMonthly": 499,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 499,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-reseller-reseller-100",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Reseller 100",
+      "category": "reseller",
+      "url": "https://hostlagbe.com/reseller-hosting",
+      "price": {
+        "introMonthly": 899,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 899,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": 30
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostlagbe-reseller-reseller-200",
+      "providerId": "hostlagbe",
+      "currency": "BDT",
+      "name": "Reseller 200",
+      "category": "reseller",
+      "url": "https://hostlagbe.com/reseller-hosting",
+      "price": {
+        "introMonthly": 1499,
+        "renewalMonthly": null,
+        "termMonths": 1,
+        "upfront": 1499,
+        "listMonthly": null,
+        "note": "Monthly price; the page doesn't say which term it needs or what it renews at."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "accounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "hostlagbe",
+        "checkedAt": "2026-12-17T06:58:54.094Z",
         "stale": false
       }
     },

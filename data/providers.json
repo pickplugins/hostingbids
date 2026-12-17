@@ -704,5 +704,156 @@
     ],
     "moneyBackDays": null,
     "summary": "Bangladeshi cloud provider with yearly Virtualmin web hosting."
+  },
+  {
+    "id": "binduhost",
+    "name": "Bindu Host",
+    "website": "https://binduhost.com",
+    "collector": "binduhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host with yearly shared, BDIX and reseller plans that renew at the same price, plus BDIX VPS.",
+    "favicon": "https://binduhost.com/icon.png?icon.332sb0qh60cl8.png"
+  },
+  {
+    "id": "hostserverbd",
+    "name": "HostServerBD",
+    "website": "https://hostserverbd.com",
+    "collector": "hostserverbd",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US",
+      "SG"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host with monthly BDIX, USA and Singapore shared hosting, VPS and BDIX reseller plans.",
+    "favicon": "https://hostserverbd.com/assets/favicon.webp"
+  },
+  {
+    "id": "bdswebhosting",
+    "name": "BDS Web Hosting",
+    "website": "https://bdswebhosting.com",
+    "collector": "bdswebhosting",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi BDIX specialist: yearly BDIX hosting plus monthly BDIX VPS and reseller plans.",
+    "favicon": "https://bdswebhosting.com/favicon.svg"
+  },
+  {
+    "id": "bdixwebhost",
+    "name": "BDIX Web Host",
+    "website": "https://bdixwebhost.com",
+    "collector": "bdixwebhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host on its own BDIX network, with yearly BDIX cPanel hosting.",
+    "favicon": "https://bdixwebhost.com/assets/image/favicon.png"
+  },
+  {
+    "id": "bdwebtech",
+    "name": "BDwebTech",
+    "website": "https://bdwebtech.com",
+    "collector": "bdwebtech",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host with monthly shared, BDIX NVMe, KVM VPS and reseller plans.",
+    "favicon": "https://bdwebtech.com/favicon.ico"
+  },
+  {
+    "id": "bdwebhost",
+    "name": "BD Web Host",
+    "website": "https://bdwebhost.com",
+    "collector": "bdwebhost",
+    "country": "BD",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Long-running Bangladeshi host with low monthly shared hosting and SSD KVM VPS prices.",
+    "favicon": "https://bdwebhost.com/img/favicon.png"
+  },
+  {
+    "id": "cloudhostcafe",
+    "name": "Cloud Host Cafe",
+    "website": "https://cloudhostcafe.com",
+    "collector": "cloudhostcafe",
+    "country": "BD",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host with shared, VPS and reseller plans quoted as starting monthly prices.",
+    "favicon": "https://cloudhostcafe.com/wp-content/uploads/2017/09/favicon.png"
+  },
+  {
+    "id": "arhost",
+    "name": "ARHOST",
+    "website": "https://arhostbd.com",
+    "collector": "arhost",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "DE"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi web agency and host with annual shared and BDIX plans and managed VPS in Frankfurt.",
+    "favicon": "https://arhostbd.com/wp-content/uploads/2025/01/cropped-favicon1-32x32.png"
+  },
+  {
+    "id": "hostbari",
+    "name": "HostBari",
+    "website": "https://hostbari.com",
+    "collector": "hostbari",
+    "country": "BD",
+    "locations": [
+      "US",
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bengali-language host selling shared hosting from US and Indian data centres."
+  },
+  {
+    "id": "hostcmt",
+    "name": "HostCMT",
+    "website": "https://hostcmt.com",
+    "collector": "hostcmt",
+    "country": "BD",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host since 2013 with DirectAdmin budget, cPanel premium, KVM VPS and reseller plans.",
+    "favicon": "https://hostcmt.com/img/favicon.ico"
+  },
+  {
+    "id": "hostpico",
+    "name": "HostPico",
+    "website": "https://hostpico.com",
+    "collector": "hostpico",
+    "country": "BD",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host with low-cost cPanel shared hosting and an NVMe VPS.",
+    "favicon": "https://hostpico.com/wp-content/uploads/2024/09/icon.png"
+  },
+  {
+    "id": "hostlagbe",
+    "name": "HostLagbe",
+    "website": "https://hostlagbe.com",
+    "collector": "hostlagbe",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi host with cheap monthly shared and reseller hosting and a wide range of BDIX VPS.",
+    "favicon": "https://hostlagbe.com/favicon-32.png?v=1784732428"
   }
 ]

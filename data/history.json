@@ -6158,5 +6158,1097 @@
       "intro": 1113.5,
       "renewal": null
     }
+  ],
+  "binduhost-shared-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 100,
+      "renewal": 100
+    }
+  ],
+  "binduhost-shared-basic": [
+    {
+      "date": "2026-12-17",
+      "intro": 150,
+      "renewal": 150
+    }
+  ],
+  "binduhost-shared-business": [
+    {
+      "date": "2026-12-17",
+      "intro": 200,
+      "renewal": 200
+    }
+  ],
+  "binduhost-shared-unlimited": [
+    {
+      "date": "2026-12-17",
+      "intro": 250,
+      "renewal": 250
+    }
+  ],
+  "binduhost-bdix-bdix-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 100,
+      "renewal": 100
+    }
+  ],
+  "binduhost-bdix-bdix-basic": [
+    {
+      "date": "2026-12-17",
+      "intro": 150,
+      "renewal": 150
+    }
+  ],
+  "binduhost-bdix-bdix-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 200,
+      "renewal": 200
+    }
+  ],
+  "binduhost-reseller-reseller-50gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 2000,
+      "renewal": 2000
+    }
+  ],
+  "binduhost-reseller-reseller-100gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 3500,
+      "renewal": 3500
+    }
+  ],
+  "binduhost-reseller-reseller-170gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 6500,
+      "renewal": 6500
+    }
+  ],
+  "binduhost-reseller-reseller-300gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 8500,
+      "renewal": 8500
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 1204,
+      "renewal": 1204
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 2676,
+      "renewal": 2676
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-8": [
+    {
+      "date": "2026-12-17",
+      "intro": 5756,
+      "renewal": 5756
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-12": [
+    {
+      "date": "2026-12-17",
+      "intro": 8702,
+      "renewal": 8702
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-12-plus": [
+    {
+      "date": "2026-12-17",
+      "intro": 10309,
+      "renewal": 10309
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-16": [
+    {
+      "date": "2026-12-17",
+      "intro": 11783,
+      "renewal": 11783
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-16-plus": [
+    {
+      "date": "2026-12-17",
+      "intro": 12988,
+      "renewal": 12988
+    }
+  ],
+  "binduhost-vps-bdix-vps-nvme-32": [
+    {
+      "date": "2026-12-17",
+      "intro": 14461,
+      "renewal": 14461
+    }
+  ],
+  "hostserverbd-bdix-bdix-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 160,
+      "renewal": 160
+    }
+  ],
+  "hostserverbd-bdix-bdix-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 190,
+      "renewal": 190
+    }
+  ],
+  "hostserverbd-bdix-bdix-exclusive": [
+    {
+      "date": "2026-12-17",
+      "intro": 300,
+      "renewal": 300
+    }
+  ],
+  "hostserverbd-bdix-bdix-advance": [
+    {
+      "date": "2026-12-17",
+      "intro": 450,
+      "renewal": 450
+    }
+  ],
+  "hostserverbd-shared-usa-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 299,
+      "renewal": 299
+    }
+  ],
+  "hostserverbd-shared-usa-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 399,
+      "renewal": 399
+    }
+  ],
+  "hostserverbd-shared-usa-exclusive": [
+    {
+      "date": "2026-12-17",
+      "intro": 599,
+      "renewal": 599
+    }
+  ],
+  "hostserverbd-shared-usa-advance": [
+    {
+      "date": "2026-12-17",
+      "intro": 849,
+      "renewal": 849
+    }
+  ],
+  "hostserverbd-shared-singapore-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 199,
+      "renewal": 199
+    }
+  ],
+  "hostserverbd-shared-singapore-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 249,
+      "renewal": 249
+    }
+  ],
+  "hostserverbd-shared-singapore-exclusive": [
+    {
+      "date": "2026-12-17",
+      "intro": 399,
+      "renewal": 399
+    }
+  ],
+  "hostserverbd-shared-singapore-advance": [
+    {
+      "date": "2026-12-17",
+      "intro": 549,
+      "renewal": 549
+    }
+  ],
+  "hostserverbd-vps-vps-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 1200,
+      "renewal": 1200
+    }
+  ],
+  "hostserverbd-vps-vps-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 2200,
+      "renewal": 2200
+    }
+  ],
+  "hostserverbd-vps-vps-professional": [
+    {
+      "date": "2026-12-17",
+      "intro": 3800,
+      "renewal": 3800
+    }
+  ],
+  "hostserverbd-vps-vps-business": [
+    {
+      "date": "2026-12-17",
+      "intro": 6500,
+      "renewal": 6500
+    }
+  ],
+  "hostserverbd-vps-vps-enterprise": [
+    {
+      "date": "2026-12-17",
+      "intro": 11500,
+      "renewal": 11500
+    }
+  ],
+  "hostserverbd-reseller-bdix-reseller-12": [
+    {
+      "date": "2026-12-17",
+      "intro": 5.99,
+      "renewal": 5.99
+    }
+  ],
+  "hostserverbd-reseller-bdix-reseller-25": [
+    {
+      "date": "2026-12-17",
+      "intro": 11.99,
+      "renewal": 11.99
+    }
+  ],
+  "hostserverbd-reseller-bdix-reseller-50": [
+    {
+      "date": "2026-12-17",
+      "intro": 18.99,
+      "renewal": 18.99
+    }
+  ],
+  "hostserverbd-reseller-bdix-reseller-100": [
+    {
+      "date": "2026-12-17",
+      "intro": 28.99,
+      "renewal": 28.99
+    }
+  ],
+  "bdswebhosting-bdix-bdix-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 166.58,
+      "renewal": null
+    }
+  ],
+  "bdswebhosting-bdix-bdix-grower": [
+    {
+      "date": "2026-12-17",
+      "intro": 291.58,
+      "renewal": null
+    }
+  ],
+  "bdswebhosting-bdix-bdix-economy": [
+    {
+      "date": "2026-12-17",
+      "intro": 416.58,
+      "renewal": null
+    }
+  ],
+  "bdswebhosting-bdix-bdix-plus": [
+    {
+      "date": "2026-12-17",
+      "intro": 499.92,
+      "renewal": null
+    }
+  ],
+  "bdswebhosting-vps-bdix-vps-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 999,
+      "renewal": 999
+    }
+  ],
+  "bdswebhosting-vps-bdix-vps-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 1799,
+      "renewal": 1799
+    }
+  ],
+  "bdswebhosting-vps-bdix-vps-premium": [
+    {
+      "date": "2026-12-17",
+      "intro": 2499,
+      "renewal": 2499
+    }
+  ],
+  "bdswebhosting-vps-bdix-vps-ultimate": [
+    {
+      "date": "2026-12-17",
+      "intro": 2999,
+      "renewal": 2999
+    }
+  ],
+  "bdswebhosting-reseller-reseller-entry": [
+    {
+      "date": "2026-12-17",
+      "intro": 999,
+      "renewal": 999
+    }
+  ],
+  "bdswebhosting-reseller-reseller-growth": [
+    {
+      "date": "2026-12-17",
+      "intro": 1499,
+      "renewal": 1499
+    }
+  ],
+  "bdswebhosting-reseller-reseller-plus": [
+    {
+      "date": "2026-12-17",
+      "intro": 1999,
+      "renewal": 1999
+    }
+  ],
+  "bdswebhosting-reseller-reseller-expert": [
+    {
+      "date": "2026-12-17",
+      "intro": 2499,
+      "renewal": 2499
+    }
+  ],
+  "bdixwebhost-bdix-bdix-basic": [
+    {
+      "date": "2026-12-17",
+      "intro": 166.58,
+      "renewal": null
+    }
+  ],
+  "bdixwebhost-bdix-bdix-plus": [
+    {
+      "date": "2026-12-17",
+      "intro": 299.92,
+      "renewal": null
+    }
+  ],
+  "bdixwebhost-bdix-bdix-pro": [
+    {
+      "date": "2026-12-17",
+      "intro": 466.58,
+      "renewal": null
+    }
+  ],
+  "bdwebtech-shared-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 80,
+      "renewal": 80
+    }
+  ],
+  "bdwebtech-shared-advanced": [
+    {
+      "date": "2026-12-17",
+      "intro": 200,
+      "renewal": 200
+    }
+  ],
+  "bdwebtech-shared-professional": [
+    {
+      "date": "2026-12-17",
+      "intro": 350,
+      "renewal": 350
+    }
+  ],
+  "bdwebtech-shared-sky": [
+    {
+      "date": "2026-12-17",
+      "intro": 1000,
+      "renewal": 1000
+    }
+  ],
+  "bdwebtech-bdix-bdix-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 100,
+      "renewal": 100
+    }
+  ],
+  "bdwebtech-bdix-bdix-advanced": [
+    {
+      "date": "2026-12-17",
+      "intro": 400,
+      "renewal": 400
+    }
+  ],
+  "bdwebtech-bdix-bdix-professional": [
+    {
+      "date": "2026-12-17",
+      "intro": 800,
+      "renewal": 800
+    }
+  ],
+  "bdwebtech-bdix-bdix-ssd-max": [
+    {
+      "date": "2026-12-17",
+      "intro": 1500,
+      "renewal": 1500
+    }
+  ],
+  "bdwebtech-vps-kvm-ssd-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 1500,
+      "renewal": 1500
+    }
+  ],
+  "bdwebtech-vps-kvm-ssd-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 2500,
+      "renewal": 2500
+    }
+  ],
+  "bdwebtech-vps-kvm-ssd-3": [
+    {
+      "date": "2026-12-17",
+      "intro": 4500,
+      "renewal": 4500
+    }
+  ],
+  "bdwebtech-vps-kvm-ssd-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 8000,
+      "renewal": 8000
+    }
+  ],
+  "bdwebtech-reseller-reseller-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 1000,
+      "renewal": 1000
+    }
+  ],
+  "bdwebtech-reseller-reseller-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 1800,
+      "renewal": 1800
+    }
+  ],
+  "bdwebtech-reseller-reseller-3": [
+    {
+      "date": "2026-12-17",
+      "intro": 2500,
+      "renewal": 2500
+    }
+  ],
+  "bdwebtech-reseller-reseller-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 4000,
+      "renewal": 4000
+    }
+  ],
+  "bdwebhost-shared-shared-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 150,
+      "renewal": 150
+    }
+  ],
+  "bdwebhost-shared-shared-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 200,
+      "renewal": 200
+    }
+  ],
+  "bdwebhost-shared-shared-3": [
+    {
+      "date": "2026-12-17",
+      "intro": 300,
+      "renewal": 300
+    }
+  ],
+  "bdwebhost-shared-shared-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 500,
+      "renewal": 500
+    }
+  ],
+  "bdwebhost-shared-shared-10": [
+    {
+      "date": "2026-12-17",
+      "intro": 500,
+      "renewal": 500
+    }
+  ],
+  "bdwebhost-shared-shared-20": [
+    {
+      "date": "2026-12-17",
+      "intro": 750,
+      "renewal": 750
+    }
+  ],
+  "bdwebhost-shared-shared-50": [
+    {
+      "date": "2026-12-17",
+      "intro": 1000,
+      "renewal": 1000
+    }
+  ],
+  "bdwebhost-shared-shared-100": [
+    {
+      "date": "2026-12-17",
+      "intro": 1500,
+      "renewal": 1500
+    }
+  ],
+  "bdwebhost-vps-vps-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 450,
+      "renewal": 450
+    }
+  ],
+  "bdwebhost-vps-vps-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 800,
+      "renewal": 800
+    }
+  ],
+  "bdwebhost-vps-vps-3": [
+    {
+      "date": "2026-12-17",
+      "intro": 950,
+      "renewal": 950
+    }
+  ],
+  "bdwebhost-vps-vps-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 1600,
+      "renewal": 1600
+    }
+  ],
+  "bdwebhost-vps-vps-5": [
+    {
+      "date": "2026-12-17",
+      "intro": 2400,
+      "renewal": 2400
+    }
+  ],
+  "bdwebhost-vps-vps-6": [
+    {
+      "date": "2026-12-17",
+      "intro": 3200,
+      "renewal": 3200
+    }
+  ],
+  "cloudhostcafe-shared-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 25,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-shared-cheap-hosting": [
+    {
+      "date": "2026-12-17",
+      "intro": 160,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-shared-unlimited-low-budget": [
+    {
+      "date": "2026-12-17",
+      "intro": 375,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-shared-unlimited-heavy-duty": [
+    {
+      "date": "2026-12-17",
+      "intro": 583.25,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 1076.88,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 1341.13,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-3": [
+    {
+      "date": "2026-12-17",
+      "intro": 1738.75,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 2186.07,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-5": [
+    {
+      "date": "2026-12-17",
+      "intro": 2881.9,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-6": [
+    {
+      "date": "2026-12-17",
+      "intro": 3677.13,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-vps-vps-7": [
+    {
+      "date": "2026-12-17",
+      "intro": 5565.82,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-reseller-reseller-r1": [
+    {
+      "date": "2026-12-17",
+      "intro": 1148.17,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-reseller-reseller-r2": [
+    {
+      "date": "2026-12-17",
+      "intro": 1298.05,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-reseller-reseller-r3": [
+    {
+      "date": "2026-12-17",
+      "intro": 1697.7,
+      "renewal": null
+    }
+  ],
+  "cloudhostcafe-reseller-reseller-r4": [
+    {
+      "date": "2026-12-17",
+      "intro": 2546.97,
+      "renewal": null
+    }
+  ],
+  "arhost-shared-basic": [
+    {
+      "date": "2026-12-17",
+      "intro": 100,
+      "renewal": null
+    }
+  ],
+  "arhost-shared-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 200,
+      "renewal": null
+    }
+  ],
+  "arhost-shared-premium": [
+    {
+      "date": "2026-12-17",
+      "intro": 333.33,
+      "renewal": null
+    }
+  ],
+  "arhost-shared-enterprise": [
+    {
+      "date": "2026-12-17",
+      "intro": 600,
+      "renewal": null
+    }
+  ],
+  "arhost-bdix-bdix-basic": [
+    {
+      "date": "2026-12-17",
+      "intro": 350,
+      "renewal": null
+    }
+  ],
+  "arhost-bdix-bdix-pro": [
+    {
+      "date": "2026-12-17",
+      "intro": 625,
+      "renewal": null
+    }
+  ],
+  "arhost-bdix-bdix-advanced": [
+    {
+      "date": "2026-12-17",
+      "intro": 1137.5,
+      "renewal": null
+    }
+  ],
+  "arhost-vps-managed-vps-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 4000,
+      "renewal": null
+    }
+  ],
+  "arhost-vps-managed-vps-2": [
+    {
+      "date": "2026-12-17",
+      "intro": 7000,
+      "renewal": null
+    }
+  ],
+  "arhost-vps-managed-vps-3": [
+    {
+      "date": "2026-12-17",
+      "intro": 8333.33,
+      "renewal": null
+    }
+  ],
+  "arhost-vps-managed-vps-4": [
+    {
+      "date": "2026-12-17",
+      "intro": 14000,
+      "renewal": null
+    }
+  ],
+  "hostbari-shared-standard-us": [
+    {
+      "date": "2026-12-17",
+      "intro": 204.67,
+      "renewal": null
+    }
+  ],
+  "hostbari-shared-standard-india": [
+    {
+      "date": "2026-12-17",
+      "intro": 293.08,
+      "renewal": null
+    }
+  ],
+  "hostbari-shared-business-us": [
+    {
+      "date": "2026-12-17",
+      "intro": 514.42,
+      "renewal": null
+    }
+  ],
+  "hostbari-shared-pro-us": [
+    {
+      "date": "2026-12-17",
+      "intro": 735.67,
+      "renewal": null
+    }
+  ],
+  "hostbari-shared-business-india": [
+    {
+      "date": "2026-12-17",
+      "intro": 735.5,
+      "renewal": null
+    }
+  ],
+  "hostbari-shared-pro-india": [
+    {
+      "date": "2026-12-17",
+      "intro": 956.58,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-cloudlite": [
+    {
+      "date": "2026-12-17",
+      "intro": 246,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-cloudstart": [
+    {
+      "date": "2026-12-17",
+      "intro": 492,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-cloudpro": [
+    {
+      "date": "2026-12-17",
+      "intro": 738,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-cloudmax": [
+    {
+      "date": "2026-12-17",
+      "intro": 984,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-startx": [
+    {
+      "date": "2026-12-17",
+      "intro": 313.74,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-launchx": [
+    {
+      "date": "2026-12-17",
+      "intro": 502.74,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-powerx": [
+    {
+      "date": "2026-12-17",
+      "intro": 754.74,
+      "renewal": null
+    }
+  ],
+  "hostcmt-shared-elitex": [
+    {
+      "date": "2026-12-17",
+      "intro": 1132.74,
+      "renewal": null
+    }
+  ],
+  "hostcmt-vps-corex": [
+    {
+      "date": "2026-12-17",
+      "intro": 796,
+      "renewal": null
+    }
+  ],
+  "hostcmt-vps-boostx": [
+    {
+      "date": "2026-12-17",
+      "intro": 1769,
+      "renewal": null
+    }
+  ],
+  "hostcmt-vps-turbox": [
+    {
+      "date": "2026-12-17",
+      "intro": 3800,
+      "renewal": null
+    }
+  ],
+  "hostcmt-vps-ultrax": [
+    {
+      "date": "2026-12-17",
+      "intro": 5747,
+      "renewal": null
+    }
+  ],
+  "hostcmt-reseller-reseller-starterx": [
+    {
+      "date": "2026-12-17",
+      "intro": 2950.77,
+      "renewal": null
+    }
+  ],
+  "hostcmt-reseller-reseller-launchx": [
+    {
+      "date": "2026-12-17",
+      "intro": 3541.17,
+      "renewal": null
+    }
+  ],
+  "hostcmt-reseller-reseller-powerx": [
+    {
+      "date": "2026-12-17",
+      "intro": 4574.37,
+      "renewal": null
+    }
+  ],
+  "hostcmt-reseller-reseller-elitex": [
+    {
+      "date": "2026-12-17",
+      "intro": 6788.37,
+      "renewal": null
+    }
+  ],
+  "hostpico-shared-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 90,
+      "renewal": null
+    }
+  ],
+  "hostpico-shared-economy": [
+    {
+      "date": "2026-12-17",
+      "intro": 133.33,
+      "renewal": null
+    }
+  ],
+  "hostpico-shared-standard": [
+    {
+      "date": "2026-12-17",
+      "intro": 241.67,
+      "renewal": null
+    }
+  ],
+  "hostpico-shared-advanced": [
+    {
+      "date": "2026-12-17",
+      "intro": 400,
+      "renewal": null
+    }
+  ],
+  "hostpico-vps-nm-vps-1": [
+    {
+      "date": "2026-12-17",
+      "intro": 1120,
+      "renewal": 1120
+    }
+  ],
+  "hostlagbe-shared-starter": [
+    {
+      "date": "2026-12-17",
+      "intro": 49,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-shared-personal": [
+    {
+      "date": "2026-12-17",
+      "intro": 99,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-shared-business": [
+    {
+      "date": "2026-12-17",
+      "intro": 199,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-shared-pro": [
+    {
+      "date": "2026-12-17",
+      "intro": 299,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-1-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 449,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-2-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 549,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-3-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 649,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-4-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 799,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-6-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 999,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-8-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 1349,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-12-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 1999,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-16-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 2649,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-24-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 3299,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-vps-bdix-vps-32-gb": [
+    {
+      "date": "2026-12-17",
+      "intro": 4299,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-reseller-reseller-25": [
+    {
+      "date": "2026-12-17",
+      "intro": 299,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-reseller-reseller-50": [
+    {
+      "date": "2026-12-17",
+      "intro": 499,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-reseller-reseller-100": [
+    {
+      "date": "2026-12-17",
+      "intro": 899,
+      "renewal": null
+    }
+  ],
+  "hostlagbe-reseller-reseller-200": [
+    {
+      "date": "2026-12-17",
+      "intro": 1499,
+      "renewal": null
+    }
   ]
 }
