@@ -1,20 +1,20 @@
 // Traces the HostingBids logo PNG into an SVG: one potrace pass per colour layer.
-// Usage: node trace.js <input.png> <out-logo.svg> <out-icon.svg>
-const sharp = require("sharp");
-const { Potrace } = require("potrace");
-const fs = require("fs");
+// Usage: node scripts/brand/trace-logo.mjs <input.png> <out-logo.svg> <out-icon.svg>
+import sharp from "sharp";
+import potrace from "potrace"; // not a project dependency: npm install potrace to rerun
+import fs from "node:fs";
+
+const { Potrace } = potrace;
 
 const [input, outLogo, outIcon] = process.argv.slice(2);
 
 const ICON_MAX_X = 508; // the icon's blue ends at x=494 and the "h" starts at x=519
 const SPARKS = { x0: 1380, x1: 1490, y0: 280, y1: 380 }; // the little yellow strokes by the gavel
-const TAG = { x0: 335, x1: 530, y0: 400, y1: 605 };
 const HOLE = { cx: 397, cy: 447, r: 13 }; // the tag's punch hole, a dark circle
 
 function classify(r, g, b, x, y) {
   if (Math.min(r, g, b) > 215) return null; // background and white details (dots, $, separators)
   if (Math.hypot(x - HOLE.cx, y - HOLE.cy) <= HOLE.r) return "tagHole";
-  const inTag = x >= TAG.x0 && x <= TAG.x1 && y >= TAG.y0 && y <= TAG.y1;
   if (r > 170 && b < 150 && r > g) {
     if (x >= SPARKS.x0 && x <= SPARKS.x1 && y >= SPARKS.y0 && y <= SPARKS.y1) return "sparks";
     return x < 560 ? "tag" : "bids";

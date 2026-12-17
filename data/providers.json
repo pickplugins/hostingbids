@@ -429,5 +429,280 @@
     "moneyBackDays": 30,
     "summary": "LiteSpeed shared hosting billed yearly and KVM VPS; Dhaka data centre with Singapore and Amsterdam options.",
     "favicon": "https://datahostbd.com/brand/favicon?v=49d2c2572f47"
+  },
+  {
+    "id": "hostnin",
+    "name": "HostNin",
+    "website": "https://hostnin.com",
+    "collector": "hostnin",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host with 3-year shared and BDIX plans priced to renew at the same rate, plus reseller hosting.",
+    "favicon": "https://hostnin.com/favicon.ico?favicon.2iex04q7sjue3.ico?dpl=2b753bdc3ff0601fcb4186aefddcf6d171d3c9eb"
+  },
+  {
+    "id": "itnut",
+    "name": "IT Nut Hosting",
+    "website": "https://itnuthosting.com",
+    "collector": "itnut",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi cPanel and BDIX hosting on yearly terms with stated renewal prices, plus reseller plans.",
+    "favicon": "https://itnuthosting.com/wp-content/uploads/2025/12/it-nut-favicon-150x150.webp"
+  },
+  {
+    "id": "bestwebhostbd",
+    "name": "BestWebHostBD",
+    "website": "https://bestwebhostbd.com",
+    "collector": "bestwebhostbd",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "DE",
+      "FI"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Budget cPanel and BDIX hosting in Bangladesh, monthly reseller plans and VPS.",
+    "favicon": "https://bestwebhostbd.com/wp-content/uploads/2022/08/cropped-BestWebHost-3-e1717235802468-32x32.png"
+  },
+  {
+    "id": "gotmyhost",
+    "name": "GotMyHost",
+    "website": "https://gotmyhost.com",
+    "collector": "gotmyhost",
+    "country": "BD",
+    "locations": [
+      "US",
+      "SG",
+      "BD"
+    ],
+    "moneyBackDays": 45,
+    "summary": "Bangladeshi host pricing in US dollars: small shared plans in the USA, Singapore and Bangladesh (BDIX).",
+    "favicon": "https://gotmyhost.com/assets/img/favicon-gmh.png"
+  },
+  {
+    "id": "hexazn",
+    "name": "Hexazn",
+    "website": "https://hexazn.com",
+    "collector": "hexazn",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "BDIX web hosting, reseller hosting and Ryzen BDIX VPS, priced monthly in US dollars.",
+    "favicon": "https://hexazn.com/assets/img/favicon.png"
+  },
+  {
+    "id": "hostmight",
+    "name": "HostMight",
+    "website": "https://hostmight.com",
+    "collector": "hostmight",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": 30,
+    "summary": "Long-running Bangladeshi host with half-price yearly shared and BDIX plans and small KVM VPS."
+  },
+  {
+    "id": "amarhoster",
+    "name": "AmarHoster",
+    "website": "https://www.amarhoster.com",
+    "collector": "amarhoster",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US",
+      "SG",
+      "NL"
+    ],
+    "moneyBackDays": 7,
+    "summary": "Bangla-language host: budget BDIX cPanel or Webuzo plans, premium hosting and reseller plans with stated renewals.",
+    "favicon": "https://www.amarhoster.com/storage/2022/01/Favicon-150x150.png"
+  },
+  {
+    "id": "ummahhost",
+    "name": "Ummah Host BD",
+    "website": "https://ummahhostbd.com",
+    "collector": "ummahhost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "BDIX hosting, reseller hosting and BDIX VPS in Bangladesh, billed monthly to 3-yearly.",
+    "favicon": "https://ummahhostbd.com/assets/front/img/fav_icon_17757495092041558410.jpg"
+  },
+  {
+    "id": "hostnil",
+    "name": "HostNil",
+    "website": "https://hostnil.com",
+    "collector": "hostnil",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "SG"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host with discounted yearly cPanel plans, Singapore budget hosting, BDIX VPS and reseller plans.",
+    "favicon": "https://hostnil.com/wp-content/uploads/2026/08/hostnil-logo.svg"
+  },
+  {
+    "id": "hostomega",
+    "name": "HostOmega",
+    "website": "https://hostomega.com",
+    "collector": "hostomega",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "BDIX cPanel hosting and Ryzen or Xeon KVM VPS, with two months free on yearly billing.",
+    "favicon": "https://hostomega.com/public/img/brand/favicon.svg"
+  },
+  {
+    "id": "hostorient",
+    "name": "HostOrient",
+    "website": "https://hostorient.com",
+    "collector": "hostorient",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host priced in US dollars: USA and BDIX hosting and reseller plans billed yearly.",
+    "favicon": "https://hostorient.com/favicon.svg"
+  },
+  {
+    "id": "tetrahost",
+    "name": "TetraHost",
+    "website": "https://www.tetrahostbd.com",
+    "collector": "tetrahost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Yearly-billed BDIX cPanel hosting, KVM VPS and reseller hosting in Bangladesh.",
+    "favicon": "https://www.tetrahostbd.com/assets/favicon-32.png"
+  },
+  {
+    "id": "hostbd",
+    "name": "host.bd",
+    "website": "https://host.bd",
+    "collector": "hostbd",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US",
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi domain and hosting company with yearly BDIX cPanel plans.",
+    "favicon": "https://host.bd/Content/img/logo/favicon.ico"
+  },
+  {
+    "id": "mylighthost",
+    "name": "MyLightHost",
+    "website": "https://mylighthost.com",
+    "collector": "mylighthost",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Shared cPanel hosting, OpenStack SSD VPS and German reseller plans, priced monthly in US dollars.",
+    "favicon": "https://mylighthost.com/assets/img/favicon.ico"
+  },
+  {
+    "id": "natoreit",
+    "name": "Natore-IT",
+    "website": "https://natoreit.com",
+    "collector": "natoreit",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": null,
+    "summary": "Natore-based web firm selling cheap yearly shared hosting, cPanel VPS and reseller plans in US dollars.",
+    "favicon": "https://natoreit.com/public/images/1598354670.5f44f4eece9e6.png"
+  },
+  {
+    "id": "sitechai",
+    "name": "SiteChai",
+    "website": "https://sitechai.com",
+    "collector": "sitechai",
+    "country": "BD",
+    "locations": [
+      "BD",
+      "US",
+      "DE"
+    ],
+    "moneyBackDays": null,
+    "summary": "Monthly-billed hosting in US dollars with servers in Bangladesh, the USA or Germany, plus BDIX VPS and reseller plans.",
+    "favicon": "https://sitechai.com/brand/icon-48.png"
+  },
+  {
+    "id": "unikbd",
+    "name": "UnikBD",
+    "website": "https://unikbd.com",
+    "collector": "unikbd",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": 30,
+    "summary": "Small Bangladeshi web firm with two yearly hosting plans alongside website development."
+  },
+  {
+    "id": "wehostdhaka",
+    "name": "We Host Dhaka",
+    "website": "https://www.wehostdhaka.com",
+    "collector": "wehostdhaka",
+    "country": "BD",
+    "locations": [
+      "SG",
+      "BD"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Dhaka host with yearly web hosting and monthly KVM VPS on Singapore or BDIX servers.",
+    "favicon": "https://www.wehostdhaka.com/favicon.ico"
+  },
+  {
+    "id": "hostyap",
+    "name": "Hostyap",
+    "website": "https://hostyap.com",
+    "collector": "hostyap",
+    "country": "BD",
+    "locations": null,
+    "moneyBackDays": 30,
+    "summary": "Bangladeshi host priced in US dollars, with a large first-year coupon on yearly shared and reseller plans, and NVMe VPS.",
+    "favicon": "https://hostyap.com/assets/images/logo/hostyap-symbol-32.png"
+  },
+  {
+    "id": "flexohost",
+    "name": "FlexoHost",
+    "website": "https://flexohost.com",
+    "collector": "flexohost",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": 7,
+    "summary": "Bangladeshi host whose 3-year shared, BDIX and reseller prices renew at the same rate, plus BDIX VPS.",
+    "favicon": "https://flexohost.com/favicon.ico?favicon.db92c8ee.ico"
+  },
+  {
+    "id": "servermart",
+    "name": "ServerMart",
+    "website": "https://servermart.net",
+    "collector": "servermart",
+    "country": "BD",
+    "locations": [
+      "BD"
+    ],
+    "moneyBackDays": null,
+    "summary": "Bangladeshi cloud provider with yearly Virtualmin web hosting."
   }
 ]

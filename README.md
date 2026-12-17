@@ -39,11 +39,16 @@ Each collector exports an async function that returns plans (see `scripts/collec
 | DreamHost (shared, DreamPress, VPS), IONOS (shared; prices from the page's `__prices__` JSON), ScalaHosting (shared + managed cloud, 36-month prices), InterServer (shared, 12-month price), ChemiCloud (shared, 36-month prices) | Automatic, USD |
 | Dhaka Web Host (BDIX + shared, BDIX VPS), CloudWave BD (BDIX, BDIX VPS), BDIX Host (shared, BDIX business), Hosting Bangladesh (BDIX), DataHost BD (shared, VPS) | Automatic, prices in BDT |
 | Cyber Developer BD (BDIX, USA shared, BDIX VPS), SatisfyHost (BDIX on 3-year terms, shared, BDIX VPS) | Automatic: Bangladeshi companies that price in USD |
+| HostNin (shared + BDIX 3-year, reseller), IT Nut (shared, BDIX, reseller), BestWebHostBD (shared, BDIX, reseller, VPS), HostMight (shared, BDIX, VPS), AmarHoster (BDIX budget/premium in cPanel and Webuzo, reseller; Bengali page, digits converted), Ummah Host BD (BDIX, reseller, BDIX VPS), HostNil (shared, Singapore budget, BDIX VPS, reseller), HostOmega (BDIX, VPS), TetraHost (BDIX, VPS, reseller), host.bd (BDIX), UnikBD (two homepage plans), We Host Dhaka (shared, VPS), FlexoHost (shared, BDIX, reseller 3-year; BDIX VPS), ServerMart (Virtualmin web hosting) | Automatic, prices in BDT |
+| GotMyHost (USA + BDIX shared), Hexazn (BDIX, reseller, BDIX VPS), HostOrient (USA + BDIX shared and reseller), MyLightHost (shared, VPS, German reseller), Natore-IT (shared, VPS, reseller), SiteChai (shared, BDIX, BDIX VPS, reseller), Hostyap (shared + reseller with its first-year code, VPS) | Automatic: Bangladeshi companies that price in USD |
 | Krystal (UK, shared, monthly) | Automatic, GBP |
 | Contabo (Germany, Cloud VPS, 24-month term price) | Automatic, EUR |
 | InMotion Hosting, Cloudways | Collector written; the sites return 403 to Node's fetch (they serve curl), so `manual-plans.json` holds plans parsed from their pages on 2026-12-16 |
 | Namecheap (shared + VPS), Bluehost (shared) | Block scripted requests: entered by hand from their pages on 2026-12-16 |
 | SiteGround, HostGator, Vultr, Linode | Block scripted requests: add by hand |
+| hosting.com, HostTier | Prices load by script (hosting.com's plan grid stayed empty in a browser too): not added |
+
+Checked and left out on 2026-12-17: alphainf.net and hostbn.com don't respond; limdahost.com is down (Cloudflare 523) and serverbd.com is suspended (Limda and ServerBD are collected from limda.net and serverbd.net); zitengine.com and optosoft-it.com show no hosting prices. Where a provider's shared and BDIX pages list identical plans (TetraHost, HostOmega, host.bd, We Host Dhaka's two shared pages) only one page is read. AmarHoster's page lists Premium 12G at ৳12,960/yr, below Premium 10G; that's the page's figure. HostMight's reseller cards show no sale price, so they're skipped.
 
 Notes: ChemiCloud and Contabo don't show what their long terms renew at, so renewal is blank; Contabo also sets prices by visitor region and doesn't say whether VAT is included (both in each plan's note). Refund windows are filled in only where the fetched page states one. Dhaka Web Host and BDIX Host renew at the crossed-out yearly price shown beside the first-year price; Dhaka Web Host's self-managed VPS shows a lower monthly price against a crossed-out one without saying how long it lasts. Hosting Bangladesh and DataHost BD don't state renewal prices. Unlimited storage is left blank (storage is a number). BDIX Host's VPS prices load by script, so they aren't collected.
 
@@ -71,3 +76,18 @@ The JSON is imported at build time, so new prices need a rebuild or redeploy (in
 `/sitemap.xml` (`src/app/sitemap.ts`) lists the home, plans list, compare and about pages, every provider page and every plan page, with each plan's last-checked date. `/robots.txt` allows everything and points to the sitemap. Both are built at build time from the data files.
 
 Absolute URLs use https://hostingbids.com (`src/lib/site.ts`); set `SITE_URL` to build for another address, such as a staging site.
+
+## Promo and explainer videos
+
+Two videos are built from code in `promo/`, which has its own `package.json` (puppeteer-core, using the installed Chrome) and needs ffmpeg. Both are 1920×1080 at 30 fps with an original synthesized soundtrack (no samples or licensed music).
+
+- `promo/hostingbids-promo.mp4`: a 42-second promo (`promo.html`).
+- `promo/hostingbids-explainer.mp4`: a 72-second explainer for people choosing hosting (`explainer.html`): the problem (different price terms, renewal jumps), how HostingBids works in three steps, who it is for (small businesses and bloggers, freelancers and agencies, sites in Bangladesh, growing apps) and a call to action.
+
+To rebuild, with the dev server running on :3200:
+
+1. Screenshots: `node promo/shots.mjs` (promo; set `COMPARE_IDS`) and `node promo/explainer-shots.mjs` (explainer; also records the positions of the highlighted elements in `shots/explainer-rects.js`). It hides competitor brands: every provider name on the page becomes "Host A", "Host B", … and logos become plain tiles, and it stops if any provider name is left.
+2. Music: `node promo/music.mjs` writes `music.wav` for the promo; `node promo/music.mjs explainer-music.wav explainer-music.json` uses the explainer's section timings.
+3. Video: `node promo/render.mjs` (promo) or `node promo/render.mjs explainer.html <out.mp4> explainer-music.wav`. It renders the page frame by frame and mixes in the music at -16 LUFS. Open a page with `?play` to preview it in a browser; `FRAMES=4,20 node promo/render.mjs explainer.html` writes stills instead.
+
+The figures in the videos (plan counts, the $2.99 and $1.99 → $10.99 examples, +99% average renewal rise) are written into the HTML; update them when the data changes.
