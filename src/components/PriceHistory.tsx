@@ -99,7 +99,7 @@ export function PriceHistory({ points, currency }: { points: PricePoint[]; curre
         {ticks.map((v) => (
           <g key={v}>
             <line x1={PAD.left} x2={W - PAD.right} y1={y(v)} y2={y(v)} stroke="var(--line)" strokeWidth={1} />
-            <text x={PAD.left - 8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} fill="var(--muted)">{currency === "BDT" ? "৳" : "$"}{v}</text>
+            <text x={PAD.left - 8} y={y(v)} dy="0.32em" textAnchor="end" fontSize={11} fill="var(--muted)">{({ BDT: "৳", INR: "₹" } as Record<string, string>)[currency] ?? "$"}{v}</text>
           </g>
         ))}
         <text x={PAD.left} y={H - 8} fontSize={11} fill="var(--muted)">{fmtDate(points[0].date)}</text>

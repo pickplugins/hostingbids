@@ -346,8 +346,7 @@
       "BD"
     ],
     "moneyBackDays": 30,
-    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS.",
-    "favicon": "https://www.dhakawebhost.com/wp-content/uploads/2023/11/favicon.ico"
+    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS."
   },
   {
     "id": "cloudwavebd",
@@ -855,5 +854,343 @@
     "moneyBackDays": null,
     "summary": "Bangladeshi host with cheap monthly shared and reseller hosting and a wide range of BDIX VPS.",
     "favicon": "https://hostlagbe.com/favicon-32.png?v=1784732428"
+  },
+  {
+    "id": "agmwebhosting",
+    "name": "AGM Web Hosting",
+    "website": "https://agmwebhosting.com",
+    "collector": "agmwebhosting",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Small Indian host with very cheap yearly single-domain cPanel startup plans.",
+    "favicon": "https://agmwebhosting.com/fevicon.ico"
+  },
+  {
+    "id": "basezap",
+    "name": "BaseZap",
+    "website": "https://www.basezap.com",
+    "collector": "basezap",
+    "country": "IN",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Indian host with NVMe cPanel shared hosting and managed SSD VPS that renew at the same price.",
+    "favicon": "https://www.basezap.com/wp-content/themes/basezap/images/favicon-32x32.png"
+  },
+  {
+    "id": "cantech",
+    "name": "Cantech",
+    "website": "https://www.cantech.in",
+    "collector": "cantech",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": 7,
+    "summary": "Indian host with self-managed cloud VPS in India and Plesk or cPanel reseller plans.",
+    "favicon": "https://www.cantech.in/assets/images/logo/favicon.ico"
+  },
+  {
+    "id": "cloudminister",
+    "name": "CloudMinister",
+    "website": "https://cloudminister.com",
+    "collector": "cloudminister",
+    "country": "IN",
+    "locations": [
+      "IN",
+      "US",
+      "SG",
+      "DE"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian managed-hosting company with shared and reseller plans and managed cloud VPS in four regions.",
+    "favicon": "https://cloudminister.com/favicon.ico"
+  },
+  {
+    "id": "domainracer",
+    "name": "DomainRacer",
+    "website": "https://www.domainracer.com",
+    "collector": "domainracer",
+    "country": "IN",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with cheap 3-year cPanel shared and reseller plans and USA NVMe VPS.",
+    "favicon": "https://www.domainracer.com/images/favicon.png"
+  },
+  {
+    "id": "ewebguru",
+    "name": "eWebGuru",
+    "website": "https://www.ewebguru.com",
+    "collector": "ewebguru",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with yearly DirectAdmin hosting, unmanaged NVMe VPS and reseller plans.",
+    "favicon": "https://www.ewebguru.com/images/favicon.png"
+  },
+  {
+    "id": "genhost",
+    "name": "GenHost",
+    "website": "https://www.genhost.in",
+    "collector": "genhost",
+    "country": "IN",
+    "locations": [
+      "FR",
+      "US",
+      "IN"
+    ],
+    "moneyBackDays": 7,
+    "summary": "Indian host with yearly cPanel shared and reseller plans in France, USA and India that renew at the same price.",
+    "favicon": "https://www.genhost.in/favicon.ico"
+  },
+  {
+    "id": "go4hosting",
+    "name": "Go4hosting",
+    "website": "https://go4hosting.in",
+    "collector": "go4hosting",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian data-centre company with public cloud servers billed monthly or by the hour.",
+    "favicon": "https://go4hosting.in/images/images-new/favicon.png"
+  },
+  {
+    "id": "heroxhost",
+    "name": "HeroXHost",
+    "website": "https://www.heroxhost.com",
+    "collector": "heroxhost",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with low-cost cPanel shared hosting and India VPS that renew at the same price.",
+    "favicon": "https://www.heroxhost.com/favicon-96x96.png"
+  },
+  {
+    "id": "hostcoin",
+    "name": "Host.co.in",
+    "website": "https://www.host.co.in",
+    "collector": "hostcoin",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Indian host whose shared, reseller and VPS plans renew at the same cost.",
+    "favicon": "https://www.host.co.in/assets/images/icon/host-favicon-32.png"
+  },
+  {
+    "id": "hostinghome",
+    "name": "Hosting Home",
+    "website": "https://www.hostinghome.in",
+    "collector": "hostinghome",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Indian host with cheap NVMe shared hosting, managed Linux VPS and reseller plans.",
+    "favicon": "https://www.hostinghome.in/wp-content/uploads/2021/09/cropped-favicon-1-32x32.png"
+  },
+  {
+    "id": "hosterdaddy",
+    "name": "HosterDaddy",
+    "website": "https://www.hosterdaddy.com",
+    "collector": "hosterdaddy",
+    "country": "IN",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Indian host with a wide range of Linux KVM VPS plans billed yearly.",
+    "favicon": "https://cdn.hosterdaddy.com/favicon/hosterdaddy-favicon-2020.png"
+  },
+  {
+    "id": "hosticon",
+    "name": "Hosticon",
+    "website": "https://www.hosticon.com",
+    "collector": "hosticon",
+    "country": "IN",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host since 2010 with fully managed DirectAdmin VPS in the USA.",
+    "favicon": "https://www.hosticon.com/wp-content/uploads/2025/01/logoAsset-3@0.5x.png"
+  },
+  {
+    "id": "hostingraja",
+    "name": "HostingRaja",
+    "website": "https://www.hostingraja.in",
+    "collector": "hostingraja",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Large Indian host; its reseller plans are listed in a plain price table.",
+    "favicon": "https://www.hostingraja.in/control/plugins/system/jat3/jat3/base-themes/default/images/favicon.ico"
+  },
+  {
+    "id": "hostitsmart",
+    "name": "Host IT Smart",
+    "website": "https://www.hostitsmart.com",
+    "collector": "hostitsmart",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": 45,
+    "summary": "Indian host with 2-year VPS plans in India and a 45-day money-back guarantee.",
+    "favicon": "https://d1neo0gtmjcot5.cloudfront.net/assets/images/apple-touch-icon-144.png"
+  },
+  {
+    "id": "hostjinni",
+    "name": "HostJinni",
+    "website": "https://www.hostjinni.com",
+    "collector": "hostjinni",
+    "country": "IN",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with yearly cPanel shared and WHM reseller plans and monthly VPS on US servers.",
+    "favicon": "https://www.hostjinni.com/images/favicon.ico"
+  },
+  {
+    "id": "hostmycode",
+    "name": "HostMyCode",
+    "website": "https://www.hostmycode.com",
+    "collector": "hostmycode",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Indian host with yearly Plesk hosting in India, cPanel reseller plans and managed Webuzo VPS.",
+    "favicon": "https://www.hostmycode.com/icon.png?icon.9ebcd7ea.png"
+  },
+  {
+    "id": "hostnamaste",
+    "name": "HostNamaste",
+    "website": "https://www.hostnamaste.com",
+    "collector": "hostnamaste",
+    "country": "IN",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": 7,
+    "summary": "Indian host with monthly Plesk shared hosting and KVM VPS in North America and Europe.",
+    "favicon": "https://www.hostnamaste.com/favicon-32x32.png"
+  },
+  {
+    "id": "hostnetindia",
+    "name": "HostnetIndia",
+    "website": "https://hostnetindia.com",
+    "collector": "hostnetindia",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with yearly shared and reseller plans and monthly India VPS.",
+    "favicon": "https://hostnetindia.com/images/favicon.png"
+  },
+  {
+    "id": "hostripples",
+    "name": "Hostripples",
+    "website": "https://hostripples.com",
+    "collector": "hostripples",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host whose 3-year shared and reseller prices renew at the same amount, plus NVMe VPS in India.",
+    "favicon": "https://hostripples.com/favicon.ico?favicon.0006f6cf.ico"
+  },
+  {
+    "id": "hostsoch",
+    "name": "HostSoch",
+    "website": "https://hostsoch.in",
+    "collector": "hostsoch",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with managed and unmanaged Linux VPS on 3-year billing.",
+    "favicon": "https://hostsoch.in/favicon.ico"
+  },
+  {
+    "id": "serverwala",
+    "name": "Serverwala",
+    "website": "https://www.serverwala.com",
+    "collector": "serverwala",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian data-centre company with Linux VPS in Indian cities.",
+    "favicon": "https://www.serverwala.com/favicon.ico"
+  },
+  {
+    "id": "veeble",
+    "name": "Veeble",
+    "website": "https://www.veeble.com",
+    "collector": "veeble",
+    "country": "IN",
+    "locations": [],
+    "moneyBackDays": 14,
+    "summary": "Indian host with cPanel hosting and unmetered KVM VPS, cheapest on long terms.",
+    "favicon": "https://www.veeble.com/favicon.svg?ver=1.1"
+  },
+  {
+    "id": "znetlive",
+    "name": "ZNetLive",
+    "website": "https://www.znetlive.com",
+    "collector": "znetlive",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Long-running Indian host; its self-managed Linux VPS are listed in INR.",
+    "favicon": "https://www.znetlive.com/images/favicon.png"
+  },
+  {
+    "id": "e2enetworks",
+    "name": "E2E Networks",
+    "website": "https://www.e2enetworks.com",
+    "collector": "e2enetworks",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian cloud provider with hourly or monthly cloud instances.",
+    "favicon": "https://www.e2enetworks.com/favicon.ico"
+  },
+  {
+    "id": "leapswitch",
+    "name": "Leapswitch",
+    "website": "https://www.leapswitch.com",
+    "collector": "leapswitch",
+    "country": "IN",
+    "locations": [
+      "IN",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian bare-metal provider with AMD EPYC and Intel Gold dedicated servers.",
+    "favicon": "https://www.leapswitch.com/favicon.png"
   }
 ]

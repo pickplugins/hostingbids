@@ -10,11 +10,15 @@ const KEY = "hostingpicker:currency";
 export const CURRENCIES = [
   { code: "USD", label: "$ USD" },
   { code: "BDT", label: "৳ BDT" },
+  { code: "INR", label: "₹ INR" },
 ] as const;
 export type CurrencyCode = (typeof CURRENCIES)[number]["code"];
 
 const listeners = new Set<() => void>();
-const read = (): CurrencyCode => (localStorage.getItem(KEY) === "BDT" ? "BDT" : "USD");
+const read = (): CurrencyCode => {
+  const saved = localStorage.getItem(KEY);
+  return CURRENCIES.find((c) => c.code === saved)?.code ?? "USD";
+};
 const subscribe = (l: () => void) => {
   listeners.add(l);
   return () => listeners.delete(l);

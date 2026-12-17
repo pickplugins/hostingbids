@@ -30,6 +30,7 @@ export const FEATURES: Record<string, string> = {
   "hourly-billing": "Pay by usage",
   cpanel: "cPanel",
   directadmin: "DirectAdmin",
+  plesk: "Plesk",
   windows: "Windows hosting",
   litespeed: "LiteSpeed",
 };
