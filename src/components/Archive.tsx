@@ -30,6 +30,7 @@ import { CompareBar } from "./CompareBar";
 import { useCompare } from "./useCompare";
 import { Pagination } from "./Pagination";
 import { ProviderLogo } from "./ProviderLogo";
+import { ProviderPicker } from "./ProviderPicker";
 
 type SortKey = "effective" | "intro" | "renewal" | "total" | "storage" | "ram" | "jump" | "perGB";
 
@@ -122,6 +123,11 @@ export function Archive({
   const providerIcon = (id: string) => providers.find((p) => p.id === id)?.favicon;
   const presentCategories = CATEGORIES.filter((c) => plans.some((p) => p.category === c.id));
   const companyCountries = [...new Set(providers.map((p) => p.country))].sort();
+  const planCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const p of plans) counts[p.providerId] = (counts[p.providerId] ?? 0) + 1;
+    return counts;
+  }, [plans]);
   const serverCountries = [...new Set(plans.flatMap((p) => p.locations))].sort();
   const presentFeatures = Object.keys(FEATURES).filter((f) => plans.some((p) => p.features.includes(f)));
 
@@ -363,19 +369,12 @@ export function Archive({
             </label>
           </div>
 
-          <fieldset>
-            <legend className="mb-2 text-xs font-semibold tracking-wide text-muted uppercase">Provider</legend>
-            <div className="space-y-0.5">
-              {providers.filter((p) => !basedIn || p.country === basedIn).map((p) => (
-                <label key={p.id} className="-mx-1.5 flex cursor-pointer items-center gap-2 rounded-lg px-1.5 py-1 hover:bg-surface-2">
-                  <input type="checkbox" checked={providerIds.includes(p.id)} onChange={() => toggleIn(providerIds, setProviderIds, p.id)} className="accent-[var(--accent)]" />
-                  <ProviderLogo name={p.name} src={p.favicon} size="xs" />
-                  {p.name} <CountryTag code={p.country} />
-                  <span className="ml-auto text-xs text-muted tabular">{plans.filter((x) => x.providerId === p.id).length}</span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
+          <ProviderPicker
+            providers={providers.filter((p) => !basedIn || p.country === basedIn)}
+            counts={planCounts}
+            selected={providerIds}
+            onToggle={(id) => toggleIn(providerIds, setProviderIds, id)}
+          />
 
           <label className="block">
             <span className="mb-1.5 flex justify-between text-xs font-semibold tracking-wide text-muted uppercase">
