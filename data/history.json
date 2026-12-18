@@ -17932,5 +17932,572 @@
       "intro": 208,
       "renewal": 208
     }
+  ],
+  "fourgoodhosting-shared-personal-cloud": [
+    {
+      "date": "2026-12-18",
+      "intro": 2.95,
+      "renewal": 3.95
+    }
+  ],
+  "fourgoodhosting-shared-business-cloud": [
+    {
+      "date": "2026-12-18",
+      "intro": 6.95,
+      "renewal": 7.95
+    }
+  ],
+  "fourgoodhosting-shared-advanced-cloud": [
+    {
+      "date": "2026-12-18",
+      "intro": 14.95,
+      "renewal": 16.95
+    }
+  ],
+  "fourgoodhosting-vps-linux-vps-startup": [
+    {
+      "date": "2026-12-18",
+      "intro": 25.99,
+      "renewal": 32.99
+    }
+  ],
+  "fourgoodhosting-vps-linux-vps-enterprise": [
+    {
+      "date": "2026-12-18",
+      "intro": 33.99,
+      "renewal": 40.99
+    }
+  ],
+  "fourgoodhosting-vps-windows-vps-startup": [
+    {
+      "date": "2026-12-18",
+      "intro": 41.95,
+      "renewal": 48.95
+    }
+  ],
+  "fourgoodhosting-vps-windows-vps-enterprise": [
+    {
+      "date": "2026-12-18",
+      "intro": 69.95,
+      "renewal": 76.95
+    }
+  ],
+  "lunanode-cloud-s-half": [
+    {
+      "date": "2026-12-18",
+      "intro": 4.5,
+      "renewal": 4.5
+    }
+  ],
+  "lunanode-cloud-s-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 7,
+      "renewal": 7
+    }
+  ],
+  "lunanode-cloud-s-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 14,
+      "renewal": 14
+    }
+  ],
+  "lunanode-cloud-s-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 28,
+      "renewal": 28
+    }
+  ],
+  "lunanode-cloud-s-8": [
+    {
+      "date": "2026-12-18",
+      "intro": 56,
+      "renewal": 56
+    }
+  ],
+  "lunanode-cloud-s-16": [
+    {
+      "date": "2026-12-18",
+      "intro": 100,
+      "renewal": 100
+    }
+  ],
+  "lunanode-cloud-s-32": [
+    {
+      "date": "2026-12-18",
+      "intro": 200,
+      "renewal": 200
+    }
+  ],
+  "lunanode-cloud-m-1s": [
+    {
+      "date": "2026-12-18",
+      "intro": 3.5,
+      "renewal": 3.5
+    }
+  ],
+  "lunanode-cloud-m-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 7,
+      "renewal": 7
+    }
+  ],
+  "lunanode-cloud-m-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 14,
+      "renewal": 14
+    }
+  ],
+  "lunanode-cloud-m-8": [
+    {
+      "date": "2026-12-18",
+      "intro": 28,
+      "renewal": 28
+    }
+  ],
+  "lunanode-cloud-m-16": [
+    {
+      "date": "2026-12-18",
+      "intro": 56,
+      "renewal": 56
+    }
+  ],
+  "lunanode-cloud-m-32": [
+    {
+      "date": "2026-12-18",
+      "intro": 100,
+      "renewal": 100
+    }
+  ],
+  "lunanode-cloud-m-64": [
+    {
+      "date": "2026-12-18",
+      "intro": 200,
+      "renewal": 200
+    }
+  ],
+  "lunanode-cloud-c-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 20,
+      "renewal": 20
+    }
+  ],
+  "lunanode-cloud-c-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 40,
+      "renewal": 40
+    }
+  ],
+  "lunanode-cloud-c-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 80,
+      "renewal": 80
+    }
+  ],
+  "lunanode-cloud-c-8": [
+    {
+      "date": "2026-12-18",
+      "intro": 160,
+      "renewal": 160
+    }
+  ],
+  "lunanode-cloud-c-16": [
+    {
+      "date": "2026-12-18",
+      "intro": 320,
+      "renewal": 320
+    }
+  ],
+  "whc-shared-go": [
+    {
+      "date": "2026-12-18",
+      "intro": 3.89,
+      "renewal": 9.99
+    }
+  ],
+  "whc-shared-pro": [
+    {
+      "date": "2026-12-18",
+      "intro": 3.92,
+      "renewal": 14.99
+    }
+  ],
+  "whc-shared-enterprise": [
+    {
+      "date": "2026-12-18",
+      "intro": 11.89,
+      "renewal": 25.5
+    }
+  ],
+  "whc-shared-beast": [
+    {
+      "date": "2026-12-18",
+      "intro": 25.99,
+      "renewal": 29.99
+    }
+  ],
+  "whc-shared-beast-100": [
+    {
+      "date": "2026-12-18",
+      "intro": 45.99,
+      "renewal": 49.99
+    }
+  ],
+  "whc-reseller-reseller-starter": [
+    {
+      "date": "2026-12-18",
+      "intro": 23.78,
+      "renewal": 38.99
+    }
+  ],
+  "whc-reseller-reseller-pro": [
+    {
+      "date": "2026-12-18",
+      "intro": 44.45,
+      "renewal": 67.99
+    }
+  ],
+  "whc-reseller-reseller-enterprise": [
+    {
+      "date": "2026-12-18",
+      "intro": 83.57,
+      "renewal": 114.99
+    }
+  ],
+  "whc-vps-vps-edge": [
+    {
+      "date": "2026-12-18",
+      "intro": 59.98,
+      "renewal": 63.98
+    }
+  ],
+  "whc-vps-vps-power": [
+    {
+      "date": "2026-12-18",
+      "intro": 89.98,
+      "renewal": 96.98
+    }
+  ],
+  "whc-vps-vps-ultra": [
+    {
+      "date": "2026-12-18",
+      "intro": 123.48,
+      "renewal": 131.48
+    }
+  ],
+  "whc-dedicated-dedicated-pro": [
+    {
+      "date": "2026-12-18",
+      "intro": 155.99,
+      "renewal": 166.99
+    }
+  ],
+  "whc-dedicated-dedicated-enterprise": [
+    {
+      "date": "2026-12-18",
+      "intro": 256.99,
+      "renewal": 270.99
+    }
+  ],
+  "whc-dedicated-dedicated-plus": [
+    {
+      "date": "2026-12-18",
+      "intro": 327.99,
+      "renewal": 345.99
+    }
+  ],
+  "whc-dedicated-dedicated-beast": [
+    {
+      "date": "2026-12-18",
+      "intro": 615.99,
+      "renewal": 658.99
+    }
+  ],
+  "canhost-shared-level-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 12,
+      "renewal": 12
+    }
+  ],
+  "canhost-shared-level-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 18,
+      "renewal": 18
+    }
+  ],
+  "canhost-shared-level-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 30,
+      "renewal": 30
+    }
+  ],
+  "canhost-reseller-reseller-30": [
+    {
+      "date": "2026-12-18",
+      "intro": 54,
+      "renewal": 54
+    }
+  ],
+  "canhost-reseller-reseller-50": [
+    {
+      "date": "2026-12-18",
+      "intro": 90,
+      "renewal": 90
+    }
+  ],
+  "canhost-reseller-reseller-80": [
+    {
+      "date": "2026-12-18",
+      "intro": 144,
+      "renewal": 144
+    }
+  ],
+  "canhost-vps-vps-express-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 15,
+      "renewal": 15
+    }
+  ],
+  "canhost-vps-vps-express-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 25,
+      "renewal": 25
+    }
+  ],
+  "canhost-vps-vps-express-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 45,
+      "renewal": 45
+    }
+  ],
+  "canhost-dedicated-canhost-100-linux": [
+    {
+      "date": "2026-12-18",
+      "intro": 380,
+      "renewal": 380
+    }
+  ],
+  "canhost-dedicated-canhost-200-linux": [
+    {
+      "date": "2026-12-18",
+      "intro": 450,
+      "renewal": 450
+    }
+  ],
+  "canhost-dedicated-canhost-300-linux": [
+    {
+      "date": "2026-12-18",
+      "intro": 550,
+      "renewal": 550
+    }
+  ],
+  "canhost-dedicated-canhost-100-windows": [
+    {
+      "date": "2026-12-18",
+      "intro": 420,
+      "renewal": 420
+    }
+  ],
+  "canhost-dedicated-canhost-200-windows": [
+    {
+      "date": "2026-12-18",
+      "intro": 490,
+      "renewal": 490
+    }
+  ],
+  "canhost-dedicated-canhost-300-windows": [
+    {
+      "date": "2026-12-18",
+      "intro": 590,
+      "renewal": 590
+    }
+  ],
+  "canaca-shared-ssd-plan-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 10.95,
+      "renewal": 10.95
+    }
+  ],
+  "canaca-shared-ssd-plan-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 15.95,
+      "renewal": 15.95
+    }
+  ],
+  "canaca-shared-ssd-plan-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 19.95,
+      "renewal": 19.95
+    }
+  ],
+  "canaca-vps-vps-plan-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 49.95,
+      "renewal": 49.95
+    }
+  ],
+  "canaca-vps-vps-plan-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 69.95,
+      "renewal": 69.95
+    }
+  ],
+  "canaca-vps-vps-plan-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 99.95,
+      "renewal": 99.95
+    }
+  ],
+  "canaca-vps-vps-plan-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 129.95,
+      "renewal": 129.95
+    }
+  ],
+  "canaca-dedicated-dedicated-plan-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 179.95,
+      "renewal": 179.95
+    }
+  ],
+  "canaca-dedicated-dedicated-plan-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 249.95,
+      "renewal": 249.95
+    }
+  ],
+  "canaca-dedicated-dedicated-plan-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 299.95,
+      "renewal": 299.95
+    }
+  ],
+  "hostingca-shared-basic-cpanel": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "hostingca-shared-advance-cpanel": [
+    {
+      "date": "2026-12-18",
+      "intro": 15,
+      "renewal": 15
+    }
+  ],
+  "hostingca-shared-pro-cpanel": [
+    {
+      "date": "2026-12-18",
+      "intro": 25,
+      "renewal": 25
+    }
+  ],
+  "hostingca-shared-basic-windows": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "hostingca-shared-advance-windows": [
+    {
+      "date": "2026-12-18",
+      "intro": 15,
+      "renewal": 15
+    }
+  ],
+  "hostingca-shared-pro-windows": [
+    {
+      "date": "2026-12-18",
+      "intro": 25,
+      "renewal": 25
+    }
+  ],
+  "exacthosting-shared-small": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "exacthosting-shared-medium": [
+    {
+      "date": "2026-12-18",
+      "intro": 20,
+      "renewal": 20
+    }
+  ],
+  "exacthosting-shared-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 30,
+      "renewal": 30
+    }
+  ],
+  "exacthosting-shared-x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 40,
+      "renewal": 40
+    }
+  ],
+  "exacthosting-shared-xx-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 50,
+      "renewal": 50
+    }
+  ],
+  "exacthosting-wordpress-wp-managed-small": [
+    {
+      "date": "2026-12-18",
+      "intro": 30,
+      "renewal": 30
+    }
+  ],
+  "exacthosting-wordpress-wp-managed-medium": [
+    {
+      "date": "2026-12-18",
+      "intro": 50,
+      "renewal": 50
+    }
+  ],
+  "exacthosting-wordpress-wp-managed-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 75,
+      "renewal": 75
+    }
+  ],
+  "exacthosting-wordpress-wp-managed-x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 100,
+      "renewal": 100
+    }
   ]
 }

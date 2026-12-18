@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:32:18.448Z",
+  "generatedAt": "2026-12-18T16:30:03.071Z",
   "rates": {
     "date": "2026-12-18",
     "source": "open.er-api.com",
@@ -11,7 +11,8 @@
       "INR": 92.390491,
       "PKR": 276.514956,
       "BRL": 5.727361,
-      "PHP": 64.182368
+      "PHP": 64.182368,
+      "CAD": 1.443746
     }
   },
   "providers": [
@@ -279,7 +280,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Dhaka host with budget and NVMe shared hosting on BDIX, USA and Singapore servers, priced per year.",
-      "favicon": "https://www.hostever.com/wp-content/uploads/2022/07/cropped-favicon-1-32x32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -450,7 +450,7 @@
       "locations": [],
       "moneyBackDays": 45,
       "summary": "LiteSpeed shared hosting with NVMe storage and free migrations; deepest discounts on 36-month plans.",
-      "favicon": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-160.png",
+      "favicon": "https://chemicloud.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -513,7 +513,6 @@
       ],
       "moneyBackDays": 30,
       "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS.",
-      "favicon": "https://www.dhakawebhost.com/wp-content/uploads/2023/11/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -865,7 +864,6 @@
       ],
       "moneyBackDays": 30,
       "summary": "Yearly-billed BDIX cPanel hosting, KVM VPS and reseller hosting in Bangladesh.",
-      "favicon": "https://www.tetrahostbd.com/assets/favicon-32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -977,7 +975,6 @@
       ],
       "moneyBackDays": 30,
       "summary": "Dhaka host with yearly web hosting and monthly KVM VPS on Singapore or BDIX servers.",
-      "favicon": "https://www.wehostdhaka.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -1218,7 +1215,6 @@
       "locations": [],
       "moneyBackDays": 30,
       "summary": "Bangladeshi host since 2013 with DirectAdmin budget, cPanel premium, KVM VPS and reseller plans.",
-      "favicon": "https://hostcmt.com/img/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -1447,7 +1443,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Indian host whose shared, reseller and VPS plans renew at the same cost.",
-      "favicon": "https://www.host.co.in/assets/images/icon/host-favicon-32.png",
+      "favicon": "https://www.host.co.in/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -1502,7 +1498,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Indian host since 2010 with fully managed DirectAdmin VPS in the USA.",
-      "favicon": "https://www.hosticon.com/wp-content/uploads/2025/01/logoAsset-3@0.5x.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -1709,7 +1704,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Long-running Indian host; its self-managed Linux VPS are listed in INR.",
-      "favicon": "https://www.znetlive.com/images/favicon.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -1788,7 +1782,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Karachi host run by Edish Network Solutions (not HostGator.com): DirectAdmin shared, EdishCP WordPress, reseller and VPS plans in PKR.",
-      "favicon": "https://hostgator.com.pk/wp-content/themes/hostgator-pk/assets/favicon-32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2044,7 +2037,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Islamabad cloud provider with shared hosting and yearly Linux VPS.",
-      "favicon": "https://hostlink.pk/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2268,7 +2260,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Small Belo Horizonte host since 2002 with two shared hosting plans.",
-      "favicon": "https://bhsite.com.br/assets/img/favicon-64.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2704,7 +2695,6 @@
       ],
       "moneyBackDays": null,
       "summary": "Indian host with cPanel shared hosting and KVM VPS in the Netherlands, priced in USD.",
-      "favicon": "https://www.scopehosts.com/wp-content/uploads/2022/01/cropped-sh-fevicon-32x32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2808,7 +2798,6 @@
       "locations": [],
       "moneyBackDays": null,
       "summary": "Pakistani cloud web hosting company with NVMe cPanel plans in USD.",
-      "favicon": "https://inspedium.com/wp-content/uploads/2023/08/Inspedium-Logo-Transparent-512x512-1.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2998,7 +2987,6 @@
       "locations": [],
       "moneyBackDays": 45,
       "summary": "Cloud SSD host with NVMe cPanel hosting, reseller plans and managed cloud servers.",
-      "favicon": "https://hostarmada.com/uploads/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3085,7 +3073,7 @@
       "locations": [],
       "moneyBackDays": 30,
       "summary": "Cloud web hosting company with NVMe cPanel plans and LiteSpeed.",
-      "favicon": "https://namehero.com/templates/lagom2/assets/img/favicons/favicon-160.png",
+      "favicon": "https://namehero.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3236,6 +3224,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Gloucester host with UK data centres selling shared hosting, a reseller plan, Linux VPS and AMD/Intel dedicated servers.",
+      "favicon": "https://static.fasthosts.co.uk/icons/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3254,6 +3243,7 @@
       ],
       "moneyBackDays": 14,
       "summary": "Large UK domain registrar with cPanel web hosting, WordPress hosting and Linux VPS on 1–3 year terms.",
+      "favicon": "https://img1.wsimg.com/cdn/Image/All/Website/1/en-GB/d9dffa7e-f966-4d54-a159-f351362c9fbc/android-chrome-192x192.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3272,6 +3262,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Long-running UK registrar (Namesco) with SSD web hosting, unlimited reseller hosting and self-managed VPS.",
+      "favicon": "https://www.names.co.uk/images/namesco/touch-icon-192x192.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3290,6 +3281,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "UK domain and hosting company (Namesco) with SSD web hosting and self-managed VPS.",
+      "favicon": "https://www.lcn.com/images/lcn/touch-icon-192x192.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3310,6 +3302,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "UK cloud host known for autoscaling reseller hosting, plus web hosting and managed cloud servers.",
+      "favicon": "https://www.20i.com/favicon.svg",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3328,6 +3321,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Cambridge hosting company with low-cost web hosting packages, unlimited domains and email on every account.",
+      "favicon": "https://www.mythic-beasts.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3346,6 +3340,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "UK host with a London data centre: cPanel web and reseller hosting and NVMe KVM VPS, no minimum term.",
+      "favicon": "https://hostworld.uk/_assets/hostworld.uk/wp-content/uploads/2023/08/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3364,6 +3359,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "UK host with NVMe web hosting, self-managed VPS and dedicated servers, cheaper on yearly billing.",
+      "favicon": "https://www.heartinternet.uk/assets/img/favicons/favicon-32x32.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3382,6 +3378,7 @@
       ],
       "moneyBackDays": 7,
       "summary": "UK host with business web hosting, cPanel reseller plans and fully managed VPS.",
+      "favicon": "https://netnerd.com/wp-content/uploads/2024/06/cropped-netnerd-favicon-compressed-32x32.webp",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3400,10 +3397,138 @@
       ],
       "moneyBackDays": 30,
       "summary": "Independent UK host since 2004 with cPanel web hosting and fully managed NVMe VPS.",
+      "favicon": "https://www.ecenica.com/wp-content/themes/ec/assets/img/favicons/favicon-32x32.png",
       "status": {
         "method": "auto",
         "ok": true,
         "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "fourgoodhosting",
+      "name": "4GoodHosting",
+      "website": "https://4goodhosting.com",
+      "collector": "fourgoodhosting",
+      "country": "CA",
+      "locations": [
+        "CA"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Canadian host with cPanel shared hosting and Linux or Windows VPS in Canadian data centres; prepaid terms priced in CAD.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
+        "error": null
+      }
+    },
+    {
+      "id": "lunanode",
+      "name": "LunaNode",
+      "website": "https://www.lunanode.com",
+      "collector": "lunanode",
+      "country": "CA",
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "moneyBackDays": null,
+      "summary": "Canadian cloud provider with hourly-billed KVM virtual machines in Toronto, Montreal and Roubaix (France).",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
+        "error": null
+      }
+    },
+    {
+      "id": "whc",
+      "name": "WHC (Web Hosting Canada)",
+      "website": "https://whc.ca",
+      "collector": "whc",
+      "country": "CA",
+      "locations": [
+        "CA"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Bilingual Canadian host with servers in Canada for shared, reseller, VPS and dedicated hosting.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
+        "error": null
+      }
+    },
+    {
+      "id": "canhost",
+      "name": "CanHost",
+      "website": "https://www.canhost.ca",
+      "collector": "canhost",
+      "country": "CA",
+      "locations": [
+        "CA"
+      ],
+      "moneyBackDays": null,
+      "summary": "Canadian host running its own data facility, with cPanel hosting, reseller plans, VPS and Xeon dedicated servers.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
+        "error": null
+      }
+    },
+    {
+      "id": "canaca",
+      "name": "Canaca",
+      "website": "https://canaca.com",
+      "collector": "canaca",
+      "country": "CA",
+      "locations": [
+        "CA"
+      ],
+      "moneyBackDays": null,
+      "summary": "Toronto host founded in 1998 with its own data centre: SSD hosting, VPS and Threadripper dedicated servers.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostingca",
+      "name": "hosting.ca",
+      "website": "https://hosting.ca",
+      "collector": "hostingca",
+      "country": "CA",
+      "locations": [
+        "CA"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Canadian host in Vancouver data centres, billing in Canadian dollars, with cPanel and Windows shared hosting.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
+        "error": null
+      }
+    },
+    {
+      "id": "exacthosting",
+      "name": "Exact Hosting",
+      "website": "https://exacthosting.com",
+      "collector": "exacthosting",
+      "country": "CA",
+      "locations": [
+        "CA"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Toronto host with cPanel web hosting and managed WordPress plans, billed monthly in USD.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T16:30:03.071Z",
         "error": null
       }
     }
@@ -100820,6 +100945,3248 @@
         "method": "auto",
         "collector": "ecenica",
         "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-shared-personal-cloud",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Personal Cloud",
+      "category": "shared",
+      "url": "https://4goodhosting.com/web-hosting",
+      "price": {
+        "introMonthly": 2.95,
+        "renewalMonthly": 3.95,
+        "termMonths": 36,
+        "upfront": 106.2,
+        "listMonthly": 3.95,
+        "note": "Sale price for a 36-month prepaid first term (C$106.2 up front); renews at the regular C$3.95/month. Taxes extra."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 3
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-shared-business-cloud",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Business Cloud",
+      "category": "shared",
+      "url": "https://4goodhosting.com/web-hosting",
+      "price": {
+        "introMonthly": 6.95,
+        "renewalMonthly": 7.95,
+        "termMonths": 36,
+        "upfront": 250.2,
+        "listMonthly": 7.95,
+        "note": "Sale price for a 36-month prepaid first term (C$250.2 up front); renews at the regular C$7.95/month. Taxes extra."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 200
+      },
+      "features": [
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-shared-advanced-cloud",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Advanced Cloud",
+      "category": "shared",
+      "url": "https://4goodhosting.com/web-hosting",
+      "price": {
+        "introMonthly": 14.95,
+        "renewalMonthly": 16.95,
+        "termMonths": 36,
+        "upfront": 538.2,
+        "listMonthly": 16.95,
+        "note": "Sale price for a 36-month prepaid first term (C$538.2 up front); renews at the regular C$16.95/month. Taxes extra. Storage advertised as unlimited."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-vps-linux-vps-startup",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Linux VPS Startup",
+      "category": "vps",
+      "url": "https://4goodhosting.com/vps-hosting",
+      "price": {
+        "introMonthly": 25.99,
+        "renewalMonthly": 32.99,
+        "termMonths": 36,
+        "upfront": 935.64,
+        "listMonthly": 32.99,
+        "note": "Sale price for a 36-month prepaid first term (C$935.64 up front); renews at the regular C$32.99/month. Taxes extra."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "SSD",
+        "ramGB": 3,
+        "vcpu": 1,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-vps-linux-vps-enterprise",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Linux VPS Enterprise",
+      "category": "vps",
+      "url": "https://4goodhosting.com/vps-hosting",
+      "price": {
+        "introMonthly": 33.99,
+        "renewalMonthly": 40.99,
+        "termMonths": 36,
+        "upfront": 1223.64,
+        "listMonthly": 40.99,
+        "note": "Sale price for a 36-month prepaid first term (C$1223.64 up front); renews at the regular C$40.99/month. Taxes extra."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-vps-windows-vps-startup",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Windows VPS Startup",
+      "category": "vps",
+      "url": "https://4goodhosting.com/vps-hosting",
+      "price": {
+        "introMonthly": 41.95,
+        "renewalMonthly": 48.95,
+        "termMonths": 36,
+        "upfront": 1510.2,
+        "listMonthly": 48.95,
+        "note": "Sale price for a 36-month prepaid first term (C$1510.2 up front); renews at the regular C$48.95/month. Taxes extra."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "SSD",
+        "ramGB": 3,
+        "vcpu": 2,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fourgoodhosting-vps-windows-vps-enterprise",
+      "providerId": "fourgoodhosting",
+      "currency": "CAD",
+      "name": "Windows VPS Enterprise",
+      "category": "vps",
+      "url": "https://4goodhosting.com/vps-hosting",
+      "price": {
+        "introMonthly": 69.95,
+        "renewalMonthly": 76.95,
+        "termMonths": 36,
+        "upfront": 2518.2,
+        "listMonthly": 76.95,
+        "note": "Sale price for a 36-month prepaid first term (C$2518.2 up front); renews at the regular C$76.95/month. Taxes extra."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 65,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 3,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fourgoodhosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-half",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.half",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 4.5,
+        "renewalMonthly": 4.5,
+        "termMonths": 1,
+        "upfront": 4.5,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 15,
+        "storageType": "SSD",
+        "ramGB": 0.5,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-1",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.1",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 7,
+        "renewalMonthly": 7,
+        "termMonths": 1,
+        "upfront": 7,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": 1,
+        "vcpu": 2,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-2",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.2",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 14,
+        "renewalMonthly": 14,
+        "termMonths": 1,
+        "upfront": 14,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 35,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 4,
+        "bandwidthGB": 2500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-4",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.4",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 28,
+        "renewalMonthly": 28,
+        "termMonths": 1,
+        "upfront": 28,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 70,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 6,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-8",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.8",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 56,
+        "renewalMonthly": 56,
+        "termMonths": 1,
+        "upfront": 56,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 125,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 8,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-16",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.16",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": 100,
+        "termMonths": 1,
+        "upfront": 100,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 250,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 10,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-s-32",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "s.32",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": 200,
+        "termMonths": 1,
+        "upfront": 200,
+        "listMonthly": null,
+        "note": "General purpose VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 32,
+        "vcpu": 12,
+        "bandwidthGB": 6000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-1s",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.1s",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 3.5,
+        "renewalMonthly": 3.5,
+        "termMonths": 1,
+        "upfront": 3.5,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 15,
+        "storageType": "SSD",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-2",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.2",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 7,
+        "renewalMonthly": 7,
+        "termMonths": 1,
+        "upfront": 7,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-4",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.4",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 14,
+        "renewalMonthly": 14,
+        "termMonths": 1,
+        "upfront": 14,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 35,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 2500,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-8",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.8",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 28,
+        "renewalMonthly": 28,
+        "termMonths": 1,
+        "upfront": 28,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 70,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-16",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.16",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 56,
+        "renewalMonthly": 56,
+        "termMonths": 1,
+        "upfront": 56,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 125,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 6,
+        "bandwidthGB": 4000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-32",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.32",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": 100,
+        "termMonths": 1,
+        "upfront": 100,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 250,
+        "storageType": "SSD",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-m-64",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "m.64",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": 200,
+        "termMonths": 1,
+        "upfront": 200,
+        "listMonthly": null,
+        "note": "Memory-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 64,
+        "vcpu": 8,
+        "bandwidthGB": 6000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-c-1",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "c.1",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 20,
+        "renewalMonthly": 20,
+        "termMonths": 1,
+        "upfront": 20,
+        "listMonthly": null,
+        "note": "Compute-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": 5,
+        "vcpu": 1,
+        "bandwidthGB": 3000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-c-2",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "c.2",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 40,
+        "renewalMonthly": 40,
+        "termMonths": 1,
+        "upfront": 40,
+        "listMonthly": null,
+        "note": "Compute-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": 10,
+        "vcpu": 2,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-c-4",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "c.4",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 80,
+        "renewalMonthly": 80,
+        "termMonths": 1,
+        "upfront": 80,
+        "listMonthly": null,
+        "note": "Compute-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 400,
+        "storageType": "SSD",
+        "ramGB": 20,
+        "vcpu": 4,
+        "bandwidthGB": 7000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-c-8",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "c.8",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 160,
+        "renewalMonthly": 160,
+        "termMonths": 1,
+        "upfront": 160,
+        "listMonthly": null,
+        "note": "Compute-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 40,
+        "vcpu": 8,
+        "bandwidthGB": 9000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lunanode-cloud-c-16",
+      "providerId": "lunanode",
+      "currency": "USD",
+      "name": "c.16",
+      "category": "cloud",
+      "url": "https://www.lunanode.com/pricing",
+      "price": {
+        "introMonthly": 320,
+        "renewalMonthly": 320,
+        "termMonths": 1,
+        "upfront": 320,
+        "listMonthly": null,
+        "note": "Compute-optimized VM; billed hourly, shown as the monthly total."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 80,
+        "vcpu": 16,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "hourly-billing"
+      ],
+      "locations": [
+        "CA",
+        "FR"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lunanode",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-shared-go",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Go",
+      "category": "shared",
+      "url": "https://whc.ca/canadian-web-hosting",
+      "price": {
+        "introMonthly": 3.89,
+        "renewalMonthly": 9.99,
+        "termMonths": 36,
+        "upfront": 140.04,
+        "listMonthly": 9.99,
+        "note": "Sale rate on a 3-year prepaid term; regular rate C$9.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 1
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "cdn",
+        "free-migration"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-shared-pro",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Pro",
+      "category": "shared",
+      "url": "https://whc.ca/canadian-web-hosting",
+      "price": {
+        "introMonthly": 3.92,
+        "renewalMonthly": 14.99,
+        "termMonths": 36,
+        "upfront": 141.12,
+        "listMonthly": 14.99,
+        "note": "Sale rate on a 3-year prepaid term; regular rate C$14.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "cdn",
+        "free-migration",
+        "free-domain",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-shared-enterprise",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Enterprise",
+      "category": "shared",
+      "url": "https://whc.ca/canadian-web-hosting",
+      "price": {
+        "introMonthly": 11.89,
+        "renewalMonthly": 25.5,
+        "termMonths": 36,
+        "upfront": 428.04,
+        "listMonthly": 25.5,
+        "note": "Sale rate on a 3-year prepaid term; regular rate C$25.5/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "cdn",
+        "free-migration",
+        "free-domain",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-shared-beast",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Beast",
+      "category": "shared",
+      "url": "https://whc.ca/canadian-web-hosting",
+      "price": {
+        "introMonthly": 25.99,
+        "renewalMonthly": 29.99,
+        "termMonths": 36,
+        "upfront": 935.64,
+        "listMonthly": 29.99,
+        "note": "Sale rate on a 3-year prepaid term; regular rate C$29.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "cdn",
+        "free-migration",
+        "free-domain",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-shared-beast-100",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Beast 100",
+      "category": "shared",
+      "url": "https://whc.ca/canadian-web-hosting",
+      "price": {
+        "introMonthly": 45.99,
+        "renewalMonthly": 49.99,
+        "termMonths": 36,
+        "upfront": 1655.64,
+        "listMonthly": 49.99,
+        "note": "Sale rate on a 3-year prepaid term; regular rate C$49.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "cdn",
+        "free-migration",
+        "free-domain",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-reseller-reseller-starter",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Reseller Starter",
+      "category": "reseller",
+      "url": "https://whc.ca/reseller-web-hosting",
+      "price": {
+        "introMonthly": 23.78,
+        "renewalMonthly": 38.99,
+        "termMonths": 12,
+        "upfront": 285.36,
+        "listMonthly": 38.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$38.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 10,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-reseller-reseller-pro",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Reseller Pro",
+      "category": "reseller",
+      "url": "https://whc.ca/reseller-web-hosting",
+      "price": {
+        "introMonthly": 44.45,
+        "renewalMonthly": 67.99,
+        "termMonths": 12,
+        "upfront": 533.4,
+        "listMonthly": 67.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$67.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 25,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-reseller-reseller-enterprise",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Reseller Enterprise",
+      "category": "reseller",
+      "url": "https://whc.ca/reseller-web-hosting",
+      "price": {
+        "introMonthly": 83.57,
+        "renewalMonthly": 114.99,
+        "termMonths": 12,
+        "upfront": 1002.84,
+        "listMonthly": 114.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$114.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 50,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-vps-vps-edge",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "VPS Edge",
+      "category": "vps",
+      "url": "https://whc.ca/canadian-virtual-private-servers",
+      "price": {
+        "introMonthly": 59.98,
+        "renewalMonthly": 63.98,
+        "termMonths": 12,
+        "upfront": 719.76,
+        "listMonthly": 63.98,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$63.98/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-vps-vps-power",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "VPS Power",
+      "category": "vps",
+      "url": "https://whc.ca/canadian-virtual-private-servers",
+      "price": {
+        "introMonthly": 89.98,
+        "renewalMonthly": 96.98,
+        "termMonths": 12,
+        "upfront": 1079.76,
+        "listMonthly": 96.98,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$96.98/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-vps-vps-ultra",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "VPS Ultra",
+      "category": "vps",
+      "url": "https://whc.ca/canadian-virtual-private-servers",
+      "price": {
+        "introMonthly": 123.48,
+        "renewalMonthly": 131.48,
+        "termMonths": 12,
+        "upfront": 1481.76,
+        "listMonthly": 131.48,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$131.48/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-dedicated-dedicated-pro",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Dedicated Pro",
+      "category": "dedicated",
+      "url": "https://whc.ca/dedicated-servers",
+      "price": {
+        "introMonthly": 155.99,
+        "renewalMonthly": 166.99,
+        "termMonths": 12,
+        "upfront": 1871.88,
+        "listMonthly": 166.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$166.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "4-core CPU (model not stated)",
+          "cores": 4,
+          "threads": 8
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-dedicated-dedicated-enterprise",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Dedicated Enterprise",
+      "category": "dedicated",
+      "url": "https://whc.ca/dedicated-servers",
+      "price": {
+        "introMonthly": 256.99,
+        "renewalMonthly": 270.99,
+        "termMonths": 12,
+        "upfront": 3083.88,
+        "listMonthly": 270.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$270.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 64,
+        "vcpu": 12,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "6-core CPU (model not stated)",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-dedicated-dedicated-plus",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Dedicated Plus",
+      "category": "dedicated",
+      "url": "https://whc.ca/dedicated-servers",
+      "price": {
+        "introMonthly": 327.99,
+        "renewalMonthly": 345.99,
+        "termMonths": 12,
+        "upfront": 3935.88,
+        "listMonthly": 345.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$345.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 64,
+        "vcpu": 16,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "8-core CPU (model not stated)",
+          "cores": 8,
+          "threads": 16
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "whc-dedicated-dedicated-beast",
+      "providerId": "whc",
+      "currency": "CAD",
+      "name": "Dedicated Beast",
+      "category": "dedicated",
+      "url": "https://whc.ca/dedicated-servers",
+      "price": {
+        "introMonthly": 615.99,
+        "renewalMonthly": 658.99,
+        "termMonths": 12,
+        "upfront": 7391.88,
+        "listMonthly": 658.99,
+        "note": "Sale rate on a 1-year prepaid term; regular rate C$658.99/month, taken as the renewal rate."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 32,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "16-core CPU (model not stated)",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "whc",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-shared-level-1",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "Level 1",
+      "category": "shared",
+      "url": "https://www.canhost.ca/web-hosting/",
+      "price": {
+        "introMonthly": 12,
+        "renewalMonthly": 12,
+        "termMonths": 1,
+        "upfront": 12,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 25,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": null,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-shared-level-2",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "Level 2",
+      "category": "shared",
+      "url": "https://www.canhost.ca/web-hosting/",
+      "price": {
+        "introMonthly": 18,
+        "renewalMonthly": 18,
+        "termMonths": 1,
+        "upfront": 18,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 50,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": null,
+        "emailAccounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-shared-level-3",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "Level 3",
+      "category": "shared",
+      "url": "https://www.canhost.ca/web-hosting/",
+      "price": {
+        "introMonthly": 30,
+        "renewalMonthly": 30,
+        "termMonths": 1,
+        "upfront": 30,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 40,
+        "storageGB": 75,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": null,
+        "emailAccounts": 40
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-reseller-reseller-30",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "Reseller 30",
+      "category": "reseller",
+      "url": "https://www.canhost.ca/reseller-hosting/",
+      "price": {
+        "introMonthly": 54,
+        "renewalMonthly": 54,
+        "termMonths": 1,
+        "upfront": 54,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 30,
+        "storageGB": 30,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 300,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-reseller-reseller-50",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "Reseller 50",
+      "category": "reseller",
+      "url": "https://www.canhost.ca/reseller-hosting/",
+      "price": {
+        "introMonthly": 90,
+        "renewalMonthly": 90,
+        "termMonths": 1,
+        "upfront": 90,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 50,
+        "storageGB": 50,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-reseller-reseller-80",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "Reseller 80",
+      "category": "reseller",
+      "url": "https://www.canhost.ca/reseller-hosting/",
+      "price": {
+        "introMonthly": 144,
+        "renewalMonthly": 144,
+        "termMonths": 1,
+        "upfront": 144,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 80,
+        "storageGB": 80,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 800,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-vps-vps-express-1",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "VPS Express 1",
+      "category": "vps",
+      "url": "https://www.canhost.ca/vps-hosting/",
+      "price": {
+        "introMonthly": 15,
+        "renewalMonthly": 15,
+        "termMonths": 1,
+        "upfront": 15,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": null,
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-vps-vps-express-2",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "VPS Express 2",
+      "category": "vps",
+      "url": "https://www.canhost.ca/vps-hosting/",
+      "price": {
+        "introMonthly": 25,
+        "renewalMonthly": 25,
+        "termMonths": 1,
+        "upfront": 25,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": null,
+        "ramGB": 6,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-vps-vps-express-3",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "VPS Express 3",
+      "category": "vps",
+      "url": "https://www.canhost.ca/vps-hosting/",
+      "price": {
+        "introMonthly": 45,
+        "renewalMonthly": 45,
+        "termMonths": 1,
+        "upfront": 45,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 80,
+        "storageType": null,
+        "ramGB": 8,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-dedicated-canhost-100-linux",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "CanHost 100 Linux",
+      "category": "dedicated",
+      "url": "https://www.canhost.ca/dedicated-hosting/",
+      "price": {
+        "introMonthly": 380,
+        "renewalMonthly": 380,
+        "termMonths": 1,
+        "upfront": 380,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 48,
+        "vcpu": 24,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon Gold 6136",
+          "cores": 12,
+          "threads": 24
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-dedicated-canhost-200-linux",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "CanHost 200 Linux",
+      "category": "dedicated",
+      "url": "https://www.canhost.ca/dedicated-hosting/",
+      "price": {
+        "introMonthly": 450,
+        "renewalMonthly": 450,
+        "termMonths": 1,
+        "upfront": 450,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 48,
+        "vcpu": 48,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Gold 6136",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-dedicated-canhost-300-linux",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "CanHost 300 Linux",
+      "category": "dedicated",
+      "url": "https://www.canhost.ca/dedicated-hosting/",
+      "price": {
+        "introMonthly": 550,
+        "renewalMonthly": 550,
+        "termMonths": 1,
+        "upfront": 550,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 96,
+        "vcpu": 48,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Gold 6136",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-dedicated-canhost-100-windows",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "CanHost 100 Windows",
+      "category": "dedicated",
+      "url": "https://www.canhost.ca/dedicated-hosting/",
+      "price": {
+        "introMonthly": 420,
+        "renewalMonthly": 420,
+        "termMonths": 1,
+        "upfront": 420,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 48,
+        "vcpu": 24,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon Gold 6136",
+          "cores": 12,
+          "threads": 24
+        }
+      },
+      "features": [
+        "root-access",
+        "windows"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-dedicated-canhost-200-windows",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "CanHost 200 Windows",
+      "category": "dedicated",
+      "url": "https://www.canhost.ca/dedicated-hosting/",
+      "price": {
+        "introMonthly": 490,
+        "renewalMonthly": 490,
+        "termMonths": 1,
+        "upfront": 490,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 48,
+        "vcpu": 48,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Gold 6136",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access",
+        "windows"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canhost-dedicated-canhost-300-windows",
+      "providerId": "canhost",
+      "currency": "CAD",
+      "name": "CanHost 300 Windows",
+      "category": "dedicated",
+      "url": "https://www.canhost.ca/dedicated-hosting/",
+      "price": {
+        "introMonthly": 590,
+        "renewalMonthly": 590,
+        "termMonths": 1,
+        "upfront": 590,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": 96,
+        "vcpu": 48,
+        "bandwidthGB": null,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Gold 6136",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access",
+        "windows"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canhost",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-shared-ssd-plan-1",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "SSD Plan 1",
+      "category": "shared",
+      "url": "https://canaca.com/ssd_hosting.html",
+      "price": {
+        "introMonthly": 10.95,
+        "renewalMonthly": 10.95,
+        "termMonths": 12,
+        "upfront": 131.4,
+        "listMonthly": null,
+        "note": "12-month term rate; month to month it is C$15.95."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-domain",
+        "email",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-shared-ssd-plan-2",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "SSD Plan 2",
+      "category": "shared",
+      "url": "https://canaca.com/ssd_hosting.html",
+      "price": {
+        "introMonthly": 15.95,
+        "renewalMonthly": 15.95,
+        "termMonths": 12,
+        "upfront": 191.4,
+        "listMonthly": null,
+        "note": "12-month term rate; month to month it is C$.."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 600,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-domain",
+        "email",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-shared-ssd-plan-3",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "SSD Plan 3",
+      "category": "shared",
+      "url": "https://canaca.com/ssd_hosting.html",
+      "price": {
+        "introMonthly": 19.95,
+        "renewalMonthly": 19.95,
+        "termMonths": 12,
+        "upfront": 239.4,
+        "listMonthly": null,
+        "note": "12-month term rate; month to month it is C$19.95."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 800,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-domain",
+        "email",
+        "ssh"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-vps-vps-plan-1",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "VPS Plan 1",
+      "category": "vps",
+      "url": "https://canaca.com/vps_hosting.html",
+      "price": {
+        "introMonthly": 49.95,
+        "renewalMonthly": 49.95,
+        "termMonths": 1,
+        "upfront": 49.95,
+        "listMonthly": null,
+        "note": "Monthly price; cPanel/WHM is an optional add-on."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 35,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-vps-vps-plan-2",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "VPS Plan 2",
+      "category": "vps",
+      "url": "https://canaca.com/vps_hosting.html",
+      "price": {
+        "introMonthly": 69.95,
+        "renewalMonthly": 69.95,
+        "termMonths": 1,
+        "upfront": 69.95,
+        "listMonthly": null,
+        "note": "Monthly price; cPanel/WHM is an optional add-on."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-vps-vps-plan-3",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "VPS Plan 3",
+      "category": "vps",
+      "url": "https://canaca.com/vps_hosting.html",
+      "price": {
+        "introMonthly": 99.95,
+        "renewalMonthly": 99.95,
+        "termMonths": 1,
+        "upfront": 99.95,
+        "listMonthly": null,
+        "note": "Monthly price; cPanel/WHM is an optional add-on."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 128,
+        "storageType": "SSD",
+        "ramGB": 6,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-vps-vps-plan-4",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "VPS Plan 4",
+      "category": "vps",
+      "url": "https://canaca.com/vps_hosting.html",
+      "price": {
+        "introMonthly": 129.95,
+        "renewalMonthly": 129.95,
+        "termMonths": 1,
+        "upfront": 129.95,
+        "listMonthly": null,
+        "note": "Monthly price; cPanel/WHM is an optional add-on."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 256,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 8,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-dedicated-dedicated-plan-1",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "Dedicated Plan 1",
+      "category": "dedicated",
+      "url": "https://canaca.com/dedicated_servers.html",
+      "price": {
+        "introMonthly": 179.95,
+        "renewalMonthly": 179.95,
+        "termMonths": 1,
+        "upfront": 179.95,
+        "listMonthly": null,
+        "note": "Monthly price; HDD or SSD drives (HDD shown)."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 16,
+        "vcpu": 16,
+        "bandwidthGB": 15000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen Threadripper 1900X",
+          "cores": 8,
+          "threads": 16
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-dedicated-dedicated-plan-2",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "Dedicated Plan 2",
+      "category": "dedicated",
+      "url": "https://canaca.com/dedicated_servers.html",
+      "price": {
+        "introMonthly": 249.95,
+        "renewalMonthly": 249.95,
+        "termMonths": 1,
+        "upfront": 249.95,
+        "listMonthly": null,
+        "note": "Monthly price; HDD or SSD drives (HDD shown)."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 32,
+        "vcpu": 16,
+        "bandwidthGB": 15000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen Threadripper 1900X",
+          "cores": 8,
+          "threads": 16
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "canaca-dedicated-dedicated-plan-3",
+      "providerId": "canaca",
+      "currency": "CAD",
+      "name": "Dedicated Plan 3",
+      "category": "dedicated",
+      "url": "https://canaca.com/dedicated_servers.html",
+      "price": {
+        "introMonthly": 299.95,
+        "renewalMonthly": 299.95,
+        "termMonths": 1,
+        "upfront": 299.95,
+        "listMonthly": null,
+        "note": "Monthly price; HDD or SSD drives (HDD shown)."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 20000,
+        "storageType": "HDD",
+        "ramGB": 64,
+        "vcpu": 32,
+        "bandwidthGB": 15000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen Threadripper 1950X",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "canaca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostingca-shared-basic-cpanel",
+      "providerId": "hostingca",
+      "currency": "CAD",
+      "name": "Basic cPanel",
+      "category": "shared",
+      "url": "https://hosting.ca/hosting/linux-web-hosting/",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 1,
+        "upfront": 10,
+        "listMonthly": null,
+        "note": "Monthly price; the same plan is offered with Plesk at the same price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 1,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 25,
+        "emailAccounts": 10
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostingca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostingca-shared-advance-cpanel",
+      "providerId": "hostingca",
+      "currency": "CAD",
+      "name": "Advance cPanel",
+      "category": "shared",
+      "url": "https://hosting.ca/hosting/linux-web-hosting/",
+      "price": {
+        "introMonthly": 15,
+        "renewalMonthly": 15,
+        "termMonths": 1,
+        "upfront": 15,
+        "listMonthly": null,
+        "note": "Monthly price; the same plan is offered with Plesk at the same price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 4,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 25
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostingca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostingca-shared-pro-cpanel",
+      "providerId": "hostingca",
+      "currency": "CAD",
+      "name": "Pro cPanel",
+      "category": "shared",
+      "url": "https://hosting.ca/hosting/linux-web-hosting/",
+      "price": {
+        "introMonthly": 25,
+        "renewalMonthly": 25,
+        "termMonths": 1,
+        "upfront": 25,
+        "listMonthly": null,
+        "note": "Monthly price; the same plan is offered with Plesk at the same price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 15,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 50
+      },
+      "features": [
+        "email",
+        "cpanel"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostingca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostingca-shared-basic-windows",
+      "providerId": "hostingca",
+      "currency": "CAD",
+      "name": "Basic Windows",
+      "category": "shared",
+      "url": "https://hosting.ca/hosting/windows-web-hosting/",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 1,
+        "upfront": 10,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 1,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 25,
+        "emailAccounts": 10
+      },
+      "features": [
+        "email",
+        "windows"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostingca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostingca-shared-advance-windows",
+      "providerId": "hostingca",
+      "currency": "CAD",
+      "name": "Advance Windows",
+      "category": "shared",
+      "url": "https://hosting.ca/hosting/windows-web-hosting/",
+      "price": {
+        "introMonthly": 15,
+        "renewalMonthly": 15,
+        "termMonths": 1,
+        "upfront": 15,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 4,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 25
+      },
+      "features": [
+        "email",
+        "windows"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostingca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostingca-shared-pro-windows",
+      "providerId": "hostingca",
+      "currency": "CAD",
+      "name": "Pro Windows",
+      "category": "shared",
+      "url": "https://hosting.ca/hosting/windows-web-hosting/",
+      "price": {
+        "introMonthly": 25,
+        "renewalMonthly": 25,
+        "termMonths": 1,
+        "upfront": 25,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 15,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 50
+      },
+      "features": [
+        "email",
+        "windows"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostingca",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-shared-small",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "Small",
+      "category": "shared",
+      "url": "https://exacthosting.com/web-hosting/",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 1,
+        "upfront": 10,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 5,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 20,
+        "emailAccounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-migration"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-shared-medium",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "Medium",
+      "category": "shared",
+      "url": "https://exacthosting.com/web-hosting/",
+      "price": {
+        "introMonthly": 20,
+        "renewalMonthly": 20,
+        "termMonths": 1,
+        "upfront": 20,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 15,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-migration"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-shared-large",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "Large",
+      "category": "shared",
+      "url": "https://exacthosting.com/web-hosting/",
+      "price": {
+        "introMonthly": 30,
+        "renewalMonthly": 30,
+        "termMonths": 1,
+        "upfront": 30,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 30,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 80,
+        "emailAccounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-migration"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-shared-x-large",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "X-Large",
+      "category": "shared",
+      "url": "https://exacthosting.com/web-hosting/",
+      "price": {
+        "introMonthly": 40,
+        "renewalMonthly": 40,
+        "termMonths": 1,
+        "upfront": 40,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 125,
+        "emailAccounts": 30
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-migration"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-shared-xx-large",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "XX-Large",
+      "category": "shared",
+      "url": "https://exacthosting.com/web-hosting/",
+      "price": {
+        "introMonthly": 50,
+        "renewalMonthly": 50,
+        "termMonths": 1,
+        "upfront": 50,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 80,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": 50
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-migration"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-wordpress-wp-managed-small",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "WP Managed Small",
+      "category": "wordpress",
+      "url": "https://exacthosting.com/managed-wordpress-hosting/",
+      "price": {
+        "introMonthly": 30,
+        "renewalMonthly": 30,
+        "termMonths": 1,
+        "upfront": 30,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 25,
+        "emailAccounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "managed",
+        "staging",
+        "daily-backups"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-wordpress-wp-managed-medium",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "WP Managed Medium",
+      "category": "wordpress",
+      "url": "https://exacthosting.com/managed-wordpress-hosting/",
+      "price": {
+        "introMonthly": 50,
+        "renewalMonthly": 50,
+        "termMonths": 1,
+        "upfront": 50,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 60,
+        "emailAccounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "managed",
+        "staging",
+        "daily-backups"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-wordpress-wp-managed-large",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "WP Managed Large",
+      "category": "wordpress",
+      "url": "https://exacthosting.com/managed-wordpress-hosting/",
+      "price": {
+        "introMonthly": 75,
+        "renewalMonthly": 75,
+        "termMonths": 1,
+        "upfront": 75,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "managed",
+        "staging",
+        "daily-backups"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "exacthosting-wordpress-wp-managed-x-large",
+      "providerId": "exacthosting",
+      "currency": "USD",
+      "name": "WP Managed X-Large",
+      "category": "wordpress",
+      "url": "https://exacthosting.com/managed-wordpress-hosting/",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": 100,
+        "termMonths": 1,
+        "upfront": 100,
+        "listMonthly": null,
+        "note": "Monthly price."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 150,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 150,
+        "emailAccounts": 30
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "managed",
+        "staging",
+        "daily-backups"
+      ],
+      "locations": [
+        "CA"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "exacthosting",
+        "checkedAt": "2026-12-18T16:30:03.071Z",
         "stale": false
       }
     },

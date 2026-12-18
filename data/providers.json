@@ -1544,8 +1544,7 @@
     "country": "BR",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Mostly a streaming provider; also sells cheap Linux hosting and cPanel reseller plans by the month.",
-    "favicon": "https://netstreamhost.com/img/icons/apple-touch-icon.png"
+    "summary": "Mostly a streaming provider; also sells cheap Linux hosting and cPanel reseller plans by the month."
   },
   {
     "id": "mehost",
@@ -2295,5 +2294,97 @@
     "moneyBackDays": 30,
     "summary": "Independent UK host since 2004 with cPanel web hosting and fully managed NVMe VPS.",
     "favicon": "https://www.ecenica.com/wp-content/themes/ec/assets/img/favicons/favicon-32x32.png"
+  },
+  {
+    "id": "fourgoodhosting",
+    "name": "4GoodHosting",
+    "website": "https://4goodhosting.com",
+    "collector": "fourgoodhosting",
+    "country": "CA",
+    "locations": [
+      "CA"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Canadian host with cPanel shared hosting and Linux or Windows VPS in Canadian data centres; prepaid terms priced in CAD.",
+    "favicon": "https://4goodhosting.com/template/image/favicon.ico"
+  },
+  {
+    "id": "lunanode",
+    "name": "LunaNode",
+    "website": "https://www.lunanode.com",
+    "collector": "lunanode",
+    "country": "CA",
+    "locations": [
+      "CA",
+      "FR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Canadian cloud provider with hourly-billed KVM virtual machines in Toronto, Montreal and Roubaix (France).",
+    "favicon": "https://www.lunanode.com/favicon.ico?x"
+  },
+  {
+    "id": "whc",
+    "name": "WHC (Web Hosting Canada)",
+    "website": "https://whc.ca",
+    "collector": "whc",
+    "country": "CA",
+    "locations": [
+      "CA"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Bilingual Canadian host with servers in Canada for shared, reseller, VPS and dedicated hosting.",
+    "favicon": "https://whc.ca/favicon.ico"
+  },
+  {
+    "id": "canhost",
+    "name": "CanHost",
+    "website": "https://www.canhost.ca",
+    "collector": "canhost",
+    "country": "CA",
+    "locations": [
+      "CA"
+    ],
+    "moneyBackDays": null,
+    "summary": "Canadian host running its own data facility, with cPanel hosting, reseller plans, VPS and Xeon dedicated servers.",
+    "favicon": "https://www.canhost.ca/favicon.ico"
+  },
+  {
+    "id": "canaca",
+    "name": "Canaca",
+    "website": "https://canaca.com",
+    "collector": "canaca",
+    "country": "CA",
+    "locations": [
+      "CA"
+    ],
+    "moneyBackDays": null,
+    "summary": "Toronto host founded in 1998 with its own data centre: SSD hosting, VPS and Threadripper dedicated servers.",
+    "favicon": "https://canaca.com/images/icons/favicon.png"
+  },
+  {
+    "id": "hostingca",
+    "name": "hosting.ca",
+    "website": "https://hosting.ca",
+    "collector": "hostingca",
+    "country": "CA",
+    "locations": [
+      "CA"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Canadian host in Vancouver data centres, billing in Canadian dollars, with cPanel and Windows shared hosting.",
+    "favicon": "https://hosting.ca/favicon.ico"
+  },
+  {
+    "id": "exacthosting",
+    "name": "Exact Hosting",
+    "website": "https://exacthosting.com",
+    "collector": "exacthosting",
+    "country": "CA",
+    "locations": [
+      "CA"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Toronto host with cPanel web hosting and managed WordPress plans, billed monthly in USD.",
+    "favicon": "https://exacthosting.com/wp-content/uploads/exfavicon.png"
   }
 ]
