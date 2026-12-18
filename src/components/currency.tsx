@@ -83,17 +83,17 @@ export function Money({ usd, digits }: { usd: number | null | undefined; digits?
 export function CurrencySwitch() {
   const { code, set } = useCurrency();
   return (
-    <div className="segmented [&>button]:px-2.5 [&>button]:py-1 [&>button]:text-xs" role="group" aria-label="Currency">
+    <select
+      value={code}
+      onChange={(e) => set(e.target.value as CurrencyCode)}
+      aria-label="Currency"
+      className="input select w-auto py-1.5 pl-2.5 text-xs font-medium"
+    >
       {CURRENCIES.map((c) => (
-        <button
-          key={c.code}
-          type="button"
-          onClick={() => set(c.code)}
-          aria-pressed={code === c.code}
-        >
+        <option key={c.code} value={c.code}>
           {c.label}
-        </button>
+        </option>
       ))}
-    </div>
+    </select>
   );
 }

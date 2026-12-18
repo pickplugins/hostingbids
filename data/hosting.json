@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:46:47.883Z",
+  "generatedAt": "2026-12-18T06:03:24.834Z",
   "rates": {
     "date": "2026-12-18",
     "source": "open.er-api.com",
@@ -1993,7 +1993,7 @@
       "status": {
         "method": "auto",
         "ok": true,
-        "fetchedAt": "2026-12-18T04:30:28.641Z",
+        "fetchedAt": "2026-12-18T05:59:22.058Z",
         "error": null
       }
     },
@@ -2289,7 +2289,7 @@
       "status": {
         "method": "auto",
         "ok": true,
-        "fetchedAt": "2026-12-18T05:04:41.260Z",
+        "fetchedAt": "2026-12-18T06:03:24.834Z",
         "error": null
       }
     },
@@ -2526,6 +2526,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "Makati host with yearly cPanel hosting and monthly reseller plans in pesos, and VPS and dedicated servers in Philippine data centres priced in USD.",
+      "favicon": "https://www.web.com.ph/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2542,6 +2543,7 @@
       "locations": [],
       "moneyBackDays": null,
       "summary": "Philippine host with yearly cPanel hosting, monthly reseller plans and managed dedicated servers.",
+      "favicon": "https://hosting.ph/images/icons/favicon.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2574,6 +2576,7 @@
       "locations": [],
       "moneyBackDays": null,
       "summary": "Philippine managed hosting company since 2003 with cPanel shared, WHM reseller and managed VPS plans, VAT inclusive.",
+      "favicon": "https://cidhosting.net/view/html/assets/images/android-icon-192x192.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2592,6 +2595,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Philippine web agency that sells yearly cPanel hosting and managed business cloud hosting in Singapore.",
+      "favicon": "https://imanila.ph/wp-content/uploads/2026/09/iManila-Logo-2-150x150.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2624,6 +2628,7 @@
       "locations": [],
       "moneyBackDays": null,
       "summary": "Philippine host (ZPH Digital) with monthly Rapid and Stellar cloud hosting, Cosmic reseller plans and managed VPS.",
+      "favicon": "https://www.zoom.ph/templates/mono/images/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2640,6 +2645,7 @@
       "locations": [],
       "moneyBackDays": 30,
       "summary": "GMO Internet Group's Philippine brand with low-cost cPanel hosting, business hosting, WordPress and WHM reseller plans in pesos.",
+      "favicon": "https://web.z.com/ph/common/images/favicon.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -63465,7 +63471,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63502,7 +63508,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63539,7 +63545,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63576,7 +63582,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63613,7 +63619,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63650,7 +63656,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63686,7 +63692,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63722,7 +63728,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63758,7 +63764,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63794,7 +63800,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63830,7 +63836,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63866,7 +63872,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63902,7 +63908,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63938,7 +63944,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -63974,7 +63980,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64010,7 +64016,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64046,7 +64052,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64082,7 +64088,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64118,7 +64124,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64154,7 +64160,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64196,7 +64202,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64238,7 +64244,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64280,7 +64286,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64322,7 +64328,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64364,7 +64370,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64406,7 +64412,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64448,7 +64454,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64490,7 +64496,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64532,7 +64538,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64574,7 +64580,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64616,7 +64622,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64658,7 +64664,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64700,7 +64706,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64742,7 +64748,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64784,7 +64790,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64826,7 +64832,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64868,7 +64874,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64910,7 +64916,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64952,7 +64958,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -64994,7 +65000,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65036,7 +65042,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65078,7 +65084,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65120,7 +65126,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65162,7 +65168,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65204,7 +65210,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65246,7 +65252,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65288,7 +65294,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65330,7 +65336,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65372,7 +65378,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65414,7 +65420,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65456,7 +65462,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65498,7 +65504,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65540,7 +65546,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65582,7 +65588,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65624,7 +65630,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65666,7 +65672,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65708,7 +65714,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65750,7 +65756,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65792,7 +65798,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65834,7 +65840,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65876,35 +65882,35 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
     {
-      "id": "hostingshouse-dedicated-intel-special-6-core-256-gb-ddr3-plus-ram-4-x-2tb-ssd-mia-unmetered-198-mo-order-now-rapid-deploy-server-intel-special-6-core-256-gb-ddr3-plus-ram-4-x-2tb-ssd-pnj-unmetered-198-mo-order-now-quad-core-intel-xeon-e3-core-i7-3-5-ghz-plus-2-servers-server-ram-storage-location-bandwidth-price-action-rapid-deploy-server-intel-special",
+      "id": "hostingshouse-dedicated-intel-special-6-core",
       "providerId": "hostingshouse",
       "currency": "USD",
-      "name": "Intel Special 6 Core 256 GB DDR3+ RAM 4 x 2TB SSD MIA Unmetered $198 /mo Order Now Rapid Deploy Server - Intel Special 6 Core 256 GB DDR3+ RAM 4 x 2TB SSD PNJ Unmetered $198 /mo Order Now Quad Core Intel Xeon E3/Core i7 3.5 GHz+ 2 servers Server RAM Storage Location Bandwidth Price Action Rapid Deploy Server - Intel Special",
+      "name": "Intel Special 6 Core",
       "category": "dedicated",
       "url": "https://www.hostingshouse.com/dedicated-servers",
       "price": {
-        "introMonthly": 130,
+        "introMonthly": 198,
         "renewalMonthly": null,
         "termMonths": 1,
-        "upfront": 130,
+        "upfront": 198,
         "listMonthly": null,
-        "note": "Monthly price; ready server in Miami."
+        "note": "Monthly price; ready server in Miami, New Jersey."
       },
       "specs": {
         "websites": null,
-        "storageGB": 4000,
+        "storageGB": 8000,
         "storageType": "SSD",
-        "ramGB": 64,
+        "ramGB": 256,
         "vcpu": null,
         "bandwidthGB": "unmetered",
         "emailAccounts": null,
         "cpu": {
-          "model": "Intel Special 6 Core 256 GB DDR3+ RAM 4 x 2TB SSD MIA Unmetered $198 /mo Order Now Rapid Deploy Server - Intel Special 6 Core 256 GB DDR3+ RAM 4 x 2TB SSD PNJ Unmetered $198 /mo Order Now Quad Core Intel Xeon E3/Core i7 3.5 GHz+ 2 servers Server RAM Storage Location Bandwidth Price Action Rapid Deploy Server - Intel Special",
+          "model": "Intel Special 6 Core",
           "cores": null,
           "threads": null
         }
@@ -65918,7 +65924,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -65935,7 +65941,7 @@
         "termMonths": 1,
         "upfront": 130,
         "listMonthly": null,
-        "note": "Monthly price; ready server in New Jersey."
+        "note": "Monthly price; ready server in Miami, New Jersey."
       },
       "specs": {
         "websites": null,
@@ -65960,7 +65966,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -66002,7 +66008,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -66044,7 +66050,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -66086,7 +66092,7 @@
       "source": {
         "method": "auto",
         "collector": "hostingshouse",
-        "checkedAt": "2026-12-18T04:30:28.641Z",
+        "checkedAt": "2026-12-18T05:59:22.058Z",
         "stale": false
       }
     },
@@ -74034,11 +74040,11 @@
         "termMonths": 1,
         "upfront": 5.99,
         "listMonthly": null,
-        "note": "Monthly price."
+        "note": "Monthly price. Disk space advertised as unlimited."
       },
       "specs": {
         "websites": 1,
-        "storageGB": "unlimited",
+        "storageGB": null,
         "storageType": null,
         "ramGB": null,
         "vcpu": null,
@@ -74053,7 +74059,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },
@@ -74070,11 +74076,11 @@
         "termMonths": 1,
         "upfront": 7.99,
         "listMonthly": null,
-        "note": "Monthly price."
+        "note": "Monthly price. Disk space advertised as unlimited."
       },
       "specs": {
         "websites": 2,
-        "storageGB": "unlimited",
+        "storageGB": null,
         "storageType": null,
         "ramGB": null,
         "vcpu": null,
@@ -74089,7 +74095,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },
@@ -74106,11 +74112,11 @@
         "termMonths": 1,
         "upfront": 9.99,
         "listMonthly": null,
-        "note": "Monthly price."
+        "note": "Monthly price. Disk space advertised as unlimited."
       },
       "specs": {
         "websites": 5,
-        "storageGB": "unlimited",
+        "storageGB": null,
         "storageType": null,
         "ramGB": null,
         "vcpu": null,
@@ -74125,7 +74131,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },
@@ -74163,7 +74169,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },
@@ -74180,12 +74186,12 @@
         "termMonths": 1,
         "upfront": 17.9,
         "listMonthly": null,
-        "note": "Monthly price."
+        "note": "Monthly price. Disk space advertised as unlimited."
       },
       "specs": {
         "websites": null,
         "accounts": 200,
-        "storageGB": "unlimited",
+        "storageGB": null,
         "storageType": null,
         "ramGB": null,
         "vcpu": null,
@@ -74201,7 +74207,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },
@@ -74239,7 +74245,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },
@@ -74256,12 +74262,12 @@
         "termMonths": 1,
         "upfront": 29.9,
         "listMonthly": null,
-        "note": "Monthly price."
+        "note": "Monthly price. Disk space advertised as unlimited."
       },
       "specs": {
         "websites": null,
         "accounts": "unlimited",
-        "storageGB": "unlimited",
+        "storageGB": null,
         "storageType": null,
         "ramGB": null,
         "vcpu": null,
@@ -74277,7 +74283,7 @@
       "source": {
         "method": "auto",
         "collector": "netstreamhost",
-        "checkedAt": "2026-12-18T05:04:41.260Z",
+        "checkedAt": "2026-12-18T06:03:24.834Z",
         "stale": false
       }
     },

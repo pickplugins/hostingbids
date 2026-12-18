@@ -52,6 +52,11 @@ for (const provider of providers) {
     const { default: collect } = await import(`./collectors/${provider.collector}.mjs`);
     const found = await collect();
     if (!found.length) throw new Error("page loaded but no plans were recognised (layout may have changed)");
+    // A name this long means a pattern ran across several cards; its page route would also be too long a file name to build.
+    const runaway = found.find((p) => String(p.name).length > 100);
+    const nonNumeric = found.find((p) => ["storageGB", "ramGB", "vcpu"].some((k) => p.specs?.[k] != null && typeof p.specs[k] !== "number"));
+    if (nonNumeric) throw new Error(`"${nonNumeric.name}" has a non-numeric storageGB/ramGB/vcpu; the pages format these as numbers (leave unlimited as null)`);
+    if (runaway) throw new Error(`plan name over 100 characters, a pattern likely ran across cards: "${String(runaway.name).slice(0, 80)}…"`);
 
     for (const plan of found) {
       plans.push({

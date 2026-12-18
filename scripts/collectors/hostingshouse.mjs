@@ -53,7 +53,7 @@ export default async function collect() {
 
   const dedicated = toText(await fetchPage(DEDICATED_URL));
   const servers = new Map();
-  for (const m of dedicated.matchAll(/Rapid Deploy Server - (.+?) (?:(\d+) GB [\w ]*?RAM|N\/A) ((?:\d+ x )?[\d.]+ ?(?:GB|TB) (?:NVMe|SSD|HDD)(?: \([^)]+\))?) (LAX|MIA|PNJ) Unmetered \$([\d,]+) \/mo/g)) {
+  for (const m of dedicated.matchAll(/Rapid Deploy Server - ((?:(?!Rapid Deploy|\$).)+?) (?:(\d+) GB [\w+ ]*?RAM|N\/A) ((?:\d+ x )?[\d.]+ ?(?:GB|TB) (?:NVMe|SSD|HDD)(?: \([^)]+\))?) (LAX|MIA|PNJ) Unmetered \$([\d,]+) \/mo/g)) {
     const model = m[1].replace(/ \d+(?:GB|TB)$/, "").replace(/ GPU .*/, (g) => g).trim();
     const key = `${m[1]}|${m[2]}|${m[3]}|${m[5]}`;
     const prev = servers.get(key);

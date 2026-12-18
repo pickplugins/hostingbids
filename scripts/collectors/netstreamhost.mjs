@@ -16,8 +16,8 @@ export default async function collect() {
       category: "shared",
       currency: "BRL",
       url: SHARED_URL,
-      price: { ...termPrice({ total: brl(m[2]), months: 1 }), note: NOTE },
-      specs: { websites: num(m[3].match(/Hospeda até (\d+) dominios/)?.[1]) ?? 1, storageGB: /Ilimitado Espaço em Disco/.test(m[3]) ? "unlimited" : null, storageType: null, ramGB: null, vcpu: null, bandwidthGB: "unmetered", emailAccounts: "unlimited" },
+      price: { ...termPrice({ total: brl(m[2]), months: 1 }), note: /Ilimitado Espaço em Disco/.test(m[3]) ? `${NOTE} Disk space advertised as unlimited.` : NOTE },
+      specs: { websites: num(m[3].match(/Hospeda até (\d+) dominios/)?.[1]) ?? 1, storageGB: null, storageType: null, ramGB: null, vcpu: null, bandwidthGB: "unmetered", emailAccounts: "unlimited" },
       features: ["free-ssl", "email"],
       locations: [],
     });
@@ -29,8 +29,8 @@ export default async function collect() {
       category: "reseller",
       currency: "BRL",
       url: RESELLER_URL,
-      price: { ...termPrice({ total: brl(m[2]), months: 1 }), note: NOTE },
-      specs: { websites: null, accounts: m[3] === "Ilimitado" ? "unlimited" : num(m[3]), storageGB: m[4] === "Ilimitado" ? "unlimited" : num(m[4].replace("GB", "")), storageType: null, ramGB: null, vcpu: null, bandwidthGB: "unmetered", emailAccounts: "unlimited" },
+      price: { ...termPrice({ total: brl(m[2]), months: 1 }), note: m[4] === "Ilimitado" ? `${NOTE} Disk space advertised as unlimited.` : NOTE },
+      specs: { websites: null, accounts: m[3] === "Ilimitado" ? "unlimited" : num(m[3]), storageGB: m[4] === "Ilimitado" ? null : num(m[4].replace("GB", "")), storageType: null, ramGB: null, vcpu: null, bandwidthGB: "unmetered", emailAccounts: "unlimited" },
       features: ["free-ssl", "email", "cpanel"],
       locations: [],
     });

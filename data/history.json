@@ -14509,5 +14509,12 @@
       "intro": 2288,
       "renewal": 2288
     }
+  ],
+  "hostingshouse-dedicated-intel-special-6-core": [
+    {
+      "date": "2026-12-18",
+      "intro": 198,
+      "renewal": null
+    }
   ]
 }

@@ -35,7 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <span className="relative flex size-2"><span className="absolute inline-flex size-full animate-ping rounded-full bg-good opacity-60" /><span className="relative inline-flex size-2 rounded-full bg-good" /></span>
               Prices updated {updated}
             </span>
-            <div className="ml-auto lg:ml-0"><CurrencySwitch /></div>
+            <div className="ml-auto shrink-0 lg:ml-0"><CurrencySwitch /></div>
           </nav>
           <div className="border-t border-line/70 px-2 py-1.5 sm:hidden"><NavLinks /></div>
         </header>
