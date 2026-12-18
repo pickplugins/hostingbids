@@ -222,7 +222,7 @@ export function Compare({ plans, providers, initialIds }: { plans: Plan[]; provi
                   <th className="p-3" />
                   {picked.map((p) => (
                     <td key={p.id} className="p-3">
-                      <a href={p.url} target="_blank" rel="noopener noreferrer nofollow" className="btn btn-primary px-3 py-1.5">
+                      <a href={`${p.url}?utm_source=hostingbids.com`} target="_blank" rel="noopener noreferrer nofollow" className="btn btn-primary px-3 py-1.5">
                         View on {provider(p)?.name} ↗
                       </a>
                     </td>

@@ -226,3 +226,6 @@ export function resellerSpecs(body, accounts) {
     features,
   };
 }
+
+/** A Brazilian-format amount: "1.817,64" or "R$ 11,09" -> 1817.64, 11.09. */
+export const brl = (s) => (s == null ? null : Number(String(s).replace(/[^\d,]/g, "").replace(",", ".")));

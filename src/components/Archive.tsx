@@ -92,6 +92,31 @@ export function Archive({
   const [page, setPage] = useState(initialPage);
   const [pageSize, setPageSize] = useState(initialPageSize);
   const resultsTop = useRef<HTMLElement>(null);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+
+  /* Phones start on cards: the table needs ~860px and only scrolls sideways there. */
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (window.matchMedia("(max-width: 767px)").matches) setView("cards");
+  }, []);
+
+  /* The mobile filter drawer: Escape closes it, the page behind doesn't scroll, and it shuts itself once the sidebar layout (lg) takes over. */
+  useEffect(() => {
+    if (!filtersOpen) return;
+    const wide = window.matchMedia("(min-width: 1024px)");
+    const close = () => setFiltersOpen(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    const onWide = () => wide.matches && close();
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey);
+    wide.addEventListener("change", onWide);
+    return () => {
+      document.body.style.overflow = overflow;
+      window.removeEventListener("keydown", onKey);
+      wide.removeEventListener("change", onWide);
+    };
+  }, [filtersOpen]);
 
   const providerName = (id: string) => providers.find((p) => p.id === id)?.name ?? id;
   const providerIcon = (id: string) => providers.find((p) => p.id === id)?.favicon;
@@ -198,34 +223,54 @@ export function Archive({
 
   const horizonLabel = HORIZONS.find((h) => h.months === horizon)?.label ?? `${horizon} months`;
 
+  /* How many filters differ from their defaults, for the mobile Filters button. */
+  const activeFilters =
+    (query.trim() ? 1 : 0) + categories.length + providerIds.length + features.length +
+    (priceCap < maxPrice ? 1 : 0) + (minStorage ? 1 : 0) + (minRam ? 1 : 0) + (minSites ? 1 : 0) + (basedIn ? 1 : 0) + (serverIn ? 1 : 0);
+
   return (
-    <div className="mx-auto max-w-7xl px-4 pb-32 pt-10 sm:px-6">
+    <div className="mx-auto max-w-7xl px-4 pb-32 pt-6 sm:px-6 sm:pt-10">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="eyebrow">Browse</div>
-          <h1 className="mt-1 text-3xl font-semibold tracking-tight">All hosting plans</h1>
+          <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">All hosting plans</h1>
           <p className="mt-1 text-sm text-muted">
             <span className="font-semibold text-text tabular">{results.length}</span> of {plans.length} plans from {providers.length} providers. Costs over {horizonLabel} include the renewal price.
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-2 text-sm">
-          <label className="flex items-center gap-2">
-            <span className="text-muted">Period</span>
-            <select value={horizon} onChange={(e) => setHorizon(Number(e.target.value))} className="input select w-auto py-1.5">
+        <div className="grid w-full grid-cols-2 items-center gap-2 text-sm sm:flex sm:w-auto sm:flex-wrap">
+          <label className="flex min-w-0 items-center gap-2">
+            <span className="hidden text-muted sm:inline">Period</span>
+            <select value={horizon} onChange={(e) => setHorizon(Number(e.target.value))} className="input select w-full py-1.5 sm:w-auto" aria-label="Period">
               {HORIZONS.map((h) => (
                 <option key={h.months} value={h.months}>{h.label}</option>
               ))}
             </select>
           </label>
-          <label className="flex items-center gap-2">
-            <span className="text-muted">Sort</span>
-            <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="input select w-auto py-1.5">
+          <label className="flex min-w-0 items-center gap-2">
+            <span className="hidden text-muted sm:inline">Sort</span>
+            <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="input select w-full py-1.5 sm:w-auto" aria-label="Sort">
               {SORTS.map((s) => (
                 <option key={s.id} value={s.id}>{s.label}</option>
               ))}
             </select>
           </label>
-          <div className="segmented" role="group" aria-label="View">
+          <button
+            type="button"
+            onClick={() => setFiltersOpen(true)}
+            aria-expanded={filtersOpen}
+            aria-controls="plan-filters"
+            className="btn btn-ghost flex items-center justify-center gap-2 py-1.5 lg:hidden"
+          >
+            <svg viewBox="0 0 20 20" fill="currentColor" className="size-4" aria-hidden>
+              <path d="M3 5a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1Zm2 5a1 1 0 0 1 1-1h8a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1Zm3 4a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Z" />
+            </svg>
+            Filters
+            {activeFilters > 0 && (
+              <span className="grid size-5 place-items-center rounded-full bg-accent text-[11px] font-semibold text-white tabular">{activeFilters}</span>
+            )}
+          </button>
+          <div className="segmented justify-self-end" role="group" aria-label="View">
             {(["table", "cards"] as const).map((v) => (
               <button
                 key={v}
@@ -242,8 +287,34 @@ export function Archive({
       </div>
 
       <div className="grid gap-6 lg:grid-cols-[264px_1fr]">
-        {/* ---------- filters ---------- */}
-        <aside className="card space-y-5 self-start p-4 text-sm lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+        {/* ---------- filters: a slide-in drawer below lg, a sticky sidebar from lg ---------- */}
+        <div
+          aria-hidden
+          onClick={() => setFiltersOpen(false)}
+          className={`fixed inset-0 z-40 bg-black/40 backdrop-blur-sm transition-opacity lg:hidden ${filtersOpen ? "opacity-100" : "pointer-events-none opacity-0"}`}
+        />
+        <aside
+          id="plan-filters"
+          aria-label="Filters"
+          className={`card fixed inset-y-0 left-0 z-50 flex w-[min(88vw,22rem)] flex-col rounded-none border-y-0 border-l-0 text-sm shadow-2xl transition-[transform,visibility] duration-300 ${
+            filtersOpen ? "visible translate-x-0" : "invisible -translate-x-full"
+          } lg:visible lg:sticky lg:top-20 lg:z-auto lg:block lg:max-h-[calc(100vh-6rem)] lg:w-auto lg:translate-x-0 lg:self-start lg:overflow-y-auto lg:rounded-2xl lg:border lg:shadow-[var(--shadow-sm)] lg:transition-none`}
+        >
+          <div className="flex items-center justify-between border-b border-line px-4 py-3 lg:hidden">
+            <h2 className="text-base font-semibold">
+              Filters
+              {activeFilters > 0 && <span className="ml-2 text-sm font-normal text-muted tabular">{activeFilters} active</span>}
+            </h2>
+            <button
+              type="button"
+              onClick={() => setFiltersOpen(false)}
+              className="grid size-9 place-items-center rounded-xl text-xl text-muted hover:bg-surface-2 hover:text-text"
+              aria-label="Close filters"
+            >
+              ×
+            </button>
+          </div>
+          <div className="flex-1 space-y-5 overflow-y-auto overscroll-contain p-4 lg:overflow-visible">
           <input
             type="search"
             value={query}
@@ -353,9 +424,18 @@ export function Archive({
             </div>
           </fieldset>
 
-          <button type="button" onClick={reset} className="btn btn-ghost w-full py-2">
+          <button type="button" onClick={reset} className="btn btn-ghost hidden w-full py-2 lg:flex lg:justify-center">
             Reset filters
           </button>
+          </div>
+          <div className="grid grid-cols-2 gap-2 border-t border-line p-4 lg:hidden">
+            <button type="button" onClick={reset} className="btn btn-ghost justify-center py-2">
+              Reset
+            </button>
+            <button type="button" onClick={() => setFiltersOpen(false)} className="btn btn-primary justify-center py-2">
+              Show <span className="tabular">{results.length}</span> plans
+            </button>
+          </div>
         </aside>
 
         {/* ---------- results ---------- */}

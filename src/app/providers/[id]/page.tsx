@@ -33,7 +33,7 @@ export default async function ProviderPage({ params }: PageProps<"/providers/[id
       <p className="mt-4 max-w-2xl text-lg text-muted">{provider.summary}</p>
 
       <div className="card mt-6 flex flex-wrap gap-x-8 gap-y-2 p-4 text-sm">
-        <span><span className="text-muted">Website:</span> <a href={provider.website} target="_blank" rel="noopener noreferrer nofollow" className="text-accent-ink hover:underline">{provider.website.replace(/^https:\/\/(www\.)?/, "")}</a></span>
+        <span><span className="text-muted">Website:</span> <a href={`${provider.website}?utm_source=hostingbids.com`} target="_blank" rel="noopener noreferrer nofollow" className="text-accent-ink hover:underline">{provider.website.replace(/^https:\/\/(www\.)?/, "")}</a></span>
         <span><span className="text-muted">Based in:</span> {countryLabel(provider.country)}</span>
         <span><span className="text-muted">Servers:</span> {provider.locations?.length ? provider.locations.map(countryLabel).join(", ") : "varies by plan"}</span>
         <span><span className="text-muted">Money-back:</span> {provider.moneyBackDays ? `${provider.moneyBackDays} days` : "—"}</span>

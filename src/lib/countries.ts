@@ -16,6 +16,7 @@ const NAMES: Record<string, string> = {
   LT: "Lithuania",
   MT: "Malta",
   NL: "Netherlands",
+  PH: "Philippines",
   PK: "Pakistan",
   SG: "Singapore",
   US: "United States",

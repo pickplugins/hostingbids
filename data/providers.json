@@ -346,7 +346,8 @@
       "BD"
     ],
     "moneyBackDays": 30,
-    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS."
+    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS.",
+    "favicon": "https://www.dhakawebhost.com/wp-content/uploads/2023/11/favicon.ico"
   },
   {
     "id": "cloudwavebd",
@@ -440,7 +441,7 @@
     ],
     "moneyBackDays": 30,
     "summary": "Bangladeshi host with 3-year shared and BDIX plans priced to renew at the same rate, plus reseller hosting.",
-    "favicon": "https://hostnin.com/favicon.ico?favicon.2iex04q7sjue3.ico?dpl=2b753bdc3ff0601fcb4186aefddcf6d171d3c9eb"
+    "favicon": "https://hostnin.com/favicon.ico?favicon.2iex04q7sjue3.ico?dpl=5b476ad6b5ae8b16affd256e10313811868cebe2"
   },
   {
     "id": "itnut",
@@ -1204,7 +1205,8 @@
       "GB"
     ],
     "moneyBackDays": 30,
-    "summary": "Islamabad host with cPanel shared plans that renew at the same yearly price, reseller hosting and managed VPS in Europe."
+    "summary": "Islamabad host with cPanel shared plans that renew at the same yearly price, reseller hosting and managed VPS in Europe.",
+    "favicon": "https://www.hosterpk.com/clientarea/templates/tma/assets/images/brand/favicon.ico"
   },
   {
     "id": "hostgatorpk",
@@ -1217,7 +1219,8 @@
       "NL"
     ],
     "moneyBackDays": null,
-    "summary": "Karachi host run by Edish Network Solutions (not HostGator.com): DirectAdmin shared, EdishCP WordPress, reseller and VPS plans in PKR."
+    "summary": "Karachi host run by Edish Network Solutions (not HostGator.com): DirectAdmin shared, EdishCP WordPress, reseller and VPS plans in PKR.",
+    "favicon": "https://hostgator.com.pk/wp-content/themes/hostgator-pk/assets/favicon-32.png"
   },
   {
     "id": "winshosting",
@@ -1229,7 +1232,8 @@
       "PK"
     ],
     "moneyBackDays": null,
-    "summary": "Lahore host with intoPanel shared and reseller plans, plus VPS and a dedicated server in an Islamabad data centre."
+    "summary": "Lahore host with intoPanel shared and reseller plans, plus VPS and a dedicated server in an Islamabad data centre.",
+    "favicon": "https://www.winshosting.com/assets/img/favicon-32.png"
   },
   {
     "id": "creativeon",
@@ -1241,7 +1245,8 @@
       "PK"
     ],
     "moneyBackDays": null,
-    "summary": "Pakistani host since 2001 with shared, WordPress, reseller and managed cloud plans, Lahore VPS and dedicated servers in Pakistan."
+    "summary": "Pakistani host since 2001 with shared, WordPress, reseller and managed cloud plans, Lahore VPS and dedicated servers in Pakistan.",
+    "favicon": "https://creativeon.com/wp-content/uploads/2026/07/creativeon-logo-150x150.png"
   },
   {
     "id": "softhof",
@@ -1251,7 +1256,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Lahore IT company selling shared, reseller and Linux VPS hosting, and a long list of dedicated servers."
+    "summary": "Lahore IT company selling shared, reseller and Linux VPS hosting, and a long list of dedicated servers.",
+    "favicon": "https://softhof.com/wp-content/uploads/2025/01/favicon.png"
   },
   {
     "id": "pkhosting",
@@ -1264,7 +1270,8 @@
       "US"
     ],
     "moneyBackDays": null,
-    "summary": "Pakistani host with yearly shared, WordPress and reseller plans, and VPS in Germany or Virginia, priced in PKR."
+    "summary": "Pakistani host with yearly shared, WordPress and reseller plans, and VPS in Germany or Virginia, priced in PKR.",
+    "favicon": "https://pkhosting.com/icon.svg"
   },
   {
     "id": "easyhost",
@@ -1274,7 +1281,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": 30,
-    "summary": "Pakistani host with budget, unlimited (WordPress) and semi-dedicated business plans that renew at the same rate."
+    "summary": "Pakistani host with budget, unlimited (WordPress) and semi-dedicated business plans that renew at the same rate.",
+    "favicon": "https://www.easyhost.pk/images/easyhost/icon-512.png"
   },
   {
     "id": "skyhost",
@@ -1284,7 +1292,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Pakistani host with NVMe shared, WordPress and reseller plans, VPS and dedicated servers."
+    "summary": "Pakistani host with NVMe shared, WordPress and reseller plans, VPS and dedicated servers.",
+    "favicon": "https://www.skyhost.pk/image/data/favicon.png"
   },
   {
     "id": "ehostpk",
@@ -1294,7 +1303,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": 30,
-    "summary": "Pakistani host (eHostPK Private Limited) with cheap yearly NVMe shared and WordPress plans and cPanel reseller hosting, priced in USD."
+    "summary": "Pakistani host (eHostPK Private Limited) with cheap yearly NVMe shared and WordPress plans and cPanel reseller hosting, priced in USD.",
+    "favicon": "https://www.ehostpk.com/wp-content/uploads/2022/05/cropped-ehostpk-favicon-e-32x32.png"
   },
   {
     "id": "hostbreak",
@@ -1304,7 +1314,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Pakistani host since 2001 with NVMe shared, WordPress and reseller hosting and cloud VPS billed in PKR."
+    "summary": "Pakistani host since 2001 with NVMe shared, WordPress and reseller hosting and cloud VPS billed in PKR.",
+    "favicon": "https://cdn-bmjnb.nitrocdn.com/uABOtbCXFpdlBFDmBFwbRZFETLEPQhlg/assets/images/optimized/rev-c996dfe/hostbreak.com/wp-content/uploads/2025/09/siteIcon.png"
   },
   {
     "id": "websouls",
@@ -1314,7 +1325,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Lahore host since 2002 with shared and reseller plans, cloud VPS, Pakistan-based VPS and dedicated servers."
+    "summary": "Lahore host since 2002 with shared and reseller plans, cloud VPS, Pakistan-based VPS and dedicated servers.",
+    "favicon": "https://websouls.com/favicon.ico?af32b01f86e638b9"
   },
   {
     "id": "xhost",
@@ -1329,7 +1341,8 @@
       "FI"
     ],
     "moneyBackDays": null,
-    "summary": "Pakistani host whose shared plans renew at the same yearly price, with NVMe VPS in Europe, Singapore or the US and reseller hosting."
+    "summary": "Pakistani host whose shared plans renew at the same yearly price, with NVMe VPS in Europe, Singapore or the US and reseller hosting.",
+    "favicon": "https://xhost.pk/favicon-48.png"
   },
   {
     "id": "hostingshouse",
@@ -1341,7 +1354,8 @@
       "US"
     ],
     "moneyBackDays": null,
-    "summary": "Lahore host since 2007 with yearly shared plans, VPS and ready dedicated servers in the US, priced in USD."
+    "summary": "Lahore host since 2007 with yearly shared plans, VPS and ready dedicated servers in the US, priced in USD.",
+    "favicon": "https://www.hostingshouse.com/favicon.ico"
   },
   {
     "id": "hostingspk",
@@ -1351,7 +1365,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Small Pakistani host with low-cost yearly cPanel shared hosting."
+    "summary": "Small Pakistani host with low-cost yearly cPanel shared hosting.",
+    "favicon": "https://hostings.pk/favicon.ico"
   },
   {
     "id": "hostcompk",
@@ -1363,7 +1378,8 @@
       "US"
     ],
     "moneyBackDays": null,
-    "summary": "Long-running Pakistani host (host.com.pk) with yearly shared hosting on US servers."
+    "summary": "Long-running Pakistani host (host.com.pk) with yearly shared hosting on US servers.",
+    "favicon": "https://www.host.com.pk/templates/siteground-j16-8/favicon.ico"
   },
   {
     "id": "hostlink",
@@ -1375,7 +1391,8 @@
       "PK"
     ],
     "moneyBackDays": null,
-    "summary": "Islamabad cloud provider with shared hosting and yearly Linux VPS."
+    "summary": "Islamabad cloud provider with shared hosting and yearly Linux VPS.",
+    "favicon": "https://hostlink.pk/favicon.ico"
   },
   {
     "id": "serversea",
@@ -1385,7 +1402,8 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": 30,
-    "summary": "Lahore host since 2003 with shared, WordPress and reseller plans on 36-month discounts, and Linux VPS."
+    "summary": "Lahore host since 2003 with shared, WordPress and reseller plans on 36-month discounts, and Linux VPS.",
+    "favicon": "https://www.serversea.pk/images/home/favicon.ico"
   },
   {
     "id": "webhoster",
@@ -1395,6 +1413,388 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": 30,
-    "summary": "Pakistani host with many yearly shared plans and reseller hosting that renew at the same price, plus NVMe VPS and managed dedicated servers."
+    "summary": "Pakistani host with many yearly shared plans and reseller hosting that renew at the same price, plus NVMe VPS and managed dedicated servers.",
+    "favicon": "https://webhoster.pk/wp-content/uploads/2026/05/fav.png"
+  },
+  {
+    "id": "hostgatorbr",
+    "name": "HostGator Brasil",
+    "website": "https://www.hostgator.com.br",
+    "collector": "hostgatorbr",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": 30,
+    "summary": "HostGator's Brazilian arm (Newfold Digital) with shared, WordPress, reseller, NVMe VPS and cloud dedicated plans on Brazilian servers; publishes its renewal prices."
+  },
+  {
+    "id": "locaweb",
+    "name": "Locaweb",
+    "website": "https://www.locaweb.com.br",
+    "collector": "locaweb",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": 30,
+    "summary": "One of Brazil's largest hosts, with shared hosting on long terms, Linux VPS that state their renewal price, reseller plans and managed dedicated-resource hosting.",
+    "favicon": "https://www.locaweb.com.br/images/favicon.ico"
+  },
+  {
+    "id": "kinghost",
+    "name": "KingHost",
+    "website": "https://king.host",
+    "collector": "kinghost",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Porto Alegre host (part of Locaweb) with shared, reseller, managed Cloud WEB and VPS plans, plus pay-as-you-go King Cloud servers.",
+    "favicon": "https://king.host/favicon-kinghost.svg"
+  },
+  {
+    "id": "umbler",
+    "name": "Umbler",
+    "website": "https://www.umbler.com/br",
+    "collector": "umbler",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Porto Alegre cloud hosting billed by use, with elastic managed hosting for PHP and WordPress sites.",
+    "favicon": "https://assets.umbler.com/site/favicons/android-icon-192x192.png?v=20261213014929"
+  },
+  {
+    "id": "uolhost",
+    "name": "UOL Host",
+    "website": "https://uolhost.uol.com.br",
+    "collector": "uolhost",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Hosting arm of the UOL portal, with yearly cPanel shared plans and monthly Linux cloud servers.",
+    "favicon": "https://uolhost.uol.com.br/next/assets/images/favicons/favico.ico"
+  },
+  {
+    "id": "eveo",
+    "name": "EVEO",
+    "website": "https://www.eveo.com.br",
+    "collector": "eveo",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "São Paulo infrastructure provider selling ready dedicated servers and private cloud in Tier III data centres.",
+    "favicon": "https://cdn.prod.website-files.com/6a0de97d2e3f9b9f56a9fc2a/6ab4463df2253046bb9daa35_eveo-vers%C3%B5es-marca_13%201.png"
+  },
+  {
+    "id": "homehost",
+    "name": "HomeHost",
+    "website": "https://www.homehost.com.br",
+    "collector": "homehost",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": 14,
+    "summary": "Brazilian host with NVMe shared and WordPress plans on long terms, VPS, DirectAdmin reseller and private cloud plans.",
+    "favicon": "https://cdn-jghgb.nitrocdn.com/ITujnbzIHchOxhYubMvTMNIKzyQjagvj/assets/images/optimized/rev-047f409/www.homehost.com.br/wp-content/uploads/2023/05/cropped-icon-32x32.png"
+  },
+  {
+    "id": "k2host",
+    "name": "K2host",
+    "website": "https://www.k2host.com.br",
+    "collector": "k2host",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Brazilian host since 2003 with cPanel and DirectAdmin shared plans, reseller hosting and a 16-size VPS range, priced plainly per cycle.",
+    "favicon": "https://www.k2host.com.br/assets/img/favicon-48.png"
+  },
+  {
+    "id": "hostbits",
+    "name": "HostBits",
+    "website": "https://hostbits.com.br",
+    "collector": "hostbits",
+    "country": "BR",
+    "locations": [
+      "BR",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Host in the Northeast of Brazil with LiteSpeed shared and reseller plans, São Paulo cloud servers and dedicated servers.",
+    "favicon": "https://hostbits.com.br/wp-content/uploads/2024/08/favicon.svg"
+  },
+  {
+    "id": "bhsite",
+    "name": "BHSite",
+    "website": "https://bhsite.com.br",
+    "collector": "bhsite",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Small Belo Horizonte host since 2002 with two shared hosting plans.",
+    "favicon": "https://bhsite.com.br/assets/img/favicon-64.png"
+  },
+  {
+    "id": "netstreamhost",
+    "name": "NetstreamHost",
+    "website": "https://netstreamhost.com",
+    "collector": "netstreamhost",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Mostly a streaming provider; also sells cheap Linux hosting and cPanel reseller plans by the month.",
+    "favicon": "https://netstreamhost.com/img/icons/apple-touch-icon.png"
+  },
+  {
+    "id": "mehost",
+    "name": "ME Host",
+    "website": "https://mehost.com.br",
+    "collector": "mehost",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Brazilian host whose reseller and master reseller cPanel plans are priced by the month."
+  },
+  {
+    "id": "acl",
+    "name": "ACL Tecnologia",
+    "website": "https://www.acl.com.br",
+    "collector": "acl",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian IT company with monthly Linux shared hosting and cloud VMs.",
+    "favicon": "https://www.acl.com.br/wp-content/uploads/2025/10/favicon.png"
+  },
+  {
+    "id": "brasilcloud",
+    "name": "Brasil Cloud",
+    "website": "https://brasilcloud.com.br",
+    "collector": "brasilcloud",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian cloud provider with monthly VPS and larger cloud servers on Xeon CPUs and DDR5 memory.",
+    "favicon": "https://brasilcloud.com.br/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
+  },
+  {
+    "id": "gk2",
+    "name": "GK2.CLOUD",
+    "website": "https://gk2.cloud",
+    "collector": "gk2",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with small shared hosting plans priced per billing cycle.",
+    "favicon": "https://cdn.gk2.cloud/templates/lagom2/assets/img/favicons/favicon-160.png"
+  },
+  {
+    "id": "grupomeb",
+    "name": "Grupo MEB",
+    "website": "https://www.grupomeb.com.br",
+    "collector": "grupomeb",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with cPanel Turbo shared plans and reseller hosting with a free trial.",
+    "favicon": "https://www.grupomeb.com.br/assets/images/brand/favicon.ico"
+  },
+  {
+    "id": "brs",
+    "name": "BRS - Brasil Site",
+    "website": "https://www.brs.com.br",
+    "collector": "brs",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "São Paulo host with DirectAdmin and cPanel shared hosting, cloud servers and dedicated servers in Equinix and Ascenty data centres.",
+    "favicon": "https://www.brs.com.br/favicon.ico"
+  },
+  {
+    "id": "agilehost",
+    "name": "AgileHost",
+    "website": "https://www.agilehost.com.br",
+    "collector": "agilehost",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian host on its own servers in São Paulo and Rio Grande do Sul, with one web hosting plan and one WordPress plan.",
+    "favicon": "https://www.agilehost.com.br/wp-content/uploads/2020/02/cropped-fav-1-32x32.png"
+  },
+  {
+    "id": "atmunhost",
+    "name": "ATMUN Host",
+    "website": "https://atmunhost.com.br",
+    "collector": "atmunhost",
+    "country": "BR",
+    "locations": [
+      "BR",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with DirectAdmin NVMe shared and reseller plans and AMD EPYC VPS in the US.",
+    "favicon": "https://atmunhost.com.br/images/apple-touch-icon-72x72.png"
+  },
+  {
+    "id": "qnax",
+    "name": "QNAX",
+    "website": "https://qnax.com.br",
+    "collector": "qnax",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "São Paulo provider of NVMe VPS and dual-Xeon dedicated servers, monthly with no contract.",
+    "favicon": "https://qnax.com.br/assets/img/favicon.ico"
+  },
+  {
+    "id": "mastersite",
+    "name": "MasterSite",
+    "website": "https://mastersite.com.br",
+    "collector": "mastersite",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with yearly cPanel shared and larger Master hosting plans, and VPS in Brazil.",
+    "favicon": "https://mastersite.com.br/favicon.ico?favicon.2-a3grlm4au3b.ico"
+  },
+  {
+    "id": "speedhost",
+    "name": "SpeedHost",
+    "website": "https://speedhost.com.br",
+    "collector": "speedhost",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Small Brazilian host with one shared hosting plan.",
+    "favicon": "https://speedhost.com.br/favicon.ico"
+  },
+  {
+    "id": "latitude",
+    "name": "Latitude.sh",
+    "website": "https://www.latitude.sh",
+    "collector": "latitude",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Bare-metal cloud founded in Brazil as Maxihost, with automated dedicated servers in many countries, billed hourly or monthly in USD.",
+    "favicon": "https://www.latitude.sh/favicon.svg"
+  },
+  {
+    "id": "webcomph",
+    "name": "Web.com.ph",
+    "website": "https://www.web.com.ph",
+    "collector": "webcomph",
+    "country": "PH",
+    "locations": [
+      "PH"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Makati host with yearly cPanel hosting and monthly reseller plans in pesos, and VPS and dedicated servers in Philippine data centres priced in USD.",
+    "favicon": "https://www.web.com.ph/favicon.ico"
+  },
+  {
+    "id": "hostingph",
+    "name": "Hosting.ph",
+    "website": "https://hosting.ph",
+    "collector": "hostingph",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Philippine host with yearly cPanel hosting, monthly reseller plans and managed dedicated servers.",
+    "favicon": "https://hosting.ph/images/icons/favicon.png"
+  },
+  {
+    "id": "hostingphil",
+    "name": "Hostingphil",
+    "website": "https://hostingphil.com",
+    "collector": "hostingphil",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Long-running Philippine host with small yearly cPanel hosting plans."
+  },
+  {
+    "id": "cidhosting",
+    "name": "Cid Hosting",
+    "website": "https://cidhosting.net",
+    "collector": "cidhosting",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Philippine managed hosting company since 2003 with cPanel shared, WHM reseller and managed VPS plans, VAT inclusive.",
+    "favicon": "https://cidhosting.net/view/html/assets/images/android-icon-192x192.png"
+  },
+  {
+    "id": "imanila",
+    "name": "iManila",
+    "website": "https://imanila.ph",
+    "collector": "imanila",
+    "country": "PH",
+    "locations": [
+      "SG"
+    ],
+    "moneyBackDays": null,
+    "summary": "Philippine web agency that sells yearly cPanel hosting and managed business cloud hosting in Singapore.",
+    "favicon": "https://imanila.ph/wp-content/uploads/2026/09/iManila-Logo-2-150x150.png"
+  },
+  {
+    "id": "webspaceph",
+    "name": "Webspace",
+    "website": "https://webspace.ph",
+    "collector": "webspaceph",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Philippine host with three cPanel hosting plans including a free domain and weekly backups."
+  },
+  {
+    "id": "zoomph",
+    "name": "ZOOM",
+    "website": "https://www.zoom.ph",
+    "collector": "zoomph",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Philippine host (ZPH Digital) with monthly Rapid and Stellar cloud hosting, Cosmic reseller plans and managed VPS.",
+    "favicon": "https://www.zoom.ph/templates/mono/images/favicon.ico"
+  },
+  {
+    "id": "zcomph",
+    "name": "Z.com Philippines",
+    "website": "https://web.z.com/ph/",
+    "collector": "zcomph",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "GMO Internet Group's Philippine brand with low-cost cPanel hosting, business hosting, WordPress and WHM reseller plans in pesos.",
+    "favicon": "https://web.z.com/ph/common/images/favicon.png"
   }
 ]
