@@ -184,8 +184,7 @@
       "SG"
     ],
     "moneyBackDays": null,
-    "summary": "Dhaka host with budget and NVMe shared hosting on BDIX, USA and Singapore servers, priced per year.",
-    "favicon": "https://www.hostever.com/wp-content/uploads/2022/07/cropped-favicon-1-32x32.png"
+    "summary": "Dhaka host with budget and NVMe shared hosting on BDIX, USA and Singapore servers, priced per year."
   },
   {
     "id": "hostseba",
@@ -302,7 +301,7 @@
     "locations": [],
     "moneyBackDays": 45,
     "summary": "LiteSpeed shared hosting with NVMe storage and free migrations; deepest discounts on 36-month plans.",
-    "favicon": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-160.png"
+    "favicon": "https://chemicloud.com/favicon.ico"
   },
   {
     "id": "krystal",
@@ -346,8 +345,7 @@
       "BD"
     ],
     "moneyBackDays": 30,
-    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS.",
-    "favicon": "https://www.dhakawebhost.com/wp-content/uploads/2023/11/favicon.ico"
+    "summary": "Dhaka host with half-price first years on cPanel and BDIX hosting, plus self-managed and managed BDIX VPS."
   },
   {
     "id": "cloudwavebd",
@@ -590,8 +588,7 @@
       "BD"
     ],
     "moneyBackDays": 30,
-    "summary": "Yearly-billed BDIX cPanel hosting, KVM VPS and reseller hosting in Bangladesh.",
-    "favicon": "https://www.tetrahostbd.com/assets/favicon-32.png"
+    "summary": "Yearly-billed BDIX cPanel hosting, KVM VPS and reseller hosting in Bangladesh."
   },
   {
     "id": "hostbd",
@@ -666,8 +663,7 @@
       "BD"
     ],
     "moneyBackDays": 30,
-    "summary": "Dhaka host with yearly web hosting and monthly KVM VPS on Singapore or BDIX servers.",
-    "favicon": "https://www.wehostdhaka.com/favicon.ico"
+    "summary": "Dhaka host with yearly web hosting and monthly KVM VPS on Singapore or BDIX servers."
   },
   {
     "id": "hostyap",
@@ -829,8 +825,7 @@
     "country": "BD",
     "locations": [],
     "moneyBackDays": 30,
-    "summary": "Bangladeshi host since 2013 with DirectAdmin budget, cPanel premium, KVM VPS and reseller plans.",
-    "favicon": "https://hostcmt.com/img/favicon.ico"
+    "summary": "Bangladeshi host since 2013 with DirectAdmin budget, cPanel premium, KVM VPS and reseller plans."
   },
   {
     "id": "hostpico",
@@ -987,7 +982,7 @@
     ],
     "moneyBackDays": 30,
     "summary": "Indian host whose shared, reseller and VPS plans renew at the same cost.",
-    "favicon": "https://www.host.co.in/assets/images/icon/host-favicon-32.png"
+    "favicon": "https://www.host.co.in/favicon.ico"
   },
   {
     "id": "hostinghome",
@@ -1023,8 +1018,7 @@
       "US"
     ],
     "moneyBackDays": null,
-    "summary": "Indian host since 2010 with fully managed DirectAdmin VPS in the USA.",
-    "favicon": "https://www.hosticon.com/wp-content/uploads/2025/01/logoAsset-3@0.5x.png"
+    "summary": "Indian host since 2010 with fully managed DirectAdmin VPS in the USA."
   },
   {
     "id": "hostingraja",
@@ -1164,8 +1158,7 @@
       "IN"
     ],
     "moneyBackDays": null,
-    "summary": "Long-running Indian host; its self-managed Linux VPS are listed in INR.",
-    "favicon": "https://www.znetlive.com/images/favicon.png"
+    "summary": "Long-running Indian host; its self-managed Linux VPS are listed in INR."
   },
   {
     "id": "e2enetworks",
@@ -1219,8 +1212,7 @@
       "NL"
     ],
     "moneyBackDays": null,
-    "summary": "Karachi host run by Edish Network Solutions (not HostGator.com): DirectAdmin shared, EdishCP WordPress, reseller and VPS plans in PKR.",
-    "favicon": "https://hostgator.com.pk/wp-content/themes/hostgator-pk/assets/favicon-32.png"
+    "summary": "Karachi host run by Edish Network Solutions (not HostGator.com): DirectAdmin shared, EdishCP WordPress, reseller and VPS plans in PKR."
   },
   {
     "id": "winshosting",
@@ -1391,8 +1383,7 @@
       "PK"
     ],
     "moneyBackDays": null,
-    "summary": "Islamabad cloud provider with shared hosting and yearly Linux VPS.",
-    "favicon": "https://hostlink.pk/favicon.ico"
+    "summary": "Islamabad cloud provider with shared hosting and yearly Linux VPS."
   },
   {
     "id": "serversea",
@@ -1543,8 +1534,7 @@
       "BR"
     ],
     "moneyBackDays": null,
-    "summary": "Small Belo Horizonte host since 2002 with two shared hosting plans.",
-    "favicon": "https://bhsite.com.br/assets/img/favicon-64.png"
+    "summary": "Small Belo Horizonte host since 2002 with two shared hosting plans."
   },
   {
     "id": "netstreamhost",
@@ -1835,8 +1825,7 @@
       "NL"
     ],
     "moneyBackDays": null,
-    "summary": "Indian host with cPanel shared hosting and KVM VPS in the Netherlands, priced in USD.",
-    "favicon": "https://www.scopehosts.com/wp-content/uploads/2022/01/cropped-sh-fevicon-32x32.png"
+    "summary": "Indian host with cPanel shared hosting and KVM VPS in the Netherlands, priced in USD."
   },
   {
     "id": "ucartz",
@@ -1903,8 +1892,7 @@
     "country": "PK",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Pakistani cloud web hosting company with NVMe cPanel plans in USD.",
-    "favicon": "https://inspedium.com/wp-content/uploads/2023/08/Inspedium-Logo-Transparent-512x512-1.png"
+    "summary": "Pakistani cloud web hosting company with NVMe cPanel plans in USD."
   },
   {
     "id": "navicosoft",
@@ -2027,8 +2015,7 @@
     "country": "US",
     "locations": [],
     "moneyBackDays": 45,
-    "summary": "Cloud SSD host with NVMe cPanel hosting, reseller plans and managed cloud servers.",
-    "favicon": "https://hostarmada.com/uploads/favicon.ico"
+    "summary": "Cloud SSD host with NVMe cPanel hosting, reseller plans and managed cloud servers."
   },
   {
     "id": "knownhost",
@@ -2085,7 +2072,7 @@
     "locations": [],
     "moneyBackDays": 30,
     "summary": "Cloud web hosting company with NVMe cPanel plans and LiteSpeed.",
-    "favicon": "https://namehero.com/templates/lagom2/assets/img/favicons/favicon-160.png"
+    "favicon": "https://namehero.com/favicon.ico"
   },
   {
     "id": "ssdnodes",
@@ -2176,5 +2163,137 @@
     "moneyBackDays": null,
     "summary": "Los Angeles infrastructure provider known for low-cost KVM VPS, with cPanel shared and reseller hosting and Xeon dedicated servers.",
     "favicon": "https://www.racknerd.com/favicon.png"
+  },
+  {
+    "id": "fasthosts",
+    "name": "Fasthosts",
+    "website": "https://www.fasthosts.co.uk",
+    "collector": "fasthosts",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Gloucester host with UK data centres selling shared hosting, a reseller plan, Linux VPS and AMD/Intel dedicated servers.",
+    "favicon": "https://static.fasthosts.co.uk/icons/favicon.ico"
+  },
+  {
+    "id": "reg123",
+    "name": "123 Reg",
+    "website": "https://www.123-reg.co.uk",
+    "collector": "reg123",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 14,
+    "summary": "Large UK domain registrar with cPanel web hosting, WordPress hosting and Linux VPS on 1–3 year terms.",
+    "favicon": "https://img1.wsimg.com/cdn/Image/All/Website/1/en-GB/d9dffa7e-f966-4d54-a159-f351362c9fbc/android-chrome-192x192.png"
+  },
+  {
+    "id": "namescouk",
+    "name": "names.co.uk",
+    "website": "https://www.names.co.uk",
+    "collector": "namescouk",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": null,
+    "summary": "Long-running UK registrar (Namesco) with SSD web hosting, unlimited reseller hosting and self-managed VPS.",
+    "favicon": "https://www.names.co.uk/images/namesco/touch-icon-192x192.png"
+  },
+  {
+    "id": "lcn",
+    "name": "LCN",
+    "website": "https://www.lcn.com",
+    "collector": "lcn",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 30,
+    "summary": "UK domain and hosting company (Namesco) with SSD web hosting and self-managed VPS.",
+    "favicon": "https://www.lcn.com/images/lcn/touch-icon-192x192.png"
+  },
+  {
+    "id": "twentyi",
+    "name": "20i",
+    "website": "https://www.20i.com",
+    "collector": "twentyi",
+    "country": "GB",
+    "locations": [
+      "GB",
+      "US",
+      "SG"
+    ],
+    "moneyBackDays": 30,
+    "summary": "UK cloud host known for autoscaling reseller hosting, plus web hosting and managed cloud servers.",
+    "favicon": "https://www.20i.com/favicon.svg"
+  },
+  {
+    "id": "mythicbeasts",
+    "name": "Mythic Beasts",
+    "website": "https://www.mythic-beasts.com",
+    "collector": "mythicbeasts",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": null,
+    "summary": "Cambridge hosting company with low-cost web hosting packages, unlimited domains and email on every account.",
+    "favicon": "https://www.mythic-beasts.com/favicon.ico"
+  },
+  {
+    "id": "hostworld",
+    "name": "Hostworld",
+    "website": "https://hostworld.uk",
+    "collector": "hostworld",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 30,
+    "summary": "UK host with a London data centre: cPanel web and reseller hosting and NVMe KVM VPS, no minimum term.",
+    "favicon": "https://hostworld.uk/_assets/hostworld.uk/wp-content/uploads/2023/08/favicon.ico"
+  },
+  {
+    "id": "heartinternet",
+    "name": "Heart Internet",
+    "website": "https://www.heartinternet.uk",
+    "collector": "heartinternet",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 30,
+    "summary": "UK host with NVMe web hosting, self-managed VPS and dedicated servers, cheaper on yearly billing.",
+    "favicon": "https://www.heartinternet.uk/assets/img/favicons/favicon-32x32.png"
+  },
+  {
+    "id": "netnerd",
+    "name": "NetNerd",
+    "website": "https://netnerd.com",
+    "collector": "netnerd",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 7,
+    "summary": "UK host with business web hosting, cPanel reseller plans and fully managed VPS.",
+    "favicon": "https://netnerd.com/wp-content/uploads/2024/06/cropped-netnerd-favicon-compressed-32x32.webp"
+  },
+  {
+    "id": "ecenica",
+    "name": "Ecenica",
+    "website": "https://www.ecenica.com",
+    "collector": "ecenica",
+    "country": "GB",
+    "locations": [
+      "GB"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Independent UK host since 2004 with cPanel web hosting and fully managed NVMe VPS.",
+    "favicon": "https://www.ecenica.com/wp-content/themes/ec/assets/img/favicons/favicon-32x32.png"
   }
 ]

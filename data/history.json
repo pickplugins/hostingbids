@@ -16931,5 +16931,1006 @@
       "intro": 312.8,
       "renewal": 312.8
     }
+  ],
+  "fasthosts-shared-start": [
+    {
+      "date": "2026-12-18",
+      "intro": 4.56,
+      "renewal": 5.75
+    }
+  ],
+  "fasthosts-shared-grow": [
+    {
+      "date": "2026-12-18",
+      "intro": 0.99,
+      "renewal": 8
+    }
+  ],
+  "fasthosts-shared-scale": [
+    {
+      "date": "2026-12-18",
+      "intro": 10.56,
+      "renewal": 13.75
+    }
+  ],
+  "fasthosts-shared-pro": [
+    {
+      "date": "2026-12-18",
+      "intro": 15.63,
+      "renewal": 20.5
+    }
+  ],
+  "fasthosts-reseller-reseller-hosting": [
+    {
+      "date": "2026-12-18",
+      "intro": 14.99,
+      "renewal": 49.99
+    }
+  ],
+  "fasthosts-vps-vps-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 2,
+      "renewal": 5
+    }
+  ],
+  "fasthosts-vps-vps-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 4,
+      "renewal": 12
+    }
+  ],
+  "fasthosts-vps-vps-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 7,
+      "renewal": 22
+    }
+  ],
+  "fasthosts-vps-vps-8": [
+    {
+      "date": "2026-12-18",
+      "intro": 12,
+      "renewal": 38
+    }
+  ],
+  "fasthosts-vps-vps-12": [
+    {
+      "date": "2026-12-18",
+      "intro": 17,
+      "renewal": 58
+    }
+  ],
+  "fasthosts-vps-ram-vps-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 12,
+      "renewal": 17
+    }
+  ],
+  "fasthosts-vps-ram-vps-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 14,
+      "renewal": 24
+    }
+  ],
+  "fasthosts-vps-ram-vps-8": [
+    {
+      "date": "2026-12-18",
+      "intro": 24,
+      "renewal": 45
+    }
+  ],
+  "fasthosts-vps-ram-vps-16": [
+    {
+      "date": "2026-12-18",
+      "intro": 48,
+      "renewal": 97
+    }
+  ],
+  "fasthosts-dedicated-xeon-e-32-hdd": [
+    {
+      "date": "2026-12-18",
+      "intro": 100,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-e-32-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 100,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-e-64-hdd": [
+    {
+      "date": "2026-12-18",
+      "intro": 115,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-e-2456-64-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 165,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-e-64-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 115,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-e-2478-128-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 230,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-6210u-192-hdd": [
+    {
+      "date": "2026-12-18",
+      "intro": 265,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-6210u-192-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 300,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-5412u-256-hdd": [
+    {
+      "date": "2026-12-18",
+      "intro": 340,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-5412u-256-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 390,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-4244p-nvme-0-5tb": [
+    {
+      "date": "2026-12-18",
+      "intro": 110,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-4244p-nvme-1tb": [
+    {
+      "date": "2026-12-18",
+      "intro": 125,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-4344p-nvme-1tb": [
+    {
+      "date": "2026-12-18",
+      "intro": 170,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-4344p-nvme-2tb": [
+    {
+      "date": "2026-12-18",
+      "intro": 195,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-4465p-nvme-1tb": [
+    {
+      "date": "2026-12-18",
+      "intro": 250,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-4545p-nvme-2tb": [
+    {
+      "date": "2026-12-18",
+      "intro": 270,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-7543-hdd": [
+    {
+      "date": "2026-12-18",
+      "intro": 370,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-7543-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 400,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-7313-hdd": [
+    {
+      "date": "2026-12-18",
+      "intro": 170,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-7313-nvme": [
+    {
+      "date": "2026-12-18",
+      "intro": 200,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-6517p-128": [
+    {
+      "date": "2026-12-18",
+      "intro": 450,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-6521p-256": [
+    {
+      "date": "2026-12-18",
+      "intro": 550,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-6731p-256": [
+    {
+      "date": "2026-12-18",
+      "intro": 650,
+      "renewal": null
+    }
+  ],
+  "fasthosts-dedicated-xeon-6741p-256": [
+    {
+      "date": "2026-12-18",
+      "intro": 750,
+      "renewal": null
+    }
+  ],
+  "reg123-shared-economy": [
+    {
+      "date": "2026-12-18",
+      "intro": 1.99,
+      "renewal": 6.99
+    }
+  ],
+  "reg123-shared-deluxe": [
+    {
+      "date": "2026-12-18",
+      "intro": 2.99,
+      "renewal": 8.99
+    }
+  ],
+  "reg123-shared-ultimate": [
+    {
+      "date": "2026-12-18",
+      "intro": 4.99,
+      "renewal": 11.99
+    }
+  ],
+  "reg123-shared-maximum": [
+    {
+      "date": "2026-12-18",
+      "intro": 5.99,
+      "renewal": 15.99
+    }
+  ],
+  "reg123-wordpress-wordpress-basic": [
+    {
+      "date": "2026-12-18",
+      "intro": 3.99,
+      "renewal": 6.99
+    }
+  ],
+  "reg123-wordpress-wordpress-deluxe": [
+    {
+      "date": "2026-12-18",
+      "intro": 5.99,
+      "renewal": 9.99
+    }
+  ],
+  "reg123-wordpress-wordpress-ultimate": [
+    {
+      "date": "2026-12-18",
+      "intro": 7.99,
+      "renewal": 13.99
+    }
+  ],
+  "reg123-vps-linux-vps-1-vcpu-2-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 3.99,
+      "renewal": 3.99
+    }
+  ],
+  "reg123-vps-linux-vps-2-vcpu-4-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 7.99,
+      "renewal": 7.99
+    }
+  ],
+  "reg123-vps-linux-vps-4-vcpu-8-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 12.99,
+      "renewal": 12.99
+    }
+  ],
+  "reg123-vps-linux-vps-8-vcpu-16-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 24.99,
+      "renewal": 24.99
+    }
+  ],
+  "reg123-vps-linux-vps-1-vcpu-4-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 6.99,
+      "renewal": 6.99
+    }
+  ],
+  "reg123-vps-linux-vps-2-vcpu-8-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 11.99,
+      "renewal": 11.99
+    }
+  ],
+  "reg123-vps-linux-vps-4-vcpu-16-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 18.99,
+      "renewal": 18.99
+    }
+  ],
+  "reg123-vps-linux-vps-8-vcpu-32-gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 39.99,
+      "renewal": 39.99
+    }
+  ],
+  "namescouk-shared-beginner": [
+    {
+      "date": "2026-12-18",
+      "intro": 9.16,
+      "renewal": 9.16
+    }
+  ],
+  "namescouk-shared-enthusiast": [
+    {
+      "date": "2026-12-18",
+      "intro": 12.82,
+      "renewal": 12.82
+    }
+  ],
+  "namescouk-shared-pro": [
+    {
+      "date": "2026-12-18",
+      "intro": 17.41,
+      "renewal": 17.41
+    }
+  ],
+  "namescouk-shared-pro-xl": [
+    {
+      "date": "2026-12-18",
+      "intro": 30.24,
+      "renewal": 30.24
+    }
+  ],
+  "namescouk-vps-self-managed-vps-xs": [
+    {
+      "date": "2026-12-18",
+      "intro": 13.74,
+      "renewal": 13.74
+    }
+  ],
+  "namescouk-vps-self-managed-vps-s": [
+    {
+      "date": "2026-12-18",
+      "intro": 20.16,
+      "renewal": 20.16
+    }
+  ],
+  "namescouk-vps-self-managed-vps-m": [
+    {
+      "date": "2026-12-18",
+      "intro": 36.66,
+      "renewal": 36.66
+    }
+  ],
+  "namescouk-vps-self-managed-vps-l": [
+    {
+      "date": "2026-12-18",
+      "intro": 58.66,
+      "renewal": 58.66
+    }
+  ],
+  "namescouk-reseller-reseller-web-hosting": [
+    {
+      "date": "2026-12-18",
+      "intro": 60.49,
+      "renewal": 60.49
+    }
+  ],
+  "lcn-shared-starter": [
+    {
+      "date": "2026-12-18",
+      "intro": 9.16,
+      "renewal": 9.16
+    }
+  ],
+  "lcn-shared-business": [
+    {
+      "date": "2026-12-18",
+      "intro": 12.82,
+      "renewal": 12.82
+    }
+  ],
+  "lcn-shared-professional": [
+    {
+      "date": "2026-12-18",
+      "intro": 17.41,
+      "renewal": 17.41
+    }
+  ],
+  "lcn-shared-expert": [
+    {
+      "date": "2026-12-18",
+      "intro": 30.24,
+      "renewal": 30.24
+    }
+  ],
+  "lcn-vps-self-managed-vps-xs": [
+    {
+      "date": "2026-12-18",
+      "intro": 16.49,
+      "renewal": 16.49
+    }
+  ],
+  "lcn-vps-self-managed-vps-s": [
+    {
+      "date": "2026-12-18",
+      "intro": 21.07,
+      "renewal": 21.07
+    }
+  ],
+  "lcn-vps-self-managed-vps-m": [
+    {
+      "date": "2026-12-18",
+      "intro": 38.49,
+      "renewal": 38.49
+    }
+  ],
+  "lcn-vps-self-managed-vps-l": [
+    {
+      "date": "2026-12-18",
+      "intro": 61.41,
+      "renewal": 61.41
+    }
+  ],
+  "twentyi-shared-startup": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "twentyi-shared-plan-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 20,
+      "renewal": 20
+    }
+  ],
+  "twentyi-shared-plan-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 40,
+      "renewal": 40
+    }
+  ],
+  "twentyi-shared-plan-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 80,
+      "renewal": 80
+    }
+  ],
+  "twentyi-shared-plan-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 150,
+      "renewal": 150
+    }
+  ],
+  "twentyi-shared-plan-5": [
+    {
+      "date": "2026-12-18",
+      "intro": 300,
+      "renewal": 300
+    }
+  ],
+  "twentyi-reseller-reseller-25": [
+    {
+      "date": "2026-12-18",
+      "intro": 39.99,
+      "renewal": 39.99
+    }
+  ],
+  "twentyi-reseller-reseller-50": [
+    {
+      "date": "2026-12-18",
+      "intro": 49.99,
+      "renewal": 49.99
+    }
+  ],
+  "twentyi-reseller-reseller-500": [
+    {
+      "date": "2026-12-18",
+      "intro": 79.99,
+      "renewal": 79.99
+    }
+  ],
+  "twentyi-reseller-reseller-unlimited": [
+    {
+      "date": "2026-12-18",
+      "intro": 129.99,
+      "renewal": 129.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-micro": [
+    {
+      "date": "2026-12-18",
+      "intro": 9.99,
+      "renewal": 9.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-small": [
+    {
+      "date": "2026-12-18",
+      "intro": 19.99,
+      "renewal": 19.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-medium": [
+    {
+      "date": "2026-12-18",
+      "intro": 39.99,
+      "renewal": 39.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 79.99,
+      "renewal": 79.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 119.99,
+      "renewal": 119.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-2x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 229.99,
+      "renewal": 229.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-4x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 399.99,
+      "renewal": 399.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-8x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 699.99,
+      "renewal": 699.99
+    }
+  ],
+  "twentyi-managed-cloud-managed-cloud-16x-large": [
+    {
+      "date": "2026-12-18",
+      "intro": 999.99,
+      "renewal": 999.99
+    }
+  ],
+  "mythicbeasts-shared-web-25": [
+    {
+      "date": "2026-12-18",
+      "intro": 2.5,
+      "renewal": 2.5
+    }
+  ],
+  "mythicbeasts-shared-web-35": [
+    {
+      "date": "2026-12-18",
+      "intro": 3.5,
+      "renewal": 3.5
+    }
+  ],
+  "mythicbeasts-shared-web-50": [
+    {
+      "date": "2026-12-18",
+      "intro": 5,
+      "renewal": 5
+    }
+  ],
+  "mythicbeasts-shared-web-70": [
+    {
+      "date": "2026-12-18",
+      "intro": 7,
+      "renewal": 7
+    }
+  ],
+  "mythicbeasts-shared-web-100": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "mythicbeasts-shared-web-150": [
+    {
+      "date": "2026-12-18",
+      "intro": 15,
+      "renewal": 15
+    }
+  ],
+  "mythicbeasts-shared-web-200": [
+    {
+      "date": "2026-12-18",
+      "intro": 20,
+      "renewal": 20
+    }
+  ],
+  "mythicbeasts-shared-web-300": [
+    {
+      "date": "2026-12-18",
+      "intro": 30,
+      "renewal": 30
+    }
+  ],
+  "mythicbeasts-shared-web-400": [
+    {
+      "date": "2026-12-18",
+      "intro": 40,
+      "renewal": 40
+    }
+  ],
+  "hostworld-shared-entry": [
+    {
+      "date": "2026-12-18",
+      "intro": 6.99,
+      "renewal": 6.99
+    }
+  ],
+  "hostworld-shared-professional": [
+    {
+      "date": "2026-12-18",
+      "intro": 10.99,
+      "renewal": 10.99
+    }
+  ],
+  "hostworld-shared-advanced": [
+    {
+      "date": "2026-12-18",
+      "intro": 15.99,
+      "renewal": 15.99
+    }
+  ],
+  "hostworld-reseller-reseller-entry": [
+    {
+      "date": "2026-12-18",
+      "intro": 16.43,
+      "renewal": 16.43
+    }
+  ],
+  "hostworld-reseller-reseller-professional": [
+    {
+      "date": "2026-12-18",
+      "intro": 28.76,
+      "renewal": 28.76
+    }
+  ],
+  "hostworld-reseller-reseller-advanced": [
+    {
+      "date": "2026-12-18",
+      "intro": 47.94,
+      "renewal": 47.94
+    }
+  ],
+  "hostworld-vps-kvm-vps-1": [
+    {
+      "date": "2026-12-18",
+      "intro": 4.99,
+      "renewal": 4.99
+    }
+  ],
+  "hostworld-vps-kvm-vps-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 6.99,
+      "renewal": 6.99
+    }
+  ],
+  "hostworld-vps-kvm-vps-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 9.99,
+      "renewal": 9.99
+    }
+  ],
+  "hostworld-vps-kvm-vps-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 15.99,
+      "renewal": 15.99
+    }
+  ],
+  "hostworld-vps-kvm-vps-5": [
+    {
+      "date": "2026-12-18",
+      "intro": 19.99,
+      "renewal": 19.99
+    }
+  ],
+  "hostworld-vps-kvm-vps-6": [
+    {
+      "date": "2026-12-18",
+      "intro": 34.99,
+      "renewal": 34.99
+    }
+  ],
+  "heartinternet-shared-plus": [
+    {
+      "date": "2026-12-18",
+      "intro": 2.99,
+      "renewal": 5.99
+    }
+  ],
+  "heartinternet-shared-advanced": [
+    {
+      "date": "2026-12-18",
+      "intro": 4.5,
+      "renewal": 8.99
+    }
+  ],
+  "heartinternet-shared-elite": [
+    {
+      "date": "2026-12-18",
+      "intro": 6.5,
+      "renewal": 12.99
+    }
+  ],
+  "heartinternet-shared-agency": [
+    {
+      "date": "2026-12-18",
+      "intro": 8,
+      "renewal": 15.99
+    }
+  ],
+  "heartinternet-vps-vps-lite": [
+    {
+      "date": "2026-12-18",
+      "intro": 8.09,
+      "renewal": 8.09
+    }
+  ],
+  "heartinternet-vps-vps-plus": [
+    {
+      "date": "2026-12-18",
+      "intro": 13.49,
+      "renewal": 13.49
+    }
+  ],
+  "heartinternet-vps-vps-advanced": [
+    {
+      "date": "2026-12-18",
+      "intro": 26.99,
+      "renewal": 26.99
+    }
+  ],
+  "heartinternet-vps-vps-premium": [
+    {
+      "date": "2026-12-18",
+      "intro": 35.99,
+      "renewal": 35.99
+    }
+  ],
+  "heartinternet-vps-vps-elite": [
+    {
+      "date": "2026-12-18",
+      "intro": 53.99,
+      "renewal": 53.99
+    }
+  ],
+  "heartinternet-dedicated-ds-32": [
+    {
+      "date": "2026-12-18",
+      "intro": 89.99,
+      "renewal": 89.99
+    }
+  ],
+  "heartinternet-dedicated-ds-64": [
+    {
+      "date": "2026-12-18",
+      "intro": 119.99,
+      "renewal": 119.99
+    }
+  ],
+  "heartinternet-dedicated-ds-128": [
+    {
+      "date": "2026-12-18",
+      "intro": 229.99,
+      "renewal": 229.99
+    }
+  ],
+  "heartinternet-dedicated-ds-256": [
+    {
+      "date": "2026-12-18",
+      "intro": 299.99,
+      "renewal": 299.99
+    }
+  ],
+  "netnerd-shared-business-hosting": [
+    {
+      "date": "2026-12-18",
+      "intro": 12.5,
+      "renewal": 12.5
+    }
+  ],
+  "netnerd-shared-pro-hosting": [
+    {
+      "date": "2026-12-18",
+      "intro": 27.5,
+      "renewal": 27.5
+    }
+  ],
+  "netnerd-vps-managed-enhance-vps-level-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 24.99,
+      "renewal": 24.99
+    }
+  ],
+  "netnerd-vps-managed-enhance-vps-level-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 34.99,
+      "renewal": 34.99
+    }
+  ],
+  "netnerd-vps-managed-enhance-vps-level-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 49.99,
+      "renewal": 49.99
+    }
+  ],
+  "netnerd-vps-managed-cpanel-vps-level-2": [
+    {
+      "date": "2026-12-18",
+      "intro": 45.99,
+      "renewal": 45.99
+    }
+  ],
+  "netnerd-vps-managed-cpanel-vps-level-3": [
+    {
+      "date": "2026-12-18",
+      "intro": 55.99,
+      "renewal": 55.99
+    }
+  ],
+  "netnerd-vps-managed-cpanel-vps-level-4": [
+    {
+      "date": "2026-12-18",
+      "intro": 65.99,
+      "renewal": 65.99
+    }
+  ],
+  "netnerd-reseller-cpanel-reseller-hosting-10": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "netnerd-reseller-cpanel-reseller-hosting-25": [
+    {
+      "date": "2026-12-18",
+      "intro": 25,
+      "renewal": 25
+    }
+  ],
+  "netnerd-reseller-cpanel-reseller-hosting-50": [
+    {
+      "date": "2026-12-18",
+      "intro": 50,
+      "renewal": 50
+    }
+  ],
+  "ecenica-shared-startup": [
+    {
+      "date": "2026-12-18",
+      "intro": 5,
+      "renewal": 5
+    }
+  ],
+  "ecenica-shared-business": [
+    {
+      "date": "2026-12-18",
+      "intro": 10,
+      "renewal": 10
+    }
+  ],
+  "ecenica-shared-ecommerce": [
+    {
+      "date": "2026-12-18",
+      "intro": 20,
+      "renewal": 20
+    }
+  ],
+  "ecenica-vps-managed-vps-2gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 96,
+      "renewal": 96
+    }
+  ],
+  "ecenica-vps-managed-vps-3gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 104,
+      "renewal": 104
+    }
+  ],
+  "ecenica-vps-managed-vps-4gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 112,
+      "renewal": 112
+    }
+  ],
+  "ecenica-vps-managed-vps-6gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 116,
+      "renewal": 116
+    }
+  ],
+  "ecenica-vps-managed-vps-8gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 144,
+      "renewal": 144
+    }
+  ],
+  "ecenica-vps-managed-vps-16gb": [
+    {
+      "date": "2026-12-18",
+      "intro": 208,
+      "renewal": 208
+    }
   ]
 }

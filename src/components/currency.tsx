@@ -14,6 +14,7 @@ export const CURRENCIES = [
   { code: "PKR", label: "Rs PKR" },
   { code: "BRL", label: "R$ BRL" },
   { code: "PHP", label: "₱ PHP" },
+  { code: "GBP", label: "£ GBP" },
 ] as const;
 export type CurrencyCode = (typeof CURRENCIES)[number]["code"];
 

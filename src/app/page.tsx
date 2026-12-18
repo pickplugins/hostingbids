@@ -3,8 +3,8 @@ import { getPlans, getProviders } from "@/lib/data";
 import { CATEGORIES, effectiveMonthly, renewal, renewalJump, termLabel } from "@/lib/pricing";
 import { Money } from "@/components/currency";
 import { countryLabel } from "@/lib/countries";
-import { CountryTag } from "@/components/CountryTag";
 import { ProviderLogo } from "@/components/ProviderLogo";
+import { ProviderCard } from "@/components/ProviderCard";
 
 export default function Home() {
   const plans = getPlans();
@@ -25,6 +25,10 @@ export default function Home() {
       planCount: plans.filter((p) => p.country === code).length,
     }))
     .sort((a, b) => b.planCount - a.planCount);
+
+  // The home page shows a few providers; /providers lists them all.
+  const planCount = (id: string) => plans.filter((x) => x.providerId === id).length;
+  const featured = [...providers].sort((a, b) => planCount(b.id) - planCount(a.id)).slice(0, 8);
 
   const jumps = plans.map(renewalJump).filter((j): j is number => j != null && j > 0);
   const avgJump = jumps.length ? Math.round(jumps.reduce((a, b) => a + b, 0) / jumps.length) : null;
@@ -119,19 +123,17 @@ export default function Home() {
 
       <section className="mt-16">
         <div className="eyebrow">Directory</div>
-        <h2 className="mb-5 mt-1 text-2xl font-semibold tracking-tight">Providers</h2>
+        <h2 className="mt-1 text-2xl font-semibold tracking-tight">Providers</h2>
+        <p className="mb-5 mt-1 text-sm text-muted">The {featured.length} with the most plans tracked, out of {providers.length}.</p>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {providers.map((p) => (
-            <Link key={p.id} href={`/providers/${p.id}`} className="card card-hover flex flex-col p-4">
-              <div className="flex items-center gap-2.5">
-                <ProviderLogo name={p.name} src={p.favicon} />
-                <span className="font-medium">{p.name}</span>
-                <CountryTag code={p.country} />
-              </div>
-              <div className="mt-3 text-sm text-muted">{p.summary}</div>
-              <div className="mt-auto pt-3 text-xs font-medium text-muted">{plans.filter((x) => x.providerId === p.id).length} plans</div>
-            </Link>
+          {featured.map((p) => (
+            <ProviderCard key={p.id} provider={p} planCount={planCount(p.id)} />
           ))}
+        </div>
+        <div className="mt-6 flex justify-center">
+          <Link href="/providers" className="btn btn-ghost">
+            See all {providers.length} providers <span aria-hidden>→</span>
+          </Link>
         </div>
       </section>
     </div>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:19:47.140Z",
+  "generatedAt": "2026-12-18T15:32:18.448Z",
   "rates": {
     "date": "2026-12-18",
     "source": "open.er-api.com",
@@ -3222,6 +3222,188 @@
         "method": "auto",
         "ok": true,
         "fetchedAt": "2026-12-18T11:20:44.138Z",
+        "error": null
+      }
+    },
+    {
+      "id": "fasthosts",
+      "name": "Fasthosts",
+      "website": "https://www.fasthosts.co.uk",
+      "collector": "fasthosts",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Gloucester host with UK data centres selling shared hosting, a reseller plan, Linux VPS and AMD/Intel dedicated servers.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "reg123",
+      "name": "123 Reg",
+      "website": "https://www.123-reg.co.uk",
+      "collector": "reg123",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 14,
+      "summary": "Large UK domain registrar with cPanel web hosting, WordPress hosting and Linux VPS on 1–3 year terms.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "namescouk",
+      "name": "names.co.uk",
+      "website": "https://www.names.co.uk",
+      "collector": "namescouk",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": null,
+      "summary": "Long-running UK registrar (Namesco) with SSD web hosting, unlimited reseller hosting and self-managed VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "lcn",
+      "name": "LCN",
+      "website": "https://www.lcn.com",
+      "collector": "lcn",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 30,
+      "summary": "UK domain and hosting company (Namesco) with SSD web hosting and self-managed VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "twentyi",
+      "name": "20i",
+      "website": "https://www.20i.com",
+      "collector": "twentyi",
+      "country": "GB",
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "moneyBackDays": 30,
+      "summary": "UK cloud host known for autoscaling reseller hosting, plus web hosting and managed cloud servers.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "mythicbeasts",
+      "name": "Mythic Beasts",
+      "website": "https://www.mythic-beasts.com",
+      "collector": "mythicbeasts",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": null,
+      "summary": "Cambridge hosting company with low-cost web hosting packages, unlimited domains and email on every account.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hostworld",
+      "name": "Hostworld",
+      "website": "https://hostworld.uk",
+      "collector": "hostworld",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 30,
+      "summary": "UK host with a London data centre: cPanel web and reseller hosting and NVMe KVM VPS, no minimum term.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "heartinternet",
+      "name": "Heart Internet",
+      "website": "https://www.heartinternet.uk",
+      "collector": "heartinternet",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 30,
+      "summary": "UK host with NVMe web hosting, self-managed VPS and dedicated servers, cheaper on yearly billing.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "netnerd",
+      "name": "NetNerd",
+      "website": "https://netnerd.com",
+      "collector": "netnerd",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 7,
+      "summary": "UK host with business web hosting, cPanel reseller plans and fully managed VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
+        "error": null
+      }
+    },
+    {
+      "id": "ecenica",
+      "name": "Ecenica",
+      "website": "https://www.ecenica.com",
+      "collector": "ecenica",
+      "country": "GB",
+      "locations": [
+        "GB"
+      ],
+      "moneyBackDays": 30,
+      "summary": "Independent UK host since 2004 with cPanel web hosting and fully managed NVMe VPS.",
+      "status": {
+        "method": "auto",
+        "ok": true,
+        "fetchedAt": "2026-12-18T15:32:18.448Z",
         "error": null
       }
     }
@@ -94952,6 +95134,5692 @@
         "method": "auto",
         "collector": "racknerd",
         "checkedAt": "2026-12-18T11:20:44.138Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-shared-start",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Start",
+      "category": "shared",
+      "url": "https://www.fasthosts.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 4.56,
+        "renewalMonthly": 5.75,
+        "termMonths": 12,
+        "upfront": 54.75,
+        "listMonthly": 5.75,
+        "note": "£1/month for the first 3 months, then £5.75/month; paid monthly on a 12-month contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 1
+      },
+      "features": [
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-shared-grow",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Grow",
+      "category": "shared",
+      "url": "https://www.fasthosts.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 0.99,
+        "renewalMonthly": 8,
+        "termMonths": 12,
+        "upfront": 11.88,
+        "listMonthly": 8,
+        "note": "99p/month for the first 12 months, then £8/month; paid monthly on a 12-month contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 250,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 2
+      },
+      "features": [
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-shared-scale",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Scale",
+      "category": "shared",
+      "url": "https://www.fasthosts.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 10.56,
+        "renewalMonthly": 13.75,
+        "termMonths": 12,
+        "upfront": 126.75,
+        "listMonthly": 13.75,
+        "note": "£1/month for the first 3 months, then £13.75/month; paid monthly on a 12-month contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 350,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 4
+      },
+      "features": [
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-shared-pro",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Pro",
+      "category": "shared",
+      "url": "https://www.fasthosts.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 15.63,
+        "renewalMonthly": 20.5,
+        "termMonths": 12,
+        "upfront": 187.5,
+        "listMonthly": 20.5,
+        "note": "£1/month for the first 3 months, then £20.50/month; paid monthly on a 12-month contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": 100,
+        "storageGB": 500,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 8
+      },
+      "features": [
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-reseller-reseller-hosting",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Reseller Hosting",
+      "category": "reseller",
+      "url": "https://www.fasthosts.co.uk/reseller-hosting",
+      "price": {
+        "introMonthly": 14.99,
+        "renewalMonthly": 49.99,
+        "termMonths": 12,
+        "upfront": 179.88,
+        "listMonthly": null,
+        "note": "£14.99/month for the first 12 months, then £49.99/month. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 500,
+        "storageGB": null,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-vps-1",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "VPS 1",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 2,
+        "renewalMonthly": 5,
+        "termMonths": 3,
+        "upfront": 6,
+        "listMonthly": 5,
+        "note": "£2/month for the first 3 months, then £5/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-vps-2",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "VPS 2",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 4,
+        "renewalMonthly": 12,
+        "termMonths": 3,
+        "upfront": 12,
+        "listMonthly": 12,
+        "note": "£4/month for the first 3 months, then £12/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 120,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-vps-4",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "VPS 4",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 7,
+        "renewalMonthly": 22,
+        "termMonths": 3,
+        "upfront": 21,
+        "listMonthly": 22,
+        "note": "£7/month for the first 3 months, then £22/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 240,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-vps-8",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "VPS 8",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 12,
+        "renewalMonthly": 38,
+        "termMonths": 3,
+        "upfront": 36,
+        "listMonthly": 38,
+        "note": "£12/month for the first 3 months, then £38/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 480,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-vps-12",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "VPS 12",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 17,
+        "renewalMonthly": 58,
+        "termMonths": 3,
+        "upfront": 51,
+        "listMonthly": 58,
+        "note": "£17/month for the first 3 months, then £58/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 720,
+        "storageType": "NVMe",
+        "ramGB": 24,
+        "vcpu": 12,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-ram-vps-2",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "RAM VPS 2",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 12,
+        "renewalMonthly": 17,
+        "termMonths": 3,
+        "upfront": 36,
+        "listMonthly": 17,
+        "note": "£12/month for the first 3 months, then £17/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 120,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-ram-vps-4",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "RAM VPS 4",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 14,
+        "renewalMonthly": 24,
+        "termMonths": 3,
+        "upfront": 42,
+        "listMonthly": 24,
+        "note": "£14/month for the first 3 months, then £24/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 240,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-ram-vps-8",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "RAM VPS 8",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 24,
+        "renewalMonthly": 45,
+        "termMonths": 3,
+        "upfront": 72,
+        "listMonthly": 45,
+        "note": "£24/month for the first 3 months, then £45/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 480,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-vps-ram-vps-16",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "RAM VPS 16",
+      "category": "vps",
+      "url": "https://www.fasthosts.co.uk/virtual-private-servers/linux",
+      "price": {
+        "introMonthly": 48,
+        "renewalMonthly": 97,
+        "termMonths": 3,
+        "upfront": 144,
+        "listMonthly": 97,
+        "note": "£48/month for the first 3 months, then £97/month; no contract. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 16,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-e-32-hdd",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-E-32-HDD",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1200,
+        "listMonthly": 115,
+        "note": "Discounted monthly rate (£115/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 2000,
+        "storageType": "HDD",
+        "ramGB": 32,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2356G",
+          "cores": 6,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-e-32-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-E-32-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 100,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1200,
+        "listMonthly": 115,
+        "note": "Discounted monthly rate (£115/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 512,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2356G",
+          "cores": 6,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-e-64-hdd",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-E-64-HDD",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 115,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1380,
+        "listMonthly": 134,
+        "note": "Discounted monthly rate (£134/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 4000,
+        "storageType": "HDD",
+        "ramGB": 64,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2378",
+          "cores": 8,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-e-2456-64-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-E-2456-64-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 165,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1980,
+        "listMonthly": 192,
+        "note": "Discounted monthly rate (£192/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2456",
+          "cores": 6,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-e-64-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-E-64-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 115,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1380,
+        "listMonthly": 137,
+        "note": "Discounted monthly rate (£137/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2378",
+          "cores": 8,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-e-2478-128-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-E-2478-128-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 230,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2760,
+        "listMonthly": 265,
+        "note": "Discounted monthly rate (£265/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 2000,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2478",
+          "cores": 8,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-6210u-192-hdd",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-6210U-192-HDD",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 265,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3180,
+        "listMonthly": 303,
+        "note": "Discounted monthly rate (£303/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 4000,
+        "storageType": "HDD",
+        "ramGB": 192,
+        "vcpu": 20,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon Gold 6210U",
+          "cores": 20,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-6210u-192-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-6210U-192-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 300,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3600,
+        "listMonthly": 345,
+        "note": "Discounted monthly rate (£345/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 192,
+        "vcpu": 20,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon Gold 6210U",
+          "cores": 20,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-5412u-256-hdd",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-5412U-256-HDD",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 340,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4080,
+        "listMonthly": 399,
+        "note": "Discounted monthly rate (£399/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 256,
+        "vcpu": 24,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon Gold 5412U",
+          "cores": 24,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-5412u-256-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-5412U-256-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 390,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4680,
+        "listMonthly": 450,
+        "note": "Discounted monthly rate (£450/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 256,
+        "vcpu": 24,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon Gold 5412U",
+          "cores": 24,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-4244p-nvme-0-5tb",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "4244P-NVMe-0.5TB",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 110,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1320,
+        "listMonthly": 126,
+        "note": "Discounted monthly rate (£126/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 512,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 4244P",
+          "cores": 6,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-4244p-nvme-1tb",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "4244P-NVMe-1TB",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 125,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 1500,
+        "listMonthly": 145,
+        "note": "Discounted monthly rate (£145/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 4244P",
+          "cores": 6,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-4344p-nvme-1tb",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "4344P-NVMe-1TB",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 170,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2040,
+        "listMonthly": 199,
+        "note": "Discounted monthly rate (£199/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 4344P",
+          "cores": 8,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-4344p-nvme-2tb",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "4344P-NVMe-2TB",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 195,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2340,
+        "listMonthly": 230,
+        "note": "Discounted monthly rate (£230/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 2000,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 4344P",
+          "cores": 8,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-4465p-nvme-1tb",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "4465P-NVMe-1TB",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 250,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3000,
+        "listMonthly": 288,
+        "note": "Discounted monthly rate (£288/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 12,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 4465P",
+          "cores": 12,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-4545p-nvme-2tb",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "4545P-NVMe-2TB",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 270,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 3240,
+        "listMonthly": 311,
+        "note": "Discounted monthly rate (£311/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 2000,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 16,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 4545P",
+          "cores": 16,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-7543-hdd",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "7543-HDD",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 370,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4440,
+        "listMonthly": 427,
+        "note": "Discounted monthly rate (£427/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 8000,
+        "storageType": "HDD",
+        "ramGB": 256,
+        "vcpu": 32,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 7543P",
+          "cores": 32,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-7543-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "7543-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 400,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 4800,
+        "listMonthly": 461,
+        "note": "Discounted monthly rate (£461/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 256,
+        "vcpu": 32,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 7543P",
+          "cores": 32,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-7313-hdd",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "7313-HDD",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 170,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2040,
+        "listMonthly": 196,
+        "note": "Discounted monthly rate (£196/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 4000,
+        "storageType": "HDD",
+        "ramGB": 128,
+        "vcpu": 16,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 7313P",
+          "cores": 16,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-7313-nvme",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "7313-NVMe",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 200,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 2400,
+        "listMonthly": 230,
+        "note": "Discounted monthly rate (£230/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 16,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC 7313P",
+          "cores": 16,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-6517p-128",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-6517P-128",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 450,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 5400,
+        "listMonthly": 520,
+        "note": "Discounted monthly rate (£520/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 16,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6517P",
+          "cores": 16,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-6521p-256",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-6521P-256",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 550,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 6600,
+        "listMonthly": 636,
+        "note": "Discounted monthly rate (£636/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 256,
+        "vcpu": 24,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6521P",
+          "cores": 24,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-6731p-256",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-6731P-256",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 650,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 7800,
+        "listMonthly": 751,
+        "note": "Discounted monthly rate (£751/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 256,
+        "vcpu": 32,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6731P",
+          "cores": 32,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "fasthosts-dedicated-xeon-6741p-256",
+      "providerId": "fasthosts",
+      "currency": "GBP",
+      "name": "Xeon-6741P-256",
+      "category": "dedicated",
+      "url": "https://www.fasthosts.co.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 750,
+        "renewalMonthly": null,
+        "termMonths": 12,
+        "upfront": 9000,
+        "listMonthly": 867,
+        "note": "Discounted monthly rate (£867/month regular), 1-year minimum term; renewal not stated; disks in RAID 1. VAT basis unclear on the page."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 256,
+        "vcpu": 48,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6741P",
+          "cores": 48,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "fasthosts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-shared-economy",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Economy",
+      "category": "shared",
+      "url": "https://www.123-reg.co.uk/web-hosting/",
+      "price": {
+        "introMonthly": 1.99,
+        "renewalMonthly": 6.99,
+        "termMonths": 36,
+        "upfront": 71.64,
+        "listMonthly": null,
+        "note": "Paid for 3 years up front, renews at £251.64 per 3 years; ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": 0.5,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": 1
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-shared-deluxe",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Deluxe",
+      "category": "shared",
+      "url": "https://www.123-reg.co.uk/web-hosting/",
+      "price": {
+        "introMonthly": 2.99,
+        "renewalMonthly": 8.99,
+        "termMonths": 36,
+        "upfront": 107.64,
+        "listMonthly": null,
+        "note": "Paid for 3 years up front, renews at £323.64 per 3 years; ex VAT."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": 2
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-shared-ultimate",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Ultimate",
+      "category": "shared",
+      "url": "https://www.123-reg.co.uk/web-hosting/",
+      "price": {
+        "introMonthly": 4.99,
+        "renewalMonthly": 11.99,
+        "termMonths": 36,
+        "upfront": 179.64,
+        "listMonthly": null,
+        "note": "Paid for 3 years up front, renews at £431.64 per 3 years; ex VAT."
+      },
+      "specs": {
+        "websites": 25,
+        "storageGB": 75,
+        "storageType": "NVMe",
+        "ramGB": 1.5,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": 3
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-shared-maximum",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Maximum",
+      "category": "shared",
+      "url": "https://www.123-reg.co.uk/web-hosting/",
+      "price": {
+        "introMonthly": 5.99,
+        "renewalMonthly": 15.99,
+        "termMonths": 36,
+        "upfront": 215.64,
+        "listMonthly": null,
+        "note": "Paid for 3 years up front, renews at £575.64 per 3 years; ex VAT."
+      },
+      "specs": {
+        "websites": 50,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-wordpress-wordpress-basic",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "WordPress Basic",
+      "category": "wordpress",
+      "url": "https://www.123-reg.co.uk/web-hosting/wordpress/",
+      "price": {
+        "introMonthly": 3.99,
+        "renewalMonthly": 6.99,
+        "termMonths": 12,
+        "upfront": 47.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £83.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": null,
+        "emailAccounts": 1
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-wordpress-wordpress-deluxe",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "WordPress Deluxe",
+      "category": "wordpress",
+      "url": "https://www.123-reg.co.uk/web-hosting/wordpress/",
+      "price": {
+        "introMonthly": 5.99,
+        "renewalMonthly": 9.99,
+        "termMonths": 12,
+        "upfront": 71.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £119.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 20,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": null,
+        "emailAccounts": 2
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-wordpress-wordpress-ultimate",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "WordPress Ultimate",
+      "category": "wordpress",
+      "url": "https://www.123-reg.co.uk/web-hosting/wordpress/",
+      "price": {
+        "introMonthly": 7.99,
+        "renewalMonthly": 13.99,
+        "termMonths": 12,
+        "upfront": 95.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £167.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 30,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": null,
+        "emailAccounts": 3
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-1-vcpu-2-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 1 vCPU 2 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 3.99,
+        "renewalMonthly": 3.99,
+        "termMonths": 12,
+        "upfront": 47.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £47.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-2-vcpu-4-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 2 vCPU 4 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 7.99,
+        "renewalMonthly": 7.99,
+        "termMonths": 12,
+        "upfront": 95.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £95.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-4-vcpu-8-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 4 vCPU 8 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 12.99,
+        "renewalMonthly": 12.99,
+        "termMonths": 12,
+        "upfront": 155.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £155.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-8-vcpu-16-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 8 vCPU 16 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 24.99,
+        "renewalMonthly": 24.99,
+        "termMonths": 12,
+        "upfront": 299.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £299.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 400,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-1-vcpu-4-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 1 vCPU 4 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 6.99,
+        "renewalMonthly": 6.99,
+        "termMonths": 12,
+        "upfront": 83.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £83.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 40,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-2-vcpu-8-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 2 vCPU 8 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 11.99,
+        "renewalMonthly": 11.99,
+        "termMonths": 12,
+        "upfront": 143.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £143.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-4-vcpu-16-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 4 vCPU 16 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 18.99,
+        "renewalMonthly": 18.99,
+        "termMonths": 12,
+        "upfront": 227.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £227.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "reg123-vps-linux-vps-8-vcpu-32-gb",
+      "providerId": "reg123",
+      "currency": "GBP",
+      "name": "Linux VPS 8 vCPU 32 GB",
+      "category": "vps",
+      "url": "https://www.123-reg.co.uk/vps-hosting/",
+      "price": {
+        "introMonthly": 39.99,
+        "renewalMonthly": 39.99,
+        "termMonths": 12,
+        "upfront": 479.88,
+        "listMonthly": null,
+        "note": "Paid yearly, renews at £479.88 per year; ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 400,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "reg123",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-shared-beginner",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Beginner",
+      "category": "shared",
+      "url": "https://www.names.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 9.16,
+        "renewalMonthly": 9.16,
+        "termMonths": 12,
+        "upfront": 109.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-shared-enthusiast",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Enthusiast",
+      "category": "shared",
+      "url": "https://www.names.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 12.82,
+        "renewalMonthly": 12.82,
+        "termMonths": 12,
+        "upfront": 153.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-shared-pro",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Pro",
+      "category": "shared",
+      "url": "https://www.names.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 17.41,
+        "renewalMonthly": 17.41,
+        "termMonths": 12,
+        "upfront": 208.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 25,
+        "storageGB": 75,
+        "storageType": "SSD",
+        "ramGB": 3,
+        "vcpu": 3,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-shared-pro-xl",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Pro-XL",
+      "category": "shared",
+      "url": "https://www.names.co.uk/web-hosting",
+      "price": {
+        "introMonthly": 30.24,
+        "renewalMonthly": 30.24,
+        "termMonths": 12,
+        "upfront": 362.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 50,
+        "storageGB": 150,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-vps-self-managed-vps-xs",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Self-managed VPS XS",
+      "category": "vps",
+      "url": "https://www.names.co.uk/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 13.74,
+        "renewalMonthly": 13.74,
+        "termMonths": 12,
+        "upfront": 164.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 75,
+        "storageType": null,
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-vps-self-managed-vps-s",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Self-managed VPS S",
+      "category": "vps",
+      "url": "https://www.names.co.uk/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 20.16,
+        "renewalMonthly": 20.16,
+        "termMonths": 12,
+        "upfront": 241.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 150,
+        "storageType": null,
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-vps-self-managed-vps-m",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Self-managed VPS M",
+      "category": "vps",
+      "url": "https://www.names.co.uk/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 36.66,
+        "renewalMonthly": 36.66,
+        "termMonths": 12,
+        "upfront": 439.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 300,
+        "storageType": null,
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-vps-self-managed-vps-l",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Self-managed VPS L",
+      "category": "vps",
+      "url": "https://www.names.co.uk/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 58.66,
+        "renewalMonthly": 58.66,
+        "termMonths": 12,
+        "upfront": 703.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": null,
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": 50000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "namescouk-reseller-reseller-web-hosting",
+      "providerId": "namescouk",
+      "currency": "GBP",
+      "name": "Reseller Web Hosting",
+      "category": "reseller",
+      "url": "https://www.names.co.uk/web-hosting/reseller-hosting",
+      "price": {
+        "introMonthly": 60.49,
+        "renewalMonthly": 60.49,
+        "termMonths": 12,
+        "upfront": 725.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT. Web space advertised as unlimited."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": "unlimited",
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "namescouk",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-shared-starter",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Starter",
+      "category": "shared",
+      "url": "https://www.lcn.com/web-hosting",
+      "price": {
+        "introMonthly": 9.16,
+        "renewalMonthly": 9.16,
+        "termMonths": 12,
+        "upfront": 109.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-shared-business",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Business",
+      "category": "shared",
+      "url": "https://www.lcn.com/web-hosting",
+      "price": {
+        "introMonthly": 12.82,
+        "renewalMonthly": 12.82,
+        "termMonths": 12,
+        "upfront": 153.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 5,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-shared-professional",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Professional",
+      "category": "shared",
+      "url": "https://www.lcn.com/web-hosting",
+      "price": {
+        "introMonthly": 17.41,
+        "renewalMonthly": 17.41,
+        "termMonths": 12,
+        "upfront": 208.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 25,
+        "storageGB": 75,
+        "storageType": "SSD",
+        "ramGB": 3,
+        "vcpu": 3,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-shared-expert",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Expert",
+      "category": "shared",
+      "url": "https://www.lcn.com/web-hosting",
+      "price": {
+        "introMonthly": 30.24,
+        "renewalMonthly": 30.24,
+        "termMonths": 12,
+        "upfront": 362.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 50,
+        "storageGB": 150,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "free-ssl",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-vps-self-managed-vps-xs",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Self-managed VPS XS",
+      "category": "vps",
+      "url": "https://www.lcn.com/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 16.49,
+        "renewalMonthly": 16.49,
+        "termMonths": 12,
+        "upfront": 197.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 75,
+        "storageType": null,
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 2000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-vps-self-managed-vps-s",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Self-managed VPS S",
+      "category": "vps",
+      "url": "https://www.lcn.com/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 21.07,
+        "renewalMonthly": 21.07,
+        "termMonths": 12,
+        "upfront": 252.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 150,
+        "storageType": null,
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 5000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-vps-self-managed-vps-m",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Self-managed VPS M",
+      "category": "vps",
+      "url": "https://www.lcn.com/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 38.49,
+        "renewalMonthly": 38.49,
+        "termMonths": 12,
+        "upfront": 461.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 300,
+        "storageType": null,
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 10000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "lcn-vps-self-managed-vps-l",
+      "providerId": "lcn",
+      "currency": "GBP",
+      "name": "Self-managed VPS L",
+      "category": "vps",
+      "url": "https://www.lcn.com/servers/self-managed-vps-hosting",
+      "price": {
+        "introMonthly": 61.41,
+        "renewalMonthly": 61.41,
+        "termMonths": 12,
+        "upfront": 736.89,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 500,
+        "storageType": null,
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": 50000,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "lcn",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-shared-startup",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Startup",
+      "category": "shared",
+      "url": "https://www.20i.com/web-hosting",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 1,
+        "upfront": 10,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £10/month; no contract."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cdn",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-shared-plan-1",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Plan 1",
+      "category": "shared",
+      "url": "https://www.20i.com/web-hosting",
+      "price": {
+        "introMonthly": 20,
+        "renewalMonthly": 20,
+        "termMonths": 1,
+        "upfront": 20,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £20/month; no contract."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 20
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cdn",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-shared-plan-2",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Plan 2",
+      "category": "shared",
+      "url": "https://www.20i.com/web-hosting",
+      "price": {
+        "introMonthly": 40,
+        "renewalMonthly": 40,
+        "termMonths": 1,
+        "upfront": 40,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £40/month; no contract."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 20,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 200,
+        "emailAccounts": 50
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cdn",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-shared-plan-3",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Plan 3",
+      "category": "shared",
+      "url": "https://www.20i.com/web-hosting",
+      "price": {
+        "introMonthly": 80,
+        "renewalMonthly": 80,
+        "termMonths": 1,
+        "upfront": 80,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £80/month; no contract."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 40,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 300,
+        "emailAccounts": 100
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cdn",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-shared-plan-4",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Plan 4",
+      "category": "shared",
+      "url": "https://www.20i.com/web-hosting",
+      "price": {
+        "introMonthly": 150,
+        "renewalMonthly": 150,
+        "termMonths": 1,
+        "upfront": 150,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £150/month; no contract."
+      },
+      "specs": {
+        "websites": 25,
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": 250
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cdn",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-shared-plan-5",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Plan 5",
+      "category": "shared",
+      "url": "https://www.20i.com/web-hosting",
+      "price": {
+        "introMonthly": 300,
+        "renewalMonthly": 300,
+        "termMonths": 1,
+        "upfront": 300,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £300/month; no contract."
+      },
+      "specs": {
+        "websites": 50,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": 500
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cdn",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-reseller-reseller-25",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Reseller 25",
+      "category": "reseller",
+      "url": "https://www.20i.com/reseller-hosting",
+      "price": {
+        "introMonthly": 39.99,
+        "renewalMonthly": 39.99,
+        "termMonths": 1,
+        "upfront": 39.99,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £39.99/month; no contract. Web space and bandwidth advertised as unlimited."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 25,
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-reseller-reseller-50",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Reseller 50",
+      "category": "reseller",
+      "url": "https://www.20i.com/reseller-hosting",
+      "price": {
+        "introMonthly": 49.99,
+        "renewalMonthly": 49.99,
+        "termMonths": 1,
+        "upfront": 49.99,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £49.99/month; no contract. Web space and bandwidth advertised as unlimited."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 50,
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-reseller-reseller-500",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Reseller 500",
+      "category": "reseller",
+      "url": "https://www.20i.com/reseller-hosting",
+      "price": {
+        "introMonthly": 79.99,
+        "renewalMonthly": 79.99,
+        "termMonths": 1,
+        "upfront": 79.99,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £79.99/month; no contract. Web space and bandwidth advertised as unlimited."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 500,
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-reseller-reseller-unlimited",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Reseller Unlimited",
+      "category": "reseller",
+      "url": "https://www.20i.com/reseller-hosting",
+      "price": {
+        "introMonthly": 129.99,
+        "renewalMonthly": 129.99,
+        "termMonths": 1,
+        "upfront": 129.99,
+        "listMonthly": null,
+        "note": "£1 for the first month, then £129.99/month; no contract. Web space and bandwidth advertised as unlimited."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": "unlimited",
+        "storageGB": null,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-migration"
+      ],
+      "locations": [
+        "GB",
+        "US",
+        "SG"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-micro",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud Micro",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 9.99,
+        "renewalMonthly": 9.99,
+        "termMonths": 1,
+        "upfront": 9.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 25,
+        "storageType": "SSD",
+        "ramGB": 1,
+        "vcpu": 1,
+        "bandwidthGB": 1000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-small",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud Small",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 19.99,
+        "renewalMonthly": 19.99,
+        "termMonths": 1,
+        "upfront": 19.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 50,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": 2000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-medium",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud Medium",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 39.99,
+        "renewalMonthly": 39.99,
+        "termMonths": 1,
+        "upfront": 39.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 80,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": 4000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-large",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud Large",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 79.99,
+        "renewalMonthly": 79.99,
+        "termMonths": 1,
+        "upfront": 79.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 160,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": 5000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-x-large",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud X Large",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 119.99,
+        "renewalMonthly": 119.99,
+        "termMonths": 1,
+        "upfront": 119.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 320,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": 10000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-2x-large",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud 2X Large",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 229.99,
+        "renewalMonthly": 229.99,
+        "termMonths": 1,
+        "upfront": 229.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 640,
+        "storageType": "SSD",
+        "ramGB": 32,
+        "vcpu": 12,
+        "bandwidthGB": 20000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-4x-large",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud 4X Large",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 399.99,
+        "renewalMonthly": 399.99,
+        "termMonths": 1,
+        "upfront": 399.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 640,
+        "storageType": "SSD",
+        "ramGB": 32,
+        "vcpu": 16,
+        "bandwidthGB": 30000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-8x-large",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud 8X Large",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 699.99,
+        "renewalMonthly": 699.99,
+        "termMonths": 1,
+        "upfront": 699.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 1280,
+        "storageType": "SSD",
+        "ramGB": 64,
+        "vcpu": 24,
+        "bandwidthGB": 40000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "twentyi-managed-cloud-managed-cloud-16x-large",
+      "providerId": "twentyi",
+      "currency": "GBP",
+      "name": "Managed Cloud 16X Large",
+      "category": "managed-cloud",
+      "url": "https://www.20i.com/managed-cloud-servers",
+      "price": {
+        "introMonthly": 999.99,
+        "renewalMonthly": 999.99,
+        "termMonths": 1,
+        "upfront": 999.99,
+        "listMonthly": null,
+        "note": "Monthly price; no contract."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 1440,
+        "storageType": "SSD",
+        "ramGB": 96,
+        "vcpu": 32,
+        "bandwidthGB": 40000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "ssh",
+        "cdn",
+        "daily-backups",
+        "free-migration",
+        "managed"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "twentyi",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-25",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 25",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 2.5,
+        "renewalMonthly": 2.5,
+        "termMonths": 1,
+        "upfront": 2.5,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 5,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-35",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 35",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 3.5,
+        "renewalMonthly": 3.5,
+        "termMonths": 1,
+        "upfront": 3.5,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 10,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 150,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-50",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 50",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 5,
+        "renewalMonthly": 5,
+        "termMonths": 1,
+        "upfront": 5,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 15,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 250,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-70",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 70",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 7,
+        "renewalMonthly": 7,
+        "termMonths": 1,
+        "upfront": 7,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 25,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 350,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-100",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 100",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 1,
+        "upfront": 10,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 40,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 500,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-150",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 150",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 15,
+        "renewalMonthly": 15,
+        "termMonths": 1,
+        "upfront": 15,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 100,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 600,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-200",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 200",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 20,
+        "renewalMonthly": 20,
+        "termMonths": 1,
+        "upfront": 20,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 150,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 750,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-300",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 300",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 30,
+        "renewalMonthly": 30,
+        "termMonths": 1,
+        "upfront": 30,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 250,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1000,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "mythicbeasts-shared-web-400",
+      "providerId": "mythicbeasts",
+      "currency": "GBP",
+      "name": "Web 400",
+      "category": "shared",
+      "url": "https://www.mythic-beasts.com/hosting",
+      "price": {
+        "introMonthly": 40,
+        "renewalMonthly": 40,
+        "termMonths": 1,
+        "upfront": 40,
+        "listMonthly": null,
+        "note": "Price per month, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 400,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 1500,
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "mythicbeasts",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-shared-entry",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "Entry",
+      "category": "shared",
+      "url": "https://hostworld.uk/web-hosting/",
+      "price": {
+        "introMonthly": 6.99,
+        "renewalMonthly": 6.99,
+        "termMonths": 1,
+        "upfront": 6.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £6.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 10,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-shared-professional",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "Professional",
+      "category": "shared",
+      "url": "https://hostworld.uk/web-hosting/",
+      "price": {
+        "introMonthly": 10.99,
+        "renewalMonthly": 10.99,
+        "termMonths": 1,
+        "upfront": 10.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £10.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 40,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-shared-advanced",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "Advanced",
+      "category": "shared",
+      "url": "https://hostworld.uk/web-hosting/",
+      "price": {
+        "introMonthly": 15.99,
+        "renewalMonthly": 15.99,
+        "termMonths": 1,
+        "upfront": 15.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £15.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed",
+        "daily-backups",
+        "free-migration"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-reseller-reseller-entry",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "Reseller Entry",
+      "category": "reseller",
+      "url": "https://hostworld.uk/reseller-hosting/",
+      "price": {
+        "introMonthly": 16.43,
+        "renewalMonthly": 16.43,
+        "termMonths": 1,
+        "upfront": 16.43,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 25,
+        "storageGB": 30,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed",
+        "daily-backups",
+        "free-migration",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-reseller-reseller-professional",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "Reseller Professional",
+      "category": "reseller",
+      "url": "https://hostworld.uk/reseller-hosting/",
+      "price": {
+        "introMonthly": 28.76,
+        "renewalMonthly": 28.76,
+        "termMonths": 1,
+        "upfront": 28.76,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 50,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed",
+        "daily-backups",
+        "free-migration",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-reseller-reseller-advanced",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "Reseller Advanced",
+      "category": "reseller",
+      "url": "https://hostworld.uk/reseller-hosting/",
+      "price": {
+        "introMonthly": 47.94,
+        "renewalMonthly": 47.94,
+        "termMonths": 1,
+        "upfront": 47.94,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 100,
+        "storageGB": 150,
+        "storageType": "SSD",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "litespeed",
+        "daily-backups",
+        "free-migration",
+        "free-domain"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-vps-kvm-vps-1",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "KVM VPS 1",
+      "category": "vps",
+      "url": "https://hostworld.uk/kvm-vps-hosting/",
+      "price": {
+        "introMonthly": 4.99,
+        "renewalMonthly": 4.99,
+        "termMonths": 1,
+        "upfront": 4.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £4.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 30,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "weekly-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-vps-kvm-vps-2",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "KVM VPS 2",
+      "category": "vps",
+      "url": "https://hostworld.uk/kvm-vps-hosting/",
+      "price": {
+        "introMonthly": 6.99,
+        "renewalMonthly": 6.99,
+        "termMonths": 1,
+        "upfront": 6.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £6.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 3,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "weekly-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-vps-kvm-vps-3",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "KVM VPS 3",
+      "category": "vps",
+      "url": "https://hostworld.uk/kvm-vps-hosting/",
+      "price": {
+        "introMonthly": 9.99,
+        "renewalMonthly": 9.99,
+        "termMonths": 1,
+        "upfront": 9.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £9.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "weekly-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-vps-kvm-vps-4",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "KVM VPS 4",
+      "category": "vps",
+      "url": "https://hostworld.uk/kvm-vps-hosting/",
+      "price": {
+        "introMonthly": 15.99,
+        "renewalMonthly": 15.99,
+        "termMonths": 1,
+        "upfront": 15.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £15.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 150,
+        "storageType": "NVMe",
+        "ramGB": 6,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "weekly-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-vps-kvm-vps-5",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "KVM VPS 5",
+      "category": "vps",
+      "url": "https://hostworld.uk/kvm-vps-hosting/",
+      "price": {
+        "introMonthly": 19.99,
+        "renewalMonthly": 19.99,
+        "termMonths": 1,
+        "upfront": 19.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £19.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 6,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "weekly-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "hostworld-vps-kvm-vps-6",
+      "providerId": "hostworld",
+      "currency": "GBP",
+      "name": "KVM VPS 6",
+      "category": "vps",
+      "url": "https://hostworld.uk/kvm-vps-hosting/",
+      "price": {
+        "introMonthly": 34.99,
+        "renewalMonthly": 34.99,
+        "termMonths": 1,
+        "upfront": 34.99,
+        "listMonthly": null,
+        "note": "Half price for the first month, then £34.99/month; no minimum term, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 250,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "weekly-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "hostworld",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-shared-plus",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "Plus",
+      "category": "shared",
+      "url": "https://www.heartinternet.uk/web-hosting",
+      "price": {
+        "introMonthly": 2.99,
+        "renewalMonthly": 5.99,
+        "termMonths": 12,
+        "upfront": 35.94,
+        "listMonthly": null,
+        "note": "Half price for the first year, billed yearly; renews at £71.88 a year, ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 50,
+        "emailAccounts": 2
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-shared-advanced",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "Advanced",
+      "category": "shared",
+      "url": "https://www.heartinternet.uk/web-hosting",
+      "price": {
+        "introMonthly": 4.5,
+        "renewalMonthly": 8.99,
+        "termMonths": 12,
+        "upfront": 53.94,
+        "listMonthly": null,
+        "note": "Half price for the first year, billed yearly; renews at £107.88 a year, ex VAT."
+      },
+      "specs": {
+        "websites": 2,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 100,
+        "emailAccounts": 5
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-shared-elite",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "Elite",
+      "category": "shared",
+      "url": "https://www.heartinternet.uk/web-hosting",
+      "price": {
+        "introMonthly": 6.5,
+        "renewalMonthly": 12.99,
+        "termMonths": 12,
+        "upfront": 77.94,
+        "listMonthly": null,
+        "note": "Half price for the first year, billed yearly; renews at £155.88 a year, ex VAT."
+      },
+      "specs": {
+        "websites": 3,
+        "storageGB": 75,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 150,
+        "emailAccounts": 10
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-shared-agency",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "Agency",
+      "category": "shared",
+      "url": "https://www.heartinternet.uk/web-hosting",
+      "price": {
+        "introMonthly": 8,
+        "renewalMonthly": 15.99,
+        "termMonths": 12,
+        "upfront": 95.94,
+        "listMonthly": null,
+        "note": "Half price for the first year, billed yearly; renews at £191.88 a year, ex VAT."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": 300,
+        "emailAccounts": 15
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-vps-vps-lite",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "VPS Lite",
+      "category": "vps",
+      "url": "https://www.heartinternet.uk/vps",
+      "price": {
+        "introMonthly": 8.09,
+        "renewalMonthly": 8.09,
+        "termMonths": 12,
+        "upfront": 97.09,
+        "listMonthly": null,
+        "note": "Billed yearly (10% off the monthly rate), ex VAT; self-managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 75,
+        "storageType": "SSD",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "free-ssl"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-vps-vps-plus",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "VPS Plus",
+      "category": "vps",
+      "url": "https://www.heartinternet.uk/vps",
+      "price": {
+        "introMonthly": 13.49,
+        "renewalMonthly": 13.49,
+        "termMonths": 12,
+        "upfront": 161.89,
+        "listMonthly": null,
+        "note": "Billed yearly (10% off the monthly rate), ex VAT; self-managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "free-ssl"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-vps-vps-advanced",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "VPS Advanced",
+      "category": "vps",
+      "url": "https://www.heartinternet.uk/vps",
+      "price": {
+        "introMonthly": 26.99,
+        "renewalMonthly": 26.99,
+        "termMonths": 12,
+        "upfront": 323.89,
+        "listMonthly": null,
+        "note": "Billed yearly (10% off the monthly rate), ex VAT; self-managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "free-ssl"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-vps-vps-premium",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "VPS Premium",
+      "category": "vps",
+      "url": "https://www.heartinternet.uk/vps",
+      "price": {
+        "introMonthly": 35.99,
+        "renewalMonthly": 35.99,
+        "termMonths": 12,
+        "upfront": 431.89,
+        "listMonthly": null,
+        "note": "Billed yearly (10% off the monthly rate), ex VAT; self-managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 250,
+        "storageType": "SSD",
+        "ramGB": 12,
+        "vcpu": 6,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "free-ssl"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-vps-vps-elite",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "VPS Elite",
+      "category": "vps",
+      "url": "https://www.heartinternet.uk/vps",
+      "price": {
+        "introMonthly": 53.99,
+        "renewalMonthly": 53.99,
+        "termMonths": 12,
+        "upfront": 647.89,
+        "listMonthly": null,
+        "note": "Billed yearly (10% off the monthly rate), ex VAT; self-managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 300,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "ssh",
+        "root-access",
+        "free-ssl"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-dedicated-ds-32",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "DS-32",
+      "category": "dedicated",
+      "url": "https://www.heartinternet.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 89.99,
+        "renewalMonthly": 89.99,
+        "termMonths": 12,
+        "upfront": 1079.88,
+        "listMonthly": null,
+        "note": "Billed yearly (£99.99/month on monthly billing), ex VAT; ordered through sales. Storage is the NVMe pair plus 4TB of HDD, both RAID-1."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 4500,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 8,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon-D",
+          "cores": 4,
+          "threads": 8
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-dedicated-ds-64",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "DS-64",
+      "category": "dedicated",
+      "url": "https://www.heartinternet.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 119.99,
+        "renewalMonthly": 119.99,
+        "termMonths": 12,
+        "upfront": 1439.88,
+        "listMonthly": null,
+        "note": "Billed yearly (£129.99/month on monthly billing), ex VAT; ordered through sales. Storage is the NVMe pair plus 4TB of HDD, both RAID-1."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 4500,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 12,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon-D",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-dedicated-ds-128",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "DS-128",
+      "category": "dedicated",
+      "url": "https://www.heartinternet.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 229.99,
+        "renewalMonthly": 229.99,
+        "termMonths": 12,
+        "upfront": 2759.88,
+        "listMonthly": null,
+        "note": "Billed yearly (£249.99/month on monthly billing), ex VAT; ordered through sales. Storage is the NVMe pair plus 8TB of HDD, both RAID-1."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 9000,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 32,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "heartinternet-dedicated-ds-256",
+      "providerId": "heartinternet",
+      "currency": "GBP",
+      "name": "DS-256",
+      "category": "dedicated",
+      "url": "https://www.heartinternet.uk/dedicated-servers",
+      "price": {
+        "introMonthly": 299.99,
+        "renewalMonthly": 299.99,
+        "termMonths": 12,
+        "upfront": 3599.88,
+        "listMonthly": null,
+        "note": "Billed yearly (£319.99/month on monthly billing), ex VAT; ordered through sales. Storage is the NVMe pair plus 8TB of HDD, both RAID-1."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 9000,
+        "storageType": "NVMe",
+        "ramGB": 256,
+        "vcpu": 32,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "heartinternet",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-shared-business-hosting",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Business Hosting",
+      "category": "shared",
+      "url": "https://netnerd.com/business-hosting/",
+      "price": {
+        "introMonthly": 12.5,
+        "renewalMonthly": 12.5,
+        "termMonths": 12,
+        "upfront": 149.99,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT (monthly: £14.99/month after a 6-month discount). Disk space advertised as unlimited."
+      },
+      "specs": {
+        "websites": 11,
+        "storageGB": null,
+        "storageType": null,
+        "ramGB": 3,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-shared-pro-hosting",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Pro Hosting",
+      "category": "shared",
+      "url": "https://netnerd.com/business-hosting/",
+      "price": {
+        "introMonthly": 27.5,
+        "renewalMonthly": 27.5,
+        "termMonths": 12,
+        "upfront": 329.99,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT (monthly: £32.99/month after a 6-month discount)."
+      },
+      "specs": {
+        "websites": "unlimited",
+        "storageGB": 100,
+        "storageType": null,
+        "ramGB": 4,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "free-domain",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-vps-managed-enhance-vps-level-2",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Managed Enhance VPS Level 2",
+      "category": "vps",
+      "url": "https://netnerd.com/managed-vps/",
+      "price": {
+        "introMonthly": 24.99,
+        "renewalMonthly": 24.99,
+        "termMonths": 1,
+        "upfront": 24.99,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed with a control panel licence."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-vps-managed-enhance-vps-level-3",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Managed Enhance VPS Level 3",
+      "category": "vps",
+      "url": "https://netnerd.com/managed-vps/",
+      "price": {
+        "introMonthly": 34.99,
+        "renewalMonthly": 34.99,
+        "termMonths": 1,
+        "upfront": 34.99,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed with a control panel licence."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 120,
+        "storageType": "SSD",
+        "ramGB": 6,
+        "vcpu": 3,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-vps-managed-enhance-vps-level-4",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Managed Enhance VPS Level 4",
+      "category": "vps",
+      "url": "https://netnerd.com/managed-vps/",
+      "price": {
+        "introMonthly": 49.99,
+        "renewalMonthly": 49.99,
+        "termMonths": 1,
+        "upfront": 49.99,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed with a control panel licence."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-vps-managed-cpanel-vps-level-2",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Managed cPanel VPS Level 2",
+      "category": "vps",
+      "url": "https://netnerd.com/managed-vps/",
+      "price": {
+        "introMonthly": 45.99,
+        "renewalMonthly": 45.99,
+        "termMonths": 1,
+        "upfront": 45.99,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed with a control panel licence."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 60,
+        "storageType": "SSD",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-vps-managed-cpanel-vps-level-3",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Managed cPanel VPS Level 3",
+      "category": "vps",
+      "url": "https://netnerd.com/managed-vps/",
+      "price": {
+        "introMonthly": 55.99,
+        "renewalMonthly": 55.99,
+        "termMonths": 1,
+        "upfront": 55.99,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed with a control panel licence."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 120,
+        "storageType": "SSD",
+        "ramGB": 6,
+        "vcpu": 3,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-vps-managed-cpanel-vps-level-4",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "Managed cPanel VPS Level 4",
+      "category": "vps",
+      "url": "https://netnerd.com/managed-vps/",
+      "price": {
+        "introMonthly": 65.99,
+        "renewalMonthly": 65.99,
+        "termMonths": 1,
+        "upfront": 65.99,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed with a control panel licence."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "SSD",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "daily-backups",
+        "cpanel"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-reseller-cpanel-reseller-hosting-10",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "cPanel Reseller Hosting 10",
+      "category": "reseller",
+      "url": "https://netnerd.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 1,
+        "upfront": 10,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 10,
+        "storageGB": 10,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-reseller-cpanel-reseller-hosting-25",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "cPanel Reseller Hosting 25",
+      "category": "reseller",
+      "url": "https://netnerd.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 25,
+        "renewalMonthly": 25,
+        "termMonths": 1,
+        "upfront": 25,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 25,
+        "storageGB": 25,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "netnerd-reseller-cpanel-reseller-hosting-50",
+      "providerId": "netnerd",
+      "currency": "GBP",
+      "name": "cPanel Reseller Hosting 50",
+      "category": "reseller",
+      "url": "https://netnerd.com/reseller-hosting/",
+      "price": {
+        "introMonthly": 50,
+        "renewalMonthly": 50,
+        "termMonths": 1,
+        "upfront": 50,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT."
+      },
+      "specs": {
+        "websites": null,
+        "accounts": 50,
+        "storageGB": 50,
+        "storageType": null,
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "cpanel",
+        "litespeed",
+        "daily-backups"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "netnerd",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-shared-startup",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "StartUp",
+      "category": "shared",
+      "url": "https://www.ecenica.com/web-hosting/",
+      "price": {
+        "introMonthly": 5,
+        "renewalMonthly": 5,
+        "termMonths": 12,
+        "upfront": 60,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 1,
+        "storageGB": 5,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 1
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "daily-backups",
+        "litespeed"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-shared-business",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Business",
+      "category": "shared",
+      "url": "https://www.ecenica.com/web-hosting/",
+      "price": {
+        "introMonthly": 10,
+        "renewalMonthly": 10,
+        "termMonths": 12,
+        "upfront": 120,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 10,
+        "storageGB": 10,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": 100
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "daily-backups",
+        "litespeed"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-shared-ecommerce",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Ecommerce",
+      "category": "shared",
+      "url": "https://www.ecenica.com/web-hosting/",
+      "price": {
+        "introMonthly": 20,
+        "renewalMonthly": 20,
+        "termMonths": 12,
+        "upfront": 240,
+        "listMonthly": null,
+        "note": "Billed yearly, ex VAT."
+      },
+      "specs": {
+        "websites": 20,
+        "storageGB": 30,
+        "storageType": "NVMe",
+        "ramGB": null,
+        "vcpu": null,
+        "bandwidthGB": "unmetered",
+        "emailAccounts": "unlimited"
+      },
+      "features": [
+        "free-ssl",
+        "email",
+        "cpanel",
+        "daily-backups",
+        "litespeed"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-vps-managed-vps-2gb",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Managed VPS 2GB",
+      "category": "vps",
+      "url": "https://www.ecenica.com/vps-hosting/",
+      "price": {
+        "introMonthly": 96,
+        "renewalMonthly": 96,
+        "termMonths": 1,
+        "upfront": 96,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 25,
+        "storageType": "NVMe",
+        "ramGB": 2,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-vps-managed-vps-3gb",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Managed VPS 3GB",
+      "category": "vps",
+      "url": "https://www.ecenica.com/vps-hosting/",
+      "price": {
+        "introMonthly": 104,
+        "renewalMonthly": 104,
+        "termMonths": 1,
+        "upfront": 104,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 3,
+        "vcpu": 1,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-vps-managed-vps-4gb",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Managed VPS 4GB",
+      "category": "vps",
+      "url": "https://www.ecenica.com/vps-hosting/",
+      "price": {
+        "introMonthly": 112,
+        "renewalMonthly": 112,
+        "termMonths": 1,
+        "upfront": 112,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 4,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-vps-managed-vps-6gb",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Managed VPS 6GB",
+      "category": "vps",
+      "url": "https://www.ecenica.com/vps-hosting/",
+      "price": {
+        "introMonthly": 116,
+        "renewalMonthly": 116,
+        "termMonths": 1,
+        "upfront": 116,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 50,
+        "storageType": "NVMe",
+        "ramGB": 6,
+        "vcpu": 2,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-vps-managed-vps-8gb",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Managed VPS 8GB",
+      "category": "vps",
+      "url": "https://www.ecenica.com/vps-hosting/",
+      "price": {
+        "introMonthly": 144,
+        "renewalMonthly": 144,
+        "termMonths": 1,
+        "upfront": 144,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 100,
+        "storageType": "NVMe",
+        "ramGB": 8,
+        "vcpu": 4,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "ecenica-vps-managed-vps-16gb",
+      "providerId": "ecenica",
+      "currency": "GBP",
+      "name": "Managed VPS 16GB",
+      "category": "vps",
+      "url": "https://www.ecenica.com/vps-hosting/",
+      "price": {
+        "introMonthly": 208,
+        "renewalMonthly": 208,
+        "termMonths": 1,
+        "upfront": 208,
+        "listMonthly": null,
+        "note": "Monthly price, ex VAT; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 200,
+        "storageType": "NVMe",
+        "ramGB": 16,
+        "vcpu": 8,
+        "bandwidthGB": null,
+        "emailAccounts": null
+      },
+      "features": [
+        "managed",
+        "ssh"
+      ],
+      "locations": [
+        "GB"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "ecenica",
+        "checkedAt": "2026-12-18T15:32:18.448Z",
         "stale": false
       }
     },
