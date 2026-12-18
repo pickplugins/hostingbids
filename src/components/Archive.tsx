@@ -22,6 +22,7 @@ import {
   termLabel,
 } from "@/lib/pricing";
 import { countryLabel } from "@/lib/countries";
+import { archiveTitle, countArchivePlans } from "@/lib/archiveTitle";
 import { CountryTag } from "./CountryTag";
 import { useMoney } from "./currency";
 import { SourceBadge } from "./SourceBadge";
@@ -160,6 +161,19 @@ export function Archive({
     else url.searchParams.delete("per");
     if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
   }, [current, pageSize]);
+
+  /* One type and/or a company country names the page ("20 best VPS plans") and goes into ?type= / ?country=, as the server does on load. */
+  const titleCategory = categories.length === 1 ? categories[0] : undefined;
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    if (titleCategory) url.searchParams.set("type", titleCategory);
+    else url.searchParams.delete("type");
+    if (basedIn) url.searchParams.set("country", basedIn);
+    else url.searchParams.delete("country");
+    if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
+    const count = countArchivePlans(plans, titleCategory, basedIn || undefined);
+    document.title = `${archiveTitle(count, titleCategory, basedIn || undefined)} · HostingBids`;
+  }, [plans, titleCategory, basedIn]);
 
   const goToPage = (p: number) => {
     setPage(Math.min(Math.max(1, p), pageCount));
