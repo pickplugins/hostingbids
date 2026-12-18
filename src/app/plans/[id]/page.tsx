@@ -170,7 +170,7 @@ export default async function PlanPage({ params }: PageProps<"/plans/[id]">) {
       )}
 
       <div className="mt-10">
-        <a href={plan.url} target="_blank" rel="noopener noreferrer nofollow" className="btn btn-primary">
+        <a href={`${plan.url}?utm_source=hostingbids.com`} target="_blank" rel="noopener noreferrer nofollow" className="btn btn-primary">
           See this plan on {provider.name} ↗
         </a>
       </div>

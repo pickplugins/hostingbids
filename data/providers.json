@@ -1192,5 +1192,209 @@
     "moneyBackDays": null,
     "summary": "Indian bare-metal provider with AMD EPYC and Intel Gold dedicated servers.",
     "favicon": "https://www.leapswitch.com/favicon.png"
+  },
+  {
+    "id": "hosterpk",
+    "name": "HosterPK",
+    "website": "https://www.hosterpk.com",
+    "collector": "hosterpk",
+    "country": "PK",
+    "locations": [
+      "EU",
+      "GB"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Islamabad host with cPanel shared plans that renew at the same yearly price, reseller hosting and managed VPS in Europe."
+  },
+  {
+    "id": "hostgatorpk",
+    "name": "HostGator Pakistan",
+    "website": "https://hostgator.com.pk",
+    "collector": "hostgatorpk",
+    "country": "PK",
+    "locations": [
+      "US",
+      "NL"
+    ],
+    "moneyBackDays": null,
+    "summary": "Karachi host run by Edish Network Solutions (not HostGator.com): DirectAdmin shared, EdishCP WordPress, reseller and VPS plans in PKR."
+  },
+  {
+    "id": "winshosting",
+    "name": "WinsHosting",
+    "website": "https://www.winshosting.com",
+    "collector": "winshosting",
+    "country": "PK",
+    "locations": [
+      "PK"
+    ],
+    "moneyBackDays": null,
+    "summary": "Lahore host with intoPanel shared and reseller plans, plus VPS and a dedicated server in an Islamabad data centre."
+  },
+  {
+    "id": "creativeon",
+    "name": "creativeON",
+    "website": "https://creativeon.com",
+    "collector": "creativeon",
+    "country": "PK",
+    "locations": [
+      "PK"
+    ],
+    "moneyBackDays": null,
+    "summary": "Pakistani host since 2001 with shared, WordPress, reseller and managed cloud plans, Lahore VPS and dedicated servers in Pakistan."
+  },
+  {
+    "id": "softhof",
+    "name": "SoftHof",
+    "website": "https://softhof.com",
+    "collector": "softhof",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Lahore IT company selling shared, reseller and Linux VPS hosting, and a long list of dedicated servers."
+  },
+  {
+    "id": "pkhosting",
+    "name": "PK Hosting",
+    "website": "https://pkhosting.com",
+    "collector": "pkhosting",
+    "country": "PK",
+    "locations": [
+      "DE",
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Pakistani host with yearly shared, WordPress and reseller plans, and VPS in Germany or Virginia, priced in PKR."
+  },
+  {
+    "id": "easyhost",
+    "name": "Easyhost",
+    "website": "https://www.easyhost.pk",
+    "collector": "easyhost",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Pakistani host with budget, unlimited (WordPress) and semi-dedicated business plans that renew at the same rate."
+  },
+  {
+    "id": "skyhost",
+    "name": "SkyHost",
+    "website": "https://www.skyhost.pk",
+    "collector": "skyhost",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Pakistani host with NVMe shared, WordPress and reseller plans, VPS and dedicated servers."
+  },
+  {
+    "id": "ehostpk",
+    "name": "eHostPK",
+    "website": "https://www.ehostpk.com",
+    "collector": "ehostpk",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Pakistani host (eHostPK Private Limited) with cheap yearly NVMe shared and WordPress plans and cPanel reseller hosting, priced in USD."
+  },
+  {
+    "id": "hostbreak",
+    "name": "HostBreak",
+    "website": "https://hostbreak.com",
+    "collector": "hostbreak",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Pakistani host since 2001 with NVMe shared, WordPress and reseller hosting and cloud VPS billed in PKR."
+  },
+  {
+    "id": "websouls",
+    "name": "Websouls",
+    "website": "https://websouls.com",
+    "collector": "websouls",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Lahore host since 2002 with shared and reseller plans, cloud VPS, Pakistan-based VPS and dedicated servers."
+  },
+  {
+    "id": "xhost",
+    "name": "XHOST",
+    "website": "https://xhost.pk",
+    "collector": "xhost",
+    "country": "PK",
+    "locations": [
+      "US",
+      "GB",
+      "DE",
+      "FI"
+    ],
+    "moneyBackDays": null,
+    "summary": "Pakistani host whose shared plans renew at the same yearly price, with NVMe VPS in Europe, Singapore or the US and reseller hosting."
+  },
+  {
+    "id": "hostingshouse",
+    "name": "Hostings House",
+    "website": "https://www.hostingshouse.com",
+    "collector": "hostingshouse",
+    "country": "PK",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Lahore host since 2007 with yearly shared plans, VPS and ready dedicated servers in the US, priced in USD."
+  },
+  {
+    "id": "hostingspk",
+    "name": "Hostings.pk",
+    "website": "https://hostings.pk",
+    "collector": "hostingspk",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Small Pakistani host with low-cost yearly cPanel shared hosting."
+  },
+  {
+    "id": "hostcompk",
+    "name": "Host Pakistan",
+    "website": "https://www.host.com.pk",
+    "collector": "hostcompk",
+    "country": "PK",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": null,
+    "summary": "Long-running Pakistani host (host.com.pk) with yearly shared hosting on US servers."
+  },
+  {
+    "id": "hostlink",
+    "name": "Hostlink",
+    "website": "https://hostlink.pk",
+    "collector": "hostlink",
+    "country": "PK",
+    "locations": [
+      "PK"
+    ],
+    "moneyBackDays": null,
+    "summary": "Islamabad cloud provider with shared hosting and yearly Linux VPS."
+  },
+  {
+    "id": "serversea",
+    "name": "ServerSea",
+    "website": "https://www.serversea.pk",
+    "collector": "serversea",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Lahore host since 2003 with shared, WordPress and reseller plans on 36-month discounts, and Linux VPS."
+  },
+  {
+    "id": "webhoster",
+    "name": "WebHoster",
+    "website": "https://webhoster.pk",
+    "collector": "webhoster",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Pakistani host with many yearly shared plans and reseller hosting that renew at the same price, plus NVMe VPS and managed dedicated servers."
   }
 ]
