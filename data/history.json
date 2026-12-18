@@ -16756,5 +16756,180 @@
       "intro": 479,
       "renewal": 479
     }
+  ],
+  "knownhost-dedicated-managed-dedicated-xeon-e-2236": [
+    {
+      "date": "2026-12-18",
+      "intro": 176.25,
+      "renewal": 176.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-xeon-e-2246g": [
+    {
+      "date": "2026-12-18",
+      "intro": 186.25,
+      "renewal": 186.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-xeon-6333p": [
+    {
+      "date": "2026-12-18",
+      "intro": 196.25,
+      "renewal": 196.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-xeon-e-2436": [
+    {
+      "date": "2026-12-18",
+      "intro": 196.25,
+      "renewal": 196.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-xeon-e-2288g": [
+    {
+      "date": "2026-12-18",
+      "intro": 201.25,
+      "renewal": 201.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-ryzen-5-5600x": [
+    {
+      "date": "2026-12-18",
+      "intro": 231.25,
+      "renewal": 231.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-xeon-e-2488": [
+    {
+      "date": "2026-12-18",
+      "intro": 246.25,
+      "renewal": 246.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-ryzen-9-5900x": [
+    {
+      "date": "2026-12-18",
+      "intro": 261.25,
+      "renewal": 261.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4208": [
+    {
+      "date": "2026-12-18",
+      "intro": 286.25,
+      "renewal": 286.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-epyc-rome-7302p": [
+    {
+      "date": "2026-12-18",
+      "intro": 296.25,
+      "renewal": 296.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-ryzen-9-5950x": [
+    {
+      "date": "2026-12-18",
+      "intro": 291.25,
+      "renewal": 291.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-epyc-milan-7313p": [
+    {
+      "date": "2026-12-18",
+      "intro": 311.25,
+      "renewal": 311.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4210": [
+    {
+      "date": "2026-12-18",
+      "intro": 361.25,
+      "renewal": 361.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-epyc-rome-7402p": [
+    {
+      "date": "2026-12-18",
+      "intro": 371.25,
+      "renewal": 371.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4214": [
+    {
+      "date": "2026-12-18",
+      "intro": 376.25,
+      "renewal": 376.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-ryzen-9-7950x": [
+    {
+      "date": "2026-12-18",
+      "intro": 346.25,
+      "renewal": 346.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-epyc-milan-7443p": [
+    {
+      "date": "2026-12-18",
+      "intro": 386.25,
+      "renewal": 386.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4410t": [
+    {
+      "date": "2026-12-18",
+      "intro": 436.25,
+      "renewal": 436.25
+    }
+  ],
+  "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4416-plus": [
+    {
+      "date": "2026-12-18",
+      "intro": 471.25,
+      "renewal": 471.25
+    }
+  ],
+  "liquidweb-dedicated-dedicated-6226r": [
+    {
+      "date": "2026-12-18",
+      "intro": 167.5,
+      "renewal": 335
+    }
+  ],
+  "liquidweb-dedicated-dedicated-6226r-dual": [
+    {
+      "date": "2026-12-18",
+      "intro": 279.5,
+      "renewal": 559
+    }
+  ],
+  "liquidweb-dedicated-dedicated-6526y": [
+    {
+      "date": "2026-12-18",
+      "intro": 564,
+      "renewal": 564
+    }
+  ],
+  "liquidweb-dedicated-dedicated-6526y-dual": [
+    {
+      "date": "2026-12-18",
+      "intro": 686,
+      "renewal": 686
+    }
+  ],
+  "liquidweb-dedicated-dedicated-e-2134": [
+    {
+      "date": "2026-12-18",
+      "intro": 163.25,
+      "renewal": 163.25
+    }
+  ],
+  "liquidweb-dedicated-dedicated-e-2246g": [
+    {
+      "date": "2026-12-18",
+      "intro": 312.8,
+      "renewal": 312.8
+    }
   ]
 }

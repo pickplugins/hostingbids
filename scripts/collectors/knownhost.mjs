@@ -1,11 +1,13 @@
-import { fetchPage, num, termPrice, toText } from "../lib/html.mjs";
+import { dedicatedSpecs, fetchPage, num, termPrice, toText, uniqueNames } from "../lib/html.mjs";
 
 // USD. Managed hosting. Shared: "Basic Web Hosting ... Starting at $ 6.71 /mo Renews at 8.95 /mo Order Now 1 Website 1 Core 1 GB
 // Memory Limit 10 GB NVMe Storage 5 Email Accounts". Reseller: "Basic+ Reseller Hosting ... Starting at $ 16.96 /mo Renews at 19.95
 // /mo Order Now Per Account Resources 40 GB NVMe Storage Space 25 cPanel Accounts 2000 GB Premium Bandwidth". The page has a 3-year /
 // 2-year / 1-year / monthly switch and doesn't say which term "Starting at" needs (it's the cheapest one). Managed VPS: "Basic VPS
 // Server Starting At $ 43.25 /mo Order Now 4 Core CPU Processor 6 GB Guaranteed RAM 100 GB NVMe Storage 3 TB Premium Bandwidth".
-// Data centres in the US and Europe.
+// Data centres in the US and Europe. Managed dedicated (Atlanta), a monthly table that includes out-of-stock servers: "IN STOCK Xeon
+// E-2236 3.4GHz 6 Cores 12 Threads Benchmark: 13,894 16GB 240GB/1TB 1 Gbps 10TB Monthly $ 176.25 Configure Now". The disk after "/" is
+// a backup drive, so storage counts only the first. The unmanaged dedicated page loads its prices by script and isn't collected.
 const BASE = "https://knownhost.com/";
 const NOTE = (renew) => `Lowest rate on the page (billing term not stated), renews at $${renew}/mo.`;
 const many = (v) => (v === "Unlimited" ? "unlimited" : num(v));
@@ -39,5 +41,15 @@ export default async function collect() {
       features: ["ssh", "root-access", "managed"], locations: [],
     });
   }
-  return plans;
+  const dedi = toText(await fetchPage(`${BASE}managed-dedicated-servers`));
+  for (const m of dedi.matchAll(/(IN STOCK|out of stock) ((?:Dual )?(?:Xeon|EPYC|Ryzen) [\w +-]+?) [\d.]+GHz (\d+) Cores (\d+) Threads Benchmark: [\d,]+ (\d+)GB ((?:u\.\d |m\.\d )?(?:\d+x )?[\d.]+[GT]B(?: m\.\d)?(?: NVMe)?)(?:\/\d+TB)? 1 Gbps (\d+)TB Monthly \$ ([\d.]+) (?:Configure Now|Out of Stock)/g)) {
+    const model = m[2].replace(/(Xeon)/, "Intel $1").replace(/(EPYC|Ryzen)/, "AMD $1");
+    const { specs, features } = dedicatedSpecs({ model, cores: m[3], threads: m[4], ram: m[5], disks: m[6].replace(/^[um]\.\d /, ""), bandwidthGB: num(m[7]) * 1000 });
+    plans.push({
+      name: `Managed Dedicated ${m[2]}`, category: "dedicated", currency: "USD", url: `${BASE}managed-dedicated-servers`,
+      price: { ...termPrice({ total: Number(m[8]), months: 1 }), note: `Monthly price; fully managed.${m[1] === "out of stock" ? " Out of stock when collected." : ""}` },
+      specs, features: [...features, "ssh", "managed"], locations: ["US"],
+    });
+  }
+  return uniqueNames(plans);
 }

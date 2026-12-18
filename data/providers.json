@@ -2036,9 +2036,11 @@
     "website": "https://knownhost.com",
     "collector": "knownhost",
     "country": "US",
-    "locations": [],
+    "locations": [
+      "US"
+    ],
     "moneyBackDays": null,
-    "summary": "Managed hosting company with cPanel shared and reseller hosting and fully managed NVMe VPS.",
+    "summary": "Managed hosting company with cPanel shared and reseller hosting, fully managed NVMe VPS and managed dedicated servers in Atlanta.",
     "favicon": "https://knownhost.com/assets/images/icons/favicon/android-icon-192x192.png?v=3"
   },
   {
@@ -2049,7 +2051,7 @@
     "country": "US",
     "locations": [],
     "moneyBackDays": null,
-    "summary": "Michigan managed hosting company with self or fully managed VPS.",
+    "summary": "Michigan managed hosting company with self or fully managed VPS and fully managed Intel Xeon dedicated servers.",
     "favicon": "https://www.liquidweb.com/favicon.ico"
   },
   {

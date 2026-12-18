@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:20:44.138Z",
+  "generatedAt": "2026-12-18T13:19:47.140Z",
   "rates": {
     "date": "2026-12-18",
     "source": "open.er-api.com",
@@ -2153,7 +2153,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Porto Alegre cloud hosting billed by use, with elastic managed hosting for PHP and WordPress sites.",
-      "favicon": "https://assets.umbler.com/site/favicons/android-icon-192x192.png?v=20261211032851",
+      "favicon": "https://assets.umbler.com/site/favicons/android-icon-192x192.png?v=20261213014929",
       "status": {
         "method": "auto",
         "ok": true,
@@ -2895,6 +2895,7 @@
       "locations": [],
       "moneyBackDays": null,
       "summary": "Brazilian host with SSD cloud servers in reais.",
+      "favicon": "https://hostmach.com.br/layout/1/img/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3011,14 +3012,16 @@
       "website": "https://knownhost.com",
       "collector": "knownhost",
       "country": "US",
-      "locations": [],
+      "locations": [
+        "US"
+      ],
       "moneyBackDays": null,
-      "summary": "Managed hosting company with cPanel shared and reseller hosting and fully managed NVMe VPS.",
+      "summary": "Managed hosting company with cPanel shared and reseller hosting, fully managed NVMe VPS and managed dedicated servers in Atlanta.",
       "favicon": "https://knownhost.com/assets/images/icons/favicon/android-icon-192x192.png?v=3",
       "status": {
         "method": "auto",
         "ok": true,
-        "fetchedAt": "2026-12-18T08:00:46.767Z",
+        "fetchedAt": "2026-12-18T13:19:47.140Z",
         "error": null
       }
     },
@@ -3030,12 +3033,12 @@
       "country": "US",
       "locations": [],
       "moneyBackDays": null,
-      "summary": "Michigan managed hosting company with self or fully managed VPS.",
+      "summary": "Michigan managed hosting company with self or fully managed VPS and fully managed Intel Xeon dedicated servers.",
       "favicon": "https://www.liquidweb.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
-        "fetchedAt": "2026-12-18T08:00:46.767Z",
+        "fetchedAt": "2026-12-18T13:19:47.140Z",
         "error": null
       }
     },
@@ -3152,6 +3155,7 @@
       ],
       "moneyBackDays": 30,
       "summary": "St. Louis host selling fully managed NVMe VPS, shared cPanel hosting and dedicated servers at fixed prices that don’t rise on renewal.",
+      "favicon": "https://www.rosehosting.com/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3168,6 +3172,7 @@
       "locations": [],
       "moneyBackDays": 30,
       "summary": "Independent US host since 2007 with cPanel shared plans, pay-by-use elastic reseller hosting and OpenVZ VPS.",
+      "favicon": "https://www.mddhosting.com/imgs/favicon-32x32.png?v=bOMRY9Bn7j",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3187,6 +3192,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Phoenix host with LiteSpeed cPanel hosting, reseller plans, VPS and dedicated servers in Phoenix, Chicago and Amsterdam.",
+      "favicon": "https://www.stablehost.com/css/images/favicon.ico",
       "status": {
         "method": "auto",
         "ok": true,
@@ -3211,6 +3217,7 @@
       ],
       "moneyBackDays": null,
       "summary": "Los Angeles infrastructure provider known for low-cost KVM VPS, with cPanel shared and reseller hosting and Xeon dedicated servers.",
+      "favicon": "https://www.racknerd.com/favicon.png",
       "status": {
         "method": "auto",
         "ok": true,
@@ -88850,7 +88857,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -88889,7 +88896,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -88927,7 +88934,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -88965,7 +88972,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89003,7 +89010,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89040,7 +89047,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89077,7 +89084,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89114,7 +89121,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89151,7 +89158,7 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89188,7 +89195,843 @@
       "source": {
         "method": "auto",
         "collector": "knownhost",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-xeon-e-2236",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Xeon E-2236",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 176.25,
+        "renewalMonthly": 176.25,
+        "termMonths": 1,
+        "upfront": 176.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 240,
+        "storageType": null,
+        "ramGB": 16,
+        "vcpu": 12,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2236",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-xeon-e-2246g",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Xeon E-2246G",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 186.25,
+        "renewalMonthly": 186.25,
+        "termMonths": 1,
+        "upfront": 186.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 240,
+        "storageType": null,
+        "ramGB": 16,
+        "vcpu": 12,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2246G",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-xeon-6333p",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Xeon 6333P",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 196.25,
+        "renewalMonthly": 196.25,
+        "termMonths": 1,
+        "upfront": 196.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 12,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6333P",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-xeon-e-2436",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Xeon E-2436",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 196.25,
+        "renewalMonthly": 196.25,
+        "termMonths": 1,
+        "upfront": 196.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 12,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2436",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-xeon-e-2288g",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Xeon E-2288G",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 201.25,
+        "renewalMonthly": 201.25,
+        "termMonths": 1,
+        "upfront": 201.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 240,
+        "storageType": null,
+        "ramGB": 16,
+        "vcpu": 16,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2288G",
+          "cores": 8,
+          "threads": 16
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-ryzen-5-5600x",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Ryzen 5 5600x",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 231.25,
+        "renewalMonthly": 231.25,
+        "termMonths": 1,
+        "upfront": 231.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 12,
+        "bandwidthGB": 30000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen 5 5600x",
+          "cores": 6,
+          "threads": 12
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-xeon-e-2488",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Xeon E-2488",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 246.25,
+        "renewalMonthly": 246.25,
+        "termMonths": 1,
+        "upfront": 246.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 16,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2488",
+          "cores": 8,
+          "threads": 16
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-ryzen-9-5900x",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Ryzen 9 5900x",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 261.25,
+        "renewalMonthly": 261.25,
+        "termMonths": 1,
+        "upfront": 261.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1000,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 24,
+        "bandwidthGB": 30000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen 9 5900x",
+          "cores": 12,
+          "threads": 24
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4208",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Dual Xeon Silver 4208",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 286.25,
+        "renewalMonthly": 286.25,
+        "termMonths": 1,
+        "upfront": 286.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 480,
+        "storageType": null,
+        "ramGB": 32,
+        "vcpu": 32,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Silver 4208",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-epyc-rome-7302p",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated EPYC Rome 7302P",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 296.25,
+        "renewalMonthly": 296.25,
+        "termMonths": 1,
+        "upfront": 296.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 32,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC Rome 7302P",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-ryzen-9-5950x",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Ryzen 9 5950x",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 291.25,
+        "renewalMonthly": 291.25,
+        "termMonths": 1,
+        "upfront": 291.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 2000,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 32,
+        "bandwidthGB": 30000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen 9 5950x",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-epyc-milan-7313p",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated EPYC Milan 7313P",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 311.25,
+        "renewalMonthly": 311.25,
+        "termMonths": 1,
+        "upfront": 311.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 32,
+        "vcpu": 32,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC Milan 7313P",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4210",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Dual Xeon Silver 4210",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 361.25,
+        "renewalMonthly": 361.25,
+        "termMonths": 1,
+        "upfront": 361.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": null,
+        "ramGB": 64,
+        "vcpu": 40,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Silver 4210",
+          "cores": 20,
+          "threads": 40
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-epyc-rome-7402p",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated EPYC Rome 7402P",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 371.25,
+        "renewalMonthly": 371.25,
+        "termMonths": 1,
+        "upfront": 371.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 48,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC Rome 7402P",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4214",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Dual Xeon Silver 4214",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 376.25,
+        "renewalMonthly": 376.25,
+        "termMonths": 1,
+        "upfront": 376.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": null,
+        "ramGB": 64,
+        "vcpu": 48,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Silver 4214",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-ryzen-9-7950x",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Ryzen 9 7950x",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 346.25,
+        "renewalMonthly": 346.25,
+        "termMonths": 1,
+        "upfront": 346.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 2000,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 32,
+        "bandwidthGB": 30000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD Ryzen 9 7950x",
+          "cores": 16,
+          "threads": 32
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-epyc-milan-7443p",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated EPYC Milan 7443P",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 386.25,
+        "renewalMonthly": 386.25,
+        "termMonths": 1,
+        "upfront": 386.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 48,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "AMD EPYC Milan 7443P",
+          "cores": 24,
+          "threads": 48
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4410t",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Dual Xeon Silver 4410T",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 436.25,
+        "renewalMonthly": 436.25,
+        "termMonths": 1,
+        "upfront": 436.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 40,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Silver 4410T",
+          "cores": 20,
+          "threads": 40
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4416-plus",
+      "providerId": "knownhost",
+      "currency": "USD",
+      "name": "Managed Dedicated Dual Xeon Silver 4416+",
+      "category": "dedicated",
+      "url": "https://knownhost.com/managed-dedicated-servers",
+      "price": {
+        "introMonthly": 471.25,
+        "renewalMonthly": 471.25,
+        "termMonths": 1,
+        "upfront": 471.25,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed. Out of stock when collected."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 960,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 80,
+        "bandwidthGB": 20000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon Silver 4416+",
+          "cores": 40,
+          "threads": 80
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed"
+      ],
+      "locations": [
+        "US"
+      ],
+      "source": {
+        "method": "auto",
+        "collector": "knownhost",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89224,7 +90067,7 @@
       "source": {
         "method": "auto",
         "collector": "liquidweb",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89260,7 +90103,7 @@
       "source": {
         "method": "auto",
         "collector": "liquidweb",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
@@ -89296,7 +90139,265 @@
       "source": {
         "method": "auto",
         "collector": "liquidweb",
-        "checkedAt": "2026-12-18T08:00:46.767Z",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "liquidweb-dedicated-dedicated-6226r",
+      "providerId": "liquidweb",
+      "currency": "USD",
+      "name": "Dedicated 6226R",
+      "category": "dedicated",
+      "url": "https://www.liquidweb.com/dedicated-server-hosting/",
+      "price": {
+        "introMonthly": 167.5,
+        "renewalMonthly": 335,
+        "termMonths": 1,
+        "upfront": 167.5,
+        "listMonthly": null,
+        "note": "Half price for the first two months, then the regular monthly rate; fully managed, Linux."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "SSD",
+        "ramGB": 64,
+        "vcpu": 16,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6226R",
+          "cores": 16,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "liquidweb",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "liquidweb-dedicated-dedicated-6226r-dual",
+      "providerId": "liquidweb",
+      "currency": "USD",
+      "name": "Dedicated 6226R Dual",
+      "category": "dedicated",
+      "url": "https://www.liquidweb.com/dedicated-server-hosting/",
+      "price": {
+        "introMonthly": 279.5,
+        "renewalMonthly": 559,
+        "termMonths": 1,
+        "upfront": 279.5,
+        "listMonthly": null,
+        "note": "Half price for the first two months, then the regular monthly rate; fully managed, Linux."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "SSD",
+        "ramGB": 128,
+        "vcpu": 32,
+        "bandwidthGB": 15000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon 6226R",
+          "cores": 32,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "liquidweb",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "liquidweb-dedicated-dedicated-6526y",
+      "providerId": "liquidweb",
+      "currency": "USD",
+      "name": "Dedicated 6526Y",
+      "category": "dedicated",
+      "url": "https://www.liquidweb.com/dedicated-server-hosting/",
+      "price": {
+        "introMonthly": 564,
+        "renewalMonthly": 564,
+        "termMonths": 1,
+        "upfront": 564,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed, Linux."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 64,
+        "vcpu": 16,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon 6526Y",
+          "cores": 16,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "liquidweb",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "liquidweb-dedicated-dedicated-6526y-dual",
+      "providerId": "liquidweb",
+      "currency": "USD",
+      "name": "Dedicated 6526Y Dual",
+      "category": "dedicated",
+      "url": "https://www.liquidweb.com/dedicated-server-hosting/",
+      "price": {
+        "introMonthly": 686,
+        "renewalMonthly": 686,
+        "termMonths": 1,
+        "upfront": 686,
+        "listMonthly": null,
+        "note": "Monthly price; fully managed, Linux."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 1920,
+        "storageType": "NVMe",
+        "ramGB": 128,
+        "vcpu": 32,
+        "bandwidthGB": 15000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Dual Intel Xeon 6526Y",
+          "cores": 32,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "liquidweb",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "liquidweb-dedicated-dedicated-e-2134",
+      "providerId": "liquidweb",
+      "currency": "USD",
+      "name": "Dedicated E-2134",
+      "category": "dedicated",
+      "url": "https://www.liquidweb.com/dedicated-server-hosting/",
+      "price": {
+        "introMonthly": 163.25,
+        "renewalMonthly": 163.25,
+        "termMonths": 24,
+        "upfront": 3918,
+        "listMonthly": null,
+        "note": "Monthly rate with the 15% two-year discount, billed over 2 years; fully managed with cPanel."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 480,
+        "storageType": "SSD",
+        "ramGB": 16,
+        "vcpu": 4,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2134",
+          "cores": 4,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "liquidweb",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
+        "stale": false
+      }
+    },
+    {
+      "id": "liquidweb-dedicated-dedicated-e-2246g",
+      "providerId": "liquidweb",
+      "currency": "USD",
+      "name": "Dedicated E-2246G",
+      "category": "dedicated",
+      "url": "https://www.liquidweb.com/dedicated-server-hosting/",
+      "price": {
+        "introMonthly": 312.8,
+        "renewalMonthly": 312.8,
+        "termMonths": 24,
+        "upfront": 7507.2,
+        "listMonthly": null,
+        "note": "Monthly rate with the 15% two-year discount, billed over 2 years; fully managed with cPanel."
+      },
+      "specs": {
+        "websites": null,
+        "storageGB": 383,
+        "storageType": "SSD",
+        "ramGB": 12,
+        "vcpu": 4,
+        "bandwidthGB": 10000,
+        "emailAccounts": null,
+        "cpu": {
+          "model": "Intel Xeon E-2246G",
+          "cores": 4,
+          "threads": null
+        }
+      },
+      "features": [
+        "root-access",
+        "ssh",
+        "managed",
+        "cpanel"
+      ],
+      "locations": [],
+      "source": {
+        "method": "auto",
+        "collector": "liquidweb",
+        "checkedAt": "2026-12-18T13:19:47.140Z",
         "stale": false
       }
     },
