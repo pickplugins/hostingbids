@@ -1796,5 +1796,383 @@
     "moneyBackDays": 30,
     "summary": "GMO Internet Group's Philippine brand with low-cost cPanel hosting, business hosting, WordPress and WHM reseller plans in pesos.",
     "favicon": "https://web.z.com/ph/common/images/favicon.png"
+  },
+  {
+    "id": "myglobalhost",
+    "name": "MyGlobalHost",
+    "website": "https://www.myglobalhost.net",
+    "collector": "myglobalhost",
+    "country": "IN",
+    "locations": [
+      "US",
+      "IN",
+      "SG"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Indian host with NVMe cPanel hosting priced per term and SSD VPS in the USA, India, Europe and Singapore.",
+    "favicon": "https://www.myglobalhost.net/wp-content/uploads/2024/08/myglobalHOST_Favicon-min-150x150.png"
+  },
+  {
+    "id": "hapihhost",
+    "name": "Hapih Host",
+    "website": "https://www.hapihhost.in",
+    "collector": "hapihhost",
+    "country": "IN",
+    "locations": [
+      "IN"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with low-cost self-managed KVM VPS and Xeon and EPYC dedicated servers in Indian data centres.",
+    "favicon": "https://www.hapihhost.in/wp-content/uploads/2026/12/favicon.png"
+  },
+  {
+    "id": "scopehosts",
+    "name": "ScopeHosts",
+    "website": "https://scopehosts.com",
+    "collector": "scopehosts",
+    "country": "IN",
+    "locations": [
+      "NL"
+    ],
+    "moneyBackDays": null,
+    "summary": "Indian host with cPanel shared hosting and KVM VPS in the Netherlands, priced in USD.",
+    "favicon": "https://www.scopehosts.com/wp-content/uploads/2022/01/cropped-sh-fevicon-32x32.png"
+  },
+  {
+    "id": "ucartz",
+    "name": "Ucartz",
+    "website": "https://www.ucartz.com",
+    "collector": "ucartz",
+    "country": "IN",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Indian hosting company since 2013 with KVM VPS in its USA data centre, cheapest on yearly billing.",
+    "favicon": "https://www.ucartz.com/assets/images/favicon/favicon-32x32.png"
+  },
+  {
+    "id": "host24",
+    "name": "Host24",
+    "website": "https://www.host24.com.pk",
+    "collector": "host24",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Karachi host with small yearly cPanel hosting plans and cloud Linux VPS in Europe, priced in rupees.",
+    "favicon": "https://www.host24.com.pk/wp-content/uploads/2015/09/fav.png"
+  },
+  {
+    "id": "xeces",
+    "name": "XECES",
+    "website": "https://xeces.com",
+    "collector": "xeces",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Pakistani host since 2004 with three yearly hosting plans that renew at the same price.",
+    "favicon": "https://xeces.com/img/favicon.ico"
+  },
+  {
+    "id": "techinhost",
+    "name": "TechInHost",
+    "website": "https://techinhost.com",
+    "collector": "techinhost",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Pakistani host with yearly NVMe hosting in rupees that renews at the same rate, and low-cost cloud servers in USD.",
+    "favicon": "https://techinhost.com/images/favicon.webp"
+  },
+  {
+    "id": "qwhosting",
+    "name": "QW Hosting",
+    "website": "https://qwhosting.com",
+    "collector": "qwhosting",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Karachi host with low-cost yearly cPanel hosting plans in USD.",
+    "favicon": "https://qwhosting.com/wp-content/uploads/2021/12/output-onlinepngtools-150x150.png"
+  },
+  {
+    "id": "inspedium",
+    "name": "Inspedium",
+    "website": "https://inspedium.com",
+    "collector": "inspedium",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Pakistani cloud web hosting company with NVMe cPanel plans in USD.",
+    "favicon": "https://inspedium.com/wp-content/uploads/2023/08/Inspedium-Logo-Transparent-512x512-1.png"
+  },
+  {
+    "id": "navicosoft",
+    "name": "Navicosoft",
+    "website": "https://navicosoft.com",
+    "collector": "navicosoft",
+    "country": "PK",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Lahore and London host with cPanel shared hosting and VPS in many locations, priced in USD.",
+    "favicon": "https://www.navicosoft.com/wp-content/uploads/2026/07/favicon-1.png"
+  },
+  {
+    "id": "dialhost",
+    "name": "DialHost",
+    "website": "https://www.dialhost.com.br",
+    "collector": "dialhost",
+    "country": "BR",
+    "locations": [
+      "BR"
+    ],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with shared hosting and DialCloud+ cloud servers in Brazilian data centres.",
+    "favicon": "https://assets-site.dialhost.com.br/build/imgs/general/favicon.png"
+  },
+  {
+    "id": "hostsys",
+    "name": "Hostsys",
+    "website": "https://hostsys.com.br",
+    "collector": "hostsys",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Brazilian Windows and PHP host with ASP.NET shared hosting and reseller plans.",
+    "favicon": "https://hostsys.com.br/favicon.ico"
+  },
+  {
+    "id": "targethost",
+    "name": "Target Host",
+    "website": "https://targethost.com.br",
+    "collector": "targethost",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with yearly Plesk hosting and KVM cloud servers.",
+    "favicon": "https://www.targethost.com.br/wp-content/uploads/2023/02/cropped-atucu-6jaff-32x32.png"
+  },
+  {
+    "id": "hostmach",
+    "name": "HostMach",
+    "website": "https://hostmach.com.br",
+    "collector": "hostmach",
+    "country": "BR",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Brazilian host with SSD cloud servers in reais.",
+    "favicon": "https://hostmach.com.br/layout/1/img/favicon.ico"
+  },
+  {
+    "id": "domainwink",
+    "name": "DomainWink",
+    "website": "https://www.domainwink.com",
+    "collector": "domainwink",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Philippine host with yearly Webuzo hosting, cPanel reseller plans and managed KVM VPS in pesos."
+  },
+  {
+    "id": "gomanilahost",
+    "name": "GoManilaHost",
+    "website": "https://gomanilahost.net",
+    "collector": "gomanilahost",
+    "country": "PH",
+    "locations": [
+      "PH"
+    ],
+    "moneyBackDays": 30,
+    "summary": "Philippine host with low-cost yearly cPanel hosting and unmanaged KVM VPS in Manila.",
+    "favicon": "https://gomanilahost.net/wp-content/uploads/2016/05/favicon.png"
+  },
+  {
+    "id": "alchosting",
+    "name": "ALC Hosting",
+    "website": "https://alchosting.net",
+    "collector": "alchosting",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Philippine host with NVMe cPanel hosting and yearly reseller plans in pesos.",
+    "favicon": "https://www.alchosting.net/assets/icons/favicon-32x32.png"
+  },
+  {
+    "id": "capitanhosting",
+    "name": "Capitan Hosting",
+    "website": "https://www.capitanhosting.com",
+    "collector": "capitanhosting",
+    "country": "PH",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Metro Manila host with very low-cost yearly budget cloud hosting in USD.",
+    "favicon": "https://www.capitanhosting.com/wp-content/uploads/2026/11/cropped-capitan_new-32x32.png"
+  },
+  {
+    "id": "greengeeks",
+    "name": "GreenGeeks",
+    "website": "https://greengeeks.com",
+    "collector": "greengeeks",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Los Angeles host with eco-friendly cPanel hosting, WHM reseller plans and self-managed VPS.",
+    "favicon": "https://greengeeks.com/favicon.ico"
+  },
+  {
+    "id": "hostarmada",
+    "name": "HostArmada",
+    "website": "https://hostarmada.com",
+    "collector": "hostarmada",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 45,
+    "summary": "Cloud SSD host with NVMe cPanel hosting, reseller plans and managed cloud servers.",
+    "favicon": "https://hostarmada.com/uploads/favicon.ico"
+  },
+  {
+    "id": "knownhost",
+    "name": "KnownHost",
+    "website": "https://knownhost.com",
+    "collector": "knownhost",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Managed hosting company with cPanel shared and reseller hosting and fully managed NVMe VPS.",
+    "favicon": "https://knownhost.com/assets/images/icons/favicon/android-icon-192x192.png?v=3"
+  },
+  {
+    "id": "liquidweb",
+    "name": "Liquid Web",
+    "website": "https://www.liquidweb.com",
+    "collector": "liquidweb",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Michigan managed hosting company with self or fully managed VPS.",
+    "favicon": "https://www.liquidweb.com/favicon.ico"
+  },
+  {
+    "id": "tmdhosting",
+    "name": "TMDHosting",
+    "website": "https://www.tmdhosting.com",
+    "collector": "tmdhosting",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Managed cPanel hosting company with triennial shared plans and managed cPanel VPS.",
+    "favicon": "https://www.tmdhosting.com/favicon-32x32.png"
+  },
+  {
+    "id": "ultahost",
+    "name": "UltaHost",
+    "website": "https://ultahost.com",
+    "collector": "ultahost",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Hosting company with NVMe cPanel shared hosting billed every two years at a flat renewal.",
+    "favicon": "https://ultahost.com/themes/default/images/icons/favicon-32x32.png"
+  },
+  {
+    "id": "namehero",
+    "name": "NameHero",
+    "website": "https://namehero.com",
+    "collector": "namehero",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Cloud web hosting company with NVMe cPanel plans and LiteSpeed.",
+    "favicon": "https://namehero.com/templates/lagom2/assets/img/favicons/favicon-160.png"
+  },
+  {
+    "id": "ssdnodes",
+    "name": "SSD Nodes",
+    "website": "https://www.ssdnodes.com",
+    "collector": "ssdnodes",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 14,
+    "summary": "Low-cost unmanaged KVM VPS billed yearly.",
+    "favicon": "https://www.ssdnodes.com/wp-content/uploads/2024/09/fav.svg"
+  },
+  {
+    "id": "hostwinds",
+    "name": "Hostwinds",
+    "website": "https://www.hostwinds.com",
+    "collector": "hostwinds",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": null,
+    "summary": "Seattle host with managed and unmanaged Linux VPS and cPanel shared hosting.",
+    "favicon": "https://www.hostwinds.com/images/favicon-32x32.png"
+  },
+  {
+    "id": "fastcomet",
+    "name": "FastComet",
+    "website": "https://www.fastcomet.com",
+    "collector": "fastcomet",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "San Francisco host with managed cloud shared hosting on NVMe.",
+    "favicon": "https://www.fastcomet.com/favicon/favicon-32x32.png"
+  },
+  {
+    "id": "rosehosting",
+    "name": "RoseHosting",
+    "website": "https://www.rosehosting.com",
+    "collector": "rosehosting",
+    "country": "US",
+    "locations": [
+      "US"
+    ],
+    "moneyBackDays": 30,
+    "summary": "St. Louis host selling fully managed NVMe VPS, shared cPanel hosting and dedicated servers at fixed prices that don’t rise on renewal.",
+    "favicon": "https://www.rosehosting.com/favicon.ico"
+  },
+  {
+    "id": "mddhosting",
+    "name": "MDDHosting",
+    "website": "https://www.mddhosting.com",
+    "collector": "mddhosting",
+    "country": "US",
+    "locations": [],
+    "moneyBackDays": 30,
+    "summary": "Independent US host since 2007 with cPanel shared plans, pay-by-use elastic reseller hosting and OpenVZ VPS.",
+    "favicon": "https://www.mddhosting.com/imgs/favicon-32x32.png?v=bOMRY9Bn7j"
+  },
+  {
+    "id": "stablehost",
+    "name": "StableHost",
+    "website": "https://www.stablehost.com",
+    "collector": "stablehost",
+    "country": "US",
+    "locations": [
+      "US",
+      "NL"
+    ],
+    "moneyBackDays": null,
+    "summary": "Phoenix host with LiteSpeed cPanel hosting, reseller plans, VPS and dedicated servers in Phoenix, Chicago and Amsterdam.",
+    "favicon": "https://www.stablehost.com/css/images/favicon.ico"
+  },
+  {
+    "id": "racknerd",
+    "name": "RackNerd",
+    "website": "https://www.racknerd.com",
+    "collector": "racknerd",
+    "country": "US",
+    "locations": [
+      "US",
+      "CA",
+      "NL",
+      "FR",
+      "IE",
+      "DE",
+      "SG"
+    ],
+    "moneyBackDays": null,
+    "summary": "Los Angeles infrastructure provider known for low-cost KVM VPS, with cPanel shared and reseller hosting and Xeon dedicated servers.",
+    "favicon": "https://www.racknerd.com/favicon.png"
   }
 ]

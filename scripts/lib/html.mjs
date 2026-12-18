@@ -229,3 +229,9 @@ export function resellerSpecs(body, accounts) {
 
 /** A Brazilian-format amount: "1.817,64" or "R$ 11,09" -> 1817.64, 11.09. */
 export const brl = (s) => (s == null ? null : Number(String(s).replace(/[^\d,]/g, "").replace(",", ".")));
+
+/** The first number in a string ("15 GB" → 15, "1,500 MB" → 1500), or null. */
+export const firstNum = (s) => {
+  const m = s == null ? null : String(s).match(/\d[\d,]*(?:\.\d+)?/);
+  return m ? Number(m[0].replace(/,/g, "")) : null;
+};
