@@ -31,6 +31,19 @@ export function archiveTitle(count: number, category?: Category, country?: strin
   return `${lead}${where}`;
 }
 
+/**
+ * Address of a plans list, as search engines should index it: type, company country and page
+ * only. Page size is left out, since it shows the same plans cut differently.
+ */
+export function archivePath(category?: Category, country?: string, page = 1) {
+  const params = new URLSearchParams();
+  if (country) params.set("country", country);
+  if (page > 1) params.set("page", String(page));
+  const query = params.toString();
+  const path = category ? `/hosting/${category}` : "/hosting";
+  return query ? `${path}?${query}` : path;
+}
+
 /** Meta description to match archiveTitle. */
 export function archiveDescription(count: number, category?: Category, country?: string) {
   const noun = category ? PLAN_NOUN[category] : "hosting plans";

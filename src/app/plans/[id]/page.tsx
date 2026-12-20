@@ -31,7 +31,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/plans/[id]">): Promise<Metadata> {
   const plan = getPlan((await params).id);
   if (!plan) return {};
-  return { title: `${getProvider(plan.providerId)?.name} ${plan.name} pricing` };
+  return { title: `${getProvider(plan.providerId)?.name} ${plan.name} pricing`, alternates: { canonical: `/plans/${plan.id}` } };
 }
 
 export default async function PlanPage({ params }: PageProps<"/plans/[id]">) {

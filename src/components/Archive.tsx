@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Category, Plan, Provider } from "@/lib/types";
 import {
@@ -20,9 +21,10 @@ import {
   renewalJump,
   sitesLabel,
   termLabel,
+  toCategory,
 } from "@/lib/pricing";
 import { countryLabel } from "@/lib/countries";
-import { archiveTitle, countArchivePlans } from "@/lib/archiveTitle";
+import { archivePath, archiveTitle, countArchivePlans } from "@/lib/archiveTitle";
 import { CountryTag } from "./CountryTag";
 import { useMoney } from "./currency";
 import { SourceBadge } from "./SourceBadge";
@@ -31,6 +33,7 @@ import { useCompare } from "./useCompare";
 import { Pagination } from "./Pagination";
 import { ProviderLogo } from "./ProviderLogo";
 import { ProviderPicker } from "./ProviderPicker";
+import { TypeGuide } from "./TypeGuide";
 
 type SortKey = "effective" | "intro" | "renewal" | "total" | "storage" | "ram" | "jump" | "perGB";
 
@@ -66,6 +69,7 @@ export function Archive({
   initialCountry,
   initialPage = 1,
   initialPageSize = PAGE_SIZES[0],
+  placeholder = false,
 }: {
   plans: Plan[];
   providers: Provider[];
@@ -73,6 +77,8 @@ export function Archive({
   initialCountry?: string;
   initialPage?: number;
   initialPageSize?: number;
+  /** Shown only until the real list loads: no <h1> or guide (they would appear twice in the HTML), and the URL is left alone. */
+  placeholder?: boolean;
 }) {
   const { money } = useMoney();
   const [query, setQuery] = useState("");
@@ -185,26 +191,42 @@ export function Archive({
 
   /* Keep ?page= and ?per= in the address bar so a page can be linked; other params stay. */
   useEffect(() => {
+    if (placeholder) return;
     const url = new URL(window.location.href);
     if (current > 1) url.searchParams.set("page", String(current));
     else url.searchParams.delete("page");
     if (pageSize !== PAGE_SIZES[0]) url.searchParams.set("per", String(pageSize));
     else url.searchParams.delete("per");
     if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
-  }, [current, pageSize]);
+  }, [placeholder, current, pageSize]);
 
-  /* One type and/or a company country names the page ("20 best VPS plans") and goes into ?type= / ?country=, as the server does on load. */
+  /* One type and/or a company country names the page ("20 best VPS plans") and sets the address (/hosting/vps?country=BD), as the server does on load. */
   const titleCategory = categories.length === 1 ? categories[0] : undefined;
+  const pathname = usePathname();
+  const writtenPath = useRef(pathname);
+
+  /* A link can lead to an address this list already stands in for (say /hosting/vps after its type was changed here), which keeps this state: take the filters from the address then. */
   useEffect(() => {
+    if (placeholder || pathname === writtenPath.current) return;
+    writtenPath.current = pathname;
+    const category = toCategory(pathname.split("/")[2]);
+    const country = new URLSearchParams(window.location.search).get("country");
+    setCategories(category ? [category] : []);
+    setBasedIn(providers.find((p) => p.country === country)?.country ?? "");
+  }, [placeholder, pathname, providers]);
+
+  const title = archiveTitle(countArchivePlans(plans, titleCategory, basedIn || undefined), titleCategory, basedIn || undefined);
+  useEffect(() => {
+    if (placeholder) return;
     const url = new URL(window.location.href);
-    if (titleCategory) url.searchParams.set("type", titleCategory);
-    else url.searchParams.delete("type");
+    url.pathname = archivePath(titleCategory);
+    writtenPath.current = url.pathname;
+    url.searchParams.delete("type");
     if (basedIn) url.searchParams.set("country", basedIn);
     else url.searchParams.delete("country");
     if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
-    const count = countArchivePlans(plans, titleCategory, basedIn || undefined);
-    document.title = `${archiveTitle(count, titleCategory, basedIn || undefined)} · HostingBids`;
-  }, [plans, titleCategory, basedIn]);
+    document.title = `${title} · HostingBids`;
+  }, [placeholder, title, titleCategory, basedIn]);
 
   const goToPage = (p: number) => {
     setPage(Math.min(Math.max(1, p), pageCount));
@@ -227,6 +249,7 @@ export function Archive({
     setServerIn("");
   };
 
+  const Heading = placeholder ? "div" : "h1";
   const horizonLabel = HORIZONS.find((h) => h.months === horizon)?.label ?? `${horizon} months`;
 
   /* How many filters differ from their defaults, for the mobile Filters button. */
@@ -239,7 +262,7 @@ export function Archive({
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="eyebrow">Browse</div>
-          <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">All hosting plans</h1>
+          <Heading className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">{title}</Heading>
           <p className="mt-1 text-sm text-muted">
             <span className="font-semibold text-text tabular">{results.length}</span> of {plans.length} plans from {providers.length} providers. Costs over {horizonLabel} include the renewal price.
           </p>
@@ -572,6 +595,9 @@ export function Archive({
           )}
         </section>
       </div>
+
+      {/* Only on a type's main page: not repeated on its later pages or per-country lists. */}
+      {!placeholder && titleCategory && !basedIn && current === 1 && <TypeGuide category={titleCategory} plans={plans} />}
 
       <CompareBar plans={plans} providers={providers} />
     </div>

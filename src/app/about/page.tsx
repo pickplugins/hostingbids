@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { generatedAt, getProviders } from "@/lib/data";
 
-export const metadata: Metadata = { title: "How it works" };
+export const metadata: Metadata = { title: "How it works", alternates: { canonical: "/about" } };
 
 export default function AboutPage() {
   const providers = getProviders();

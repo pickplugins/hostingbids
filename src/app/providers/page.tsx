@@ -6,6 +6,7 @@ import { ProviderCard } from "@/components/ProviderCard";
 
 export const metadata: Metadata = {
   title: "All hosting providers",
+  alternates: { canonical: "/providers" },
   description: "Every hosting company HostingBids tracks, grouped by the country it is based in, with the number of plans collected from each.",
 };
 

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getPlans, getProviders } from "@/lib/data";
 import { CATEGORIES, effectiveMonthly, renewal, renewalJump, termLabel } from "@/lib/pricing";
@@ -5,6 +6,9 @@ import { Money } from "@/components/currency";
 import { countryLabel } from "@/lib/countries";
 import { ProviderLogo } from "@/components/ProviderLogo";
 import { ProviderCard } from "@/components/ProviderCard";
+import { HomeGuide } from "@/components/HomeGuide";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const plans = getPlans();
@@ -96,7 +100,7 @@ export default function Home() {
                   <Money usd={best.price.introMonthly} /> intro ({termLabel(best.price.termMonths).toLowerCase()}), then <Money usd={renewal(best)} />
                 </div>
               </div>
-              <Link href={`/hosting?type=${category.id}`} className="mt-auto pt-4 text-sm font-medium text-accent-ink">
+              <Link href={`/hosting/${category.id}`} className="mt-auto pt-4 text-sm font-medium text-accent-ink">
                 See all {/^[A-Z]+$/.test(category.label) ? category.label : category.label.toLowerCase()} plans <span aria-hidden className="inline-block transition group-hover:translate-x-0.5">→</span>
               </Link>
             </div>
@@ -136,6 +140,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      <HomeGuide plans={plans} avgJump={avgJump} />
     </div>
   );
 }

@@ -13,7 +13,7 @@ npm run dev       # http://localhost:3000
 | Route | What it shows |
 |---|---|
 | `/` | Lowest 3-year cost per hosting type, providers |
-| `/hosting` | The archive: every plan, with filters (type, company country, server location, provider, price, storage, RAM, websites, features), sorting, a 1–5 year cost period, table or card view. `?type=bdix&country=BD` preselects a type and a company country. Results are paged (25, 50 or 100 per page); `?page=2&per=50` opens a page directly, and the URL follows as you page. |
+| `/hosting` | The archive: every plan, with filters (type, company country, server location, provider, price, storage, RAM, websites, features), sorting, a 1–5 year cost period, table or card view. Each type has its own address (`/hosting/bdix`; old `?type=bdix` links redirect there), and `?country=BD` preselects a company country. Results are paged (25, 50 or 100 per page); `?page=2&per=50` opens a page directly, and the URL follows as you page. |
 | `/compare?plans=a,b` | Up to 4 plans side by side: cost bars and every spec, with the best value in each row marked. The pick is kept in localStorage. |
 | `/plans/[id]` | One plan: specs, cost over time, price history, similar plans |
 | `/providers/[id]` | One provider's plans and collection status |

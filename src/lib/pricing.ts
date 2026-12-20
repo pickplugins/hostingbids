@@ -14,6 +14,9 @@ export const CATEGORIES: { id: Category; label: string; blurb: string }[] = [
 /** Plans per page on the plans list; the first is the default. */
 export const PAGE_SIZES = [25, 50, 100];
 
+/** The hosting type with this id, or undefined if there is none. */
+export const toCategory = (id: unknown): Category | undefined => CATEGORIES.find((c) => c.id === id)?.id;
+
 export const categoryLabel = (c: Category) => CATEGORIES.find((x) => x.id === c)?.label ?? c;
 
 export const FEATURES: Record<string, string> = {
@@ -54,6 +57,13 @@ export function costOver(plan: Plan, months: number) {
 
 /** Average per month over the horizon. */
 export const effectiveMonthly = (plan: Plan, months: number) => costOver(plan, months) / Math.max(months, plan.price.termMonths);
+
+/** The middle value; the list must not be empty. */
+export const median = (values: number[]) => {
+  const s = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(s.length / 2);
+  return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
+};
 
 /** How much the price goes up at renewal, in percent. */
 export function renewalJump(plan: Plan) {

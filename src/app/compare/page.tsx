@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { Compare } from "@/components/Compare";
 import { getPlans, getProviders } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Compare plans" };
+export const metadata: Metadata = { title: "Compare plans", alternates: { canonical: "/compare" } };
 
 /* ?plans=a,b,c makes a comparison shareable. */
 async function WithPlans({ searchParams }: { searchParams: PageProps<"/compare">["searchParams"] }) {

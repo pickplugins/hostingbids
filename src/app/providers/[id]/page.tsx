@@ -14,7 +14,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/providers/[id]">): Promise<Metadata> {
   const provider = getProvider((await params).id);
-  return provider ? { title: `${provider.name} hosting plans and prices` } : {};
+  return provider ? { title: `${provider.name} hosting plans and prices`, alternates: { canonical: `/providers/${provider.id}` } } : {};
 }
 
 export default async function ProviderPage({ params }: PageProps<"/providers/[id]">) {
