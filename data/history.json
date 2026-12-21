@@ -7942,6 +7942,11 @@
       "date": "2026-12-17",
       "intro": 8.46,
       "renewal": 8.46
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 8.44,
+      "renewal": 8.44
     }
   ],
   "genhost-vps-gh-nvme-4": [
@@ -7949,6 +7954,11 @@
       "date": "2026-12-17",
       "intro": 14.1,
       "renewal": 14.1
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 14.07,
+      "renewal": 14.07
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -7956,6 +7966,11 @@
       "date": "2026-12-17",
       "intro": 30.34,
       "renewal": 30.34
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 30.27,
+      "renewal": 30.27
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -7963,6 +7978,11 @@
       "date": "2026-12-17",
       "intro": 45.87,
       "renewal": 45.87
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 45.76,
+      "renewal": 45.76
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
@@ -12604,6 +12624,11 @@
       "date": "2026-12-18",
       "intro": 63.27,
       "renewal": 71.9
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 87.99,
+      "renewal": 99.99
     }
   ],
   "kinghost-reseller-revenda-140-gb": [
@@ -12611,6 +12636,11 @@
       "date": "2026-12-18",
       "intro": 119.59,
       "renewal": 135.9
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 131.99,
+      "renewal": 149.99
     }
   ],
   "kinghost-reseller-revenda-210-gb": [
@@ -12618,6 +12648,11 @@
       "date": "2026-12-18",
       "intro": 167.11,
       "renewal": 189.9
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 175.99,
+      "renewal": 199.99
     }
   ],
   "kinghost-managed-cloud-cloud-web-4-4": [
@@ -15901,12 +15936,22 @@
       "date": "2026-12-18",
       "intro": 43.25,
       "renewal": null
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 53.25,
+      "renewal": null
     }
   ],
   "knownhost-vps-managed-vps-standard": [
     {
       "date": "2026-12-18",
       "intro": 63.25,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 73.25,
       "renewal": null
     }
   ],
@@ -15915,6 +15960,11 @@
       "date": "2026-12-18",
       "intro": 83.25,
       "renewal": null
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 93.25,
+      "renewal": null
     }
   ],
   "knownhost-vps-managed-vps-premium": [
@@ -15922,12 +15972,22 @@
       "date": "2026-12-18",
       "intro": 103.25,
       "renewal": null
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 113.25,
+      "renewal": null
     }
   ],
   "knownhost-vps-managed-vps-extreme": [
     {
       "date": "2026-12-18",
       "intro": 143.25,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 153.25,
       "renewal": null
     }
   ],
@@ -16762,6 +16822,11 @@
       "date": "2026-12-18",
       "intro": 176.25,
       "renewal": 176.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 192.25,
+      "renewal": 192.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-xeon-e-2246g": [
@@ -16769,6 +16834,11 @@
       "date": "2026-12-18",
       "intro": 186.25,
       "renewal": 186.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 202.25,
+      "renewal": 202.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-xeon-6333p": [
@@ -16790,6 +16860,11 @@
       "date": "2026-12-18",
       "intro": 201.25,
       "renewal": 201.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 217.25,
+      "renewal": 217.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-ryzen-5-5600x": [
@@ -16811,6 +16886,11 @@
       "date": "2026-12-18",
       "intro": 261.25,
       "renewal": 261.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 274,
+      "renewal": 274
     }
   ],
   "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4208": [
@@ -16818,6 +16898,11 @@
       "date": "2026-12-18",
       "intro": 286.25,
       "renewal": 286.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 302.25,
+      "renewal": 302.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-epyc-rome-7302p": [
@@ -16825,6 +16910,11 @@
       "date": "2026-12-18",
       "intro": 296.25,
       "renewal": 296.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 312.25,
+      "renewal": 312.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-ryzen-9-5950x": [
@@ -16839,6 +16929,11 @@
       "date": "2026-12-18",
       "intro": 311.25,
       "renewal": 311.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 327.25,
+      "renewal": 327.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-dual-xeon-silver-4210": [
@@ -16846,6 +16941,11 @@
       "date": "2026-12-18",
       "intro": 361.25,
       "renewal": 361.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 372.25,
+      "renewal": 372.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-epyc-rome-7402p": [
@@ -16860,6 +16960,11 @@
       "date": "2026-12-18",
       "intro": 376.25,
       "renewal": 376.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 387.25,
+      "renewal": 387.25
     }
   ],
   "knownhost-dedicated-managed-dedicated-ryzen-9-7950x": [
@@ -16867,6 +16972,11 @@
       "date": "2026-12-18",
       "intro": 346.25,
       "renewal": 346.25
+    },
+    {
+      "date": "2026-12-21",
+      "intro": 359,
+      "renewal": 359
     }
   ],
   "knownhost-dedicated-managed-dedicated-epyc-milan-7443p": [
