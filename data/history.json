@@ -2755,12 +2755,22 @@
       "date": "2026-12-16",
       "intro": 1.99,
       "renewal": 10.99
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 2.89,
+      "renewal": 10.99
     }
   ],
   "dreamhost-wordpress-dreampress-1": [
     {
       "date": "2026-12-16",
       "intro": 12.49,
+      "renewal": 19.99
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 14.99,
       "renewal": 19.99
     }
   ],
@@ -2769,12 +2779,22 @@
       "date": "2026-12-16",
       "intro": 9.99,
       "renewal": 31.99
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 13.75,
+      "renewal": 31.99
     }
   ],
   "dreamhost-vps-vps-stack-4": [
     {
       "date": "2026-12-16",
       "intro": 5.99,
+      "renewal": 11.99
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 6.99,
       "renewal": 11.99
     }
   ],
@@ -2978,6 +2998,11 @@
     {
       "date": "2026-12-16",
       "intro": 233.33,
+      "renewal": 233.33
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 116.67,
       "renewal": 233.33
     }
   ],
@@ -7947,6 +7972,11 @@
       "date": "2026-12-21",
       "intro": 8.44,
       "renewal": 8.44
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 8.43,
+      "renewal": 8.43
     }
   ],
   "genhost-vps-gh-nvme-4": [
@@ -7959,6 +7989,11 @@
       "date": "2026-12-21",
       "intro": 14.07,
       "renewal": 14.07
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 14.06,
+      "renewal": 14.06
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -7971,6 +8006,11 @@
       "date": "2026-12-21",
       "intro": 30.27,
       "renewal": 30.27
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 30.25,
+      "renewal": 30.25
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -7983,6 +8023,11 @@
       "date": "2026-12-21",
       "intro": 45.76,
       "renewal": 45.76
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 45.73,
+      "renewal": 45.73
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
@@ -11335,6 +11380,11 @@
     {
       "date": "2026-12-18",
       "intro": 30399,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-22",
+      "intro": 30499,
       "renewal": null
     }
   ],
