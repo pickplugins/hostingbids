@@ -6658,6 +6658,11 @@
       "date": "2026-12-17",
       "intro": 1000,
       "renewal": 1000
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 1500,
+      "renewal": 1500
     }
   ],
   "bdwebtech-reseller-reseller-2": [
@@ -6665,6 +6670,11 @@
       "date": "2026-12-17",
       "intro": 1800,
       "renewal": 1800
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 3000,
+      "renewal": 3000
     }
   ],
   "bdwebtech-reseller-reseller-3": [
@@ -6672,6 +6682,11 @@
       "date": "2026-12-17",
       "intro": 2500,
       "renewal": 2500
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 4500,
+      "renewal": 4500
     }
   ],
   "bdwebtech-reseller-reseller-4": [
@@ -6679,6 +6694,11 @@
       "date": "2026-12-17",
       "intro": 4000,
       "renewal": 4000
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 6000,
+      "renewal": 6000
     }
   ],
   "bdwebhost-shared-shared-1": [
@@ -7977,6 +7997,11 @@
       "date": "2026-12-22",
       "intro": 8.43,
       "renewal": 8.43
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 8.39,
+      "renewal": 8.39
     }
   ],
   "genhost-vps-gh-nvme-4": [
@@ -7994,6 +8019,11 @@
       "date": "2026-12-22",
       "intro": 14.06,
       "renewal": 14.06
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 14,
+      "renewal": 14
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8011,6 +8041,11 @@
       "date": "2026-12-22",
       "intro": 30.25,
       "renewal": 30.25
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 30.11,
+      "renewal": 30.11
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8028,6 +8063,11 @@
       "date": "2026-12-22",
       "intro": 45.73,
       "renewal": 45.73
+    },
+    {
+      "date": "2026-12-23",
+      "intro": 45.52,
+      "renewal": 45.52
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
