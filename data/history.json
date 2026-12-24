@@ -5328,6 +5328,11 @@
       "date": "2026-12-17",
       "intro": 5408.33,
       "renewal": 5408.33
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 7075,
+      "renewal": 7075
     }
   ],
   "hostnil-vps-bdix-vps-desh-e": [
@@ -5342,6 +5347,11 @@
       "date": "2026-12-17",
       "intro": 1066.67,
       "renewal": 1066.67
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 1641.67,
+      "renewal": 1641.67
     }
   ],
   "hostnil-reseller-reseller-growth": [
@@ -5349,6 +5359,11 @@
       "date": "2026-12-17",
       "intro": 1908.33,
       "renewal": 1908.33
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 3283.33,
+      "renewal": 3283.33
     }
   ],
   "hostnil-reseller-reseller-success": [
@@ -5356,6 +5371,11 @@
       "date": "2026-12-17",
       "intro": 3658.33,
       "renewal": 3658.33
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 6566.67,
+      "renewal": 6566.67
     }
   ],
   "hostomega-bdix-bdix-starter": [
@@ -8024,6 +8044,11 @@
       "date": "2026-12-23",
       "intro": 14,
       "renewal": 14
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 13.99,
+      "renewal": 13.99
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8046,6 +8071,11 @@
       "date": "2026-12-23",
       "intro": 30.11,
       "renewal": 30.11
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 30.09,
+      "renewal": 30.09
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8068,6 +8098,11 @@
       "date": "2026-12-23",
       "intro": 45.52,
       "renewal": 45.52
+    },
+    {
+      "date": "2026-12-24",
+      "intro": 45.49,
+      "renewal": 45.49
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
