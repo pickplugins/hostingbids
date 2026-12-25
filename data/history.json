@@ -8049,6 +8049,11 @@
       "date": "2026-12-24",
       "intro": 13.99,
       "renewal": 13.99
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 13.98,
+      "renewal": 13.98
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8076,6 +8081,11 @@
       "date": "2026-12-24",
       "intro": 30.09,
       "renewal": 30.09
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 30.08,
+      "renewal": 30.08
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8103,6 +8113,11 @@
       "date": "2026-12-24",
       "intro": 45.49,
       "renewal": 45.49
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 45.47,
+      "renewal": 45.47
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
@@ -16191,6 +16206,11 @@
       "date": "2026-12-18",
       "intro": 3.44,
       "renewal": 3.44
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 2.88,
+      "renewal": 2.88
     }
   ],
   "ultahost-shared-basic": [
@@ -16198,6 +16218,11 @@
       "date": "2026-12-18",
       "intro": 5.18,
       "renewal": 5.18
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 4.37,
+      "renewal": 4.37
     }
   ],
   "ultahost-shared-business": [
@@ -16205,6 +16230,11 @@
       "date": "2026-12-18",
       "intro": 10.35,
       "renewal": 10.35
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 8.63,
+      "renewal": 8.63
     }
   ],
   "ultahost-shared-pro": [
@@ -16212,6 +16242,11 @@
       "date": "2026-12-18",
       "intro": 13.23,
       "renewal": 13.23
+    },
+    {
+      "date": "2026-12-25",
+      "intro": 10.93,
+      "renewal": 10.93
     }
   ],
   "namehero-shared-starter-cloud": [
