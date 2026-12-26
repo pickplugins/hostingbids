@@ -5251,6 +5251,11 @@
       "date": "2026-12-17",
       "intro": 69.75,
       "renewal": 99.58
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 69.67,
+      "renewal": 99.58
     }
   ],
   "hostnil-shared-star-b": [
@@ -5265,12 +5270,22 @@
       "date": "2026-12-17",
       "intro": 262.25,
       "renewal": 374.58
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 262.17,
+      "renewal": 374.58
     }
   ],
   "hostnil-shared-star-d": [
     {
       "date": "2026-12-17",
       "intro": 437.25,
+      "renewal": 624.58
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 437.17,
       "renewal": 624.58
     }
   ],
@@ -5279,12 +5294,22 @@
       "date": "2026-12-17",
       "intro": 41.67,
       "renewal": 83.25
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 41.58,
+      "renewal": 83.25
     }
   ],
   "hostnil-shared-basic-b": [
     {
       "date": "2026-12-17",
       "intro": 83.33,
+      "renewal": 166.58
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 83.25,
       "renewal": 166.58
     }
   ],
@@ -5293,12 +5318,22 @@
       "date": "2026-12-17",
       "intro": 125,
       "renewal": 249.92
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 124.92,
+      "renewal": 249.92
     }
   ],
   "hostnil-shared-basic-d": [
     {
       "date": "2026-12-17",
       "intro": 166.67,
+      "renewal": 333.25
+    },
+    {
+      "date": "2026-12-26",
+      "intro": 166.58,
       "renewal": 333.25
     }
   ],
@@ -18768,6 +18803,20 @@
       "date": "2026-12-18",
       "intro": 100,
       "renewal": 100
+    }
+  ],
+  "limda-vps-vps-max": [
+    {
+      "date": "2026-12-26",
+      "intro": 4666.67,
+      "renewal": 4666.67
+    }
+  ],
+  "limda-vps-vps-ultra": [
+    {
+      "date": "2026-12-26",
+      "intro": 9333.33,
+      "renewal": 9333.33
     }
   ]
 }
