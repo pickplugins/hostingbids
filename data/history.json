@@ -4,6 +4,11 @@
       "date": "2026-12-16",
       "intro": 2.99,
       "renewal": 10.99
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 1.99,
+      "renewal": 10.99
     }
   ],
   "hostinger-shared-unlimited": [
@@ -11,12 +16,22 @@
       "date": "2026-12-16",
       "intro": 3.99,
       "renewal": 16.99
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 2.99,
+      "renewal": 16.99
     }
   ],
   "hostinger-shared-pro": [
     {
       "date": "2026-12-16",
       "intro": 7.99,
+      "renewal": 25.99
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 6.99,
       "renewal": 25.99
     }
   ],
@@ -31,6 +46,11 @@
     {
       "date": "2026-12-16",
       "intro": 8.99,
+      "renewal": 14.99
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 8.79,
       "renewal": 14.99
     }
   ],
@@ -8057,6 +8077,11 @@
       "date": "2026-12-23",
       "intro": 8.39,
       "renewal": 8.39
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 8.33,
+      "renewal": 8.33
     }
   ],
   "genhost-vps-gh-nvme-4": [
@@ -8089,6 +8114,11 @@
       "date": "2026-12-25",
       "intro": 13.98,
       "renewal": 13.98
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 13.89,
+      "renewal": 13.89
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8121,6 +8151,11 @@
       "date": "2026-12-25",
       "intro": 30.08,
       "renewal": 30.08
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 29.88,
+      "renewal": 29.88
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8153,6 +8188,11 @@
       "date": "2026-12-25",
       "intro": 45.47,
       "renewal": 45.47
+    },
+    {
+      "date": "2026-12-29",
+      "intro": 45.18,
+      "renewal": 45.18
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
@@ -18824,6 +18864,13 @@
       "date": "2026-12-28",
       "intro": 991.67,
       "renewal": 991.67
+    }
+  ],
+  "intelwebhost-bdix-features-standard": [
+    {
+      "date": "2026-12-29",
+      "intro": 333.33,
+      "renewal": null
     }
   ]
 }
