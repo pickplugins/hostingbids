@@ -8119,6 +8119,11 @@
       "date": "2026-12-29",
       "intro": 13.89,
       "renewal": 13.89
+    },
+    {
+      "date": "2026-12-30",
+      "intro": 13.88,
+      "renewal": 13.88
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8156,6 +8161,11 @@
       "date": "2026-12-29",
       "intro": 29.88,
       "renewal": 29.88
+    },
+    {
+      "date": "2026-12-30",
+      "intro": 29.86,
+      "renewal": 29.86
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8193,6 +8203,11 @@
       "date": "2026-12-29",
       "intro": 45.18,
       "renewal": 45.18
+    },
+    {
+      "date": "2026-12-30",
+      "intro": 45.14,
+      "renewal": 45.14
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
