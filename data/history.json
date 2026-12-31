@@ -8082,6 +8082,11 @@
       "date": "2026-12-29",
       "intro": 8.33,
       "renewal": 8.33
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 8.32,
+      "renewal": 8.32
     }
   ],
   "genhost-vps-gh-nvme-4": [
@@ -8124,6 +8129,11 @@
       "date": "2026-12-30",
       "intro": 13.88,
       "renewal": 13.88
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 13.87,
+      "renewal": 13.87
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8166,6 +8176,11 @@
       "date": "2026-12-30",
       "intro": 29.86,
       "renewal": 29.86
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 29.82,
+      "renewal": 29.82
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8208,6 +8223,11 @@
       "date": "2026-12-30",
       "intro": 45.14,
       "renewal": 45.14
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 45.09,
+      "renewal": 45.09
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
@@ -16484,12 +16504,22 @@
       "date": "2026-12-18",
       "intro": 7.14,
       "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 10.99,
+      "renewal": null
     }
   ],
   "hostwinds-vps-managed-linux-vps-2-gb": [
     {
       "date": "2026-12-18",
       "intro": 14.29,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 21.99,
       "renewal": null
     }
   ],
@@ -16498,12 +16528,22 @@
       "date": "2026-12-18",
       "intro": 25.99,
       "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 39.99,
+      "renewal": null
     }
   ],
   "hostwinds-vps-managed-linux-vps-6-gb": [
     {
       "date": "2026-12-18",
       "intro": 33.14,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 50.99,
       "renewal": null
     }
   ],
@@ -16512,12 +16552,22 @@
       "date": "2026-12-18",
       "intro": 51.99,
       "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 79.99,
+      "renewal": null
     }
   ],
   "hostwinds-vps-managed-linux-vps-12-gb": [
     {
       "date": "2026-12-18",
       "intro": 64.99,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 99.99,
       "renewal": null
     }
   ],
@@ -16526,12 +16576,22 @@
       "date": "2026-12-18",
       "intro": 95.54,
       "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 146.99,
+      "renewal": null
     }
   ],
   "hostwinds-vps-managed-linux-vps-32-gb": [
     {
       "date": "2026-12-18",
       "intro": 146.24,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 224.99,
       "renewal": null
     }
   ],
@@ -16540,12 +16600,22 @@
       "date": "2026-12-18",
       "intro": 237.89,
       "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 365.99,
+      "renewal": null
     }
   ],
   "hostwinds-vps-managed-linux-vps-96-gb": [
     {
       "date": "2026-12-18",
       "intro": 342.54,
+      "renewal": null
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 526.99,
       "renewal": null
     }
   ],
@@ -17304,12 +17374,22 @@
       "date": "2026-12-18",
       "intro": 0.99,
       "renewal": 8
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 0.5,
+      "renewal": 8
     }
   ],
   "fasthosts-shared-scale": [
     {
       "date": "2026-12-18",
       "intro": 10.56,
+      "renewal": 13.75
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 1,
       "renewal": 13.75
     }
   ],
@@ -17339,12 +17419,22 @@
       "date": "2026-12-18",
       "intro": 4,
       "renewal": 12
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 6,
+      "renewal": 12
     }
   ],
   "fasthosts-vps-vps-4": [
     {
       "date": "2026-12-18",
       "intro": 7,
+      "renewal": 22
+    },
+    {
+      "date": "2026-12-31",
+      "intro": 11,
       "renewal": 22
     }
   ],
