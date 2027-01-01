@@ -5739,12 +5739,22 @@
       "date": "2026-12-17",
       "intro": 2.59,
       "renewal": 2.98
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 2.98,
+      "renewal": 2.98
     }
   ],
   "mylighthost-shared-standard": [
     {
       "date": "2026-12-17",
       "intro": 4.35,
+      "renewal": 5
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 5,
       "renewal": 5
     }
   ],
@@ -5753,12 +5763,22 @@
       "date": "2026-12-17",
       "intro": 6.09,
       "renewal": 7
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 7,
+      "renewal": 7
     }
   ],
   "mylighthost-shared-ultimate": [
     {
       "date": "2026-12-17",
       "intro": 10.44,
+      "renewal": 12
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 12,
       "renewal": 12
     }
   ],
@@ -8087,6 +8107,11 @@
       "date": "2026-12-31",
       "intro": 8.32,
       "renewal": 8.32
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 8.33,
+      "renewal": 8.33
     }
   ],
   "genhost-vps-gh-nvme-4": [
@@ -8134,6 +8159,11 @@
       "date": "2026-12-31",
       "intro": 13.87,
       "renewal": 13.87
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 13.89,
+      "renewal": 13.89
     }
   ],
   "genhost-vps-gh-nvme-8": [
@@ -8181,6 +8211,11 @@
       "date": "2026-12-31",
       "intro": 29.82,
       "renewal": 29.82
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 29.87,
+      "renewal": 29.87
     }
   ],
   "genhost-vps-gh-nvme-12": [
@@ -8228,6 +8263,11 @@
       "date": "2026-12-31",
       "intro": 45.09,
       "renewal": 45.09
+    },
+    {
+      "date": "2027-01-01",
+      "intro": 45.16,
+      "renewal": 45.16
     }
   ],
   "go4hosting-cloud-cloud-1-vcpu-1-gb": [
